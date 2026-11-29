@@ -6143,6 +6143,10 @@ Vil du lage en kopi av denne mesken for den oppskriften, slik at du kan gjøre d
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">Ekstra vørter du må koke bort for å nå planlagt OG</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OldInventory</name>
@@ -9980,7 +9984,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>There are no boil addition, no timers generated.</source>
-        <translation type="unfinished">Det er ingen tilsettinger i kokingen, så ingen tidtakere ble laget.</translation>
+        <translation type="obsolete">Det er ingen tilsettinger i kokingen, så ingen tidtakere ble laget.</translation>
+    </message>
+    <message>
+        <source>There are no boil additions, so no timers were generated.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10993,7 +11001,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>is an descendant of</source>
-        <translation type="unfinished">er en etterkommer av</translation>
+        <translation type="obsolete">er en etterkommer av</translation>
     </message>
     <message>
         <source>Save changes</source>
@@ -11002,6 +11010,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Discard and close</source>
         <translation type="unfinished">Forkast og lukk</translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

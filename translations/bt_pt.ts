@@ -6126,6 +6126,10 @@ Deseja fazer uma cópia desta mostura para essa receita, de modo a não afetar m
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">Mosto extra que você precisa evaporar para atingir a OG planejada</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OldInventory</name>
@@ -9982,7 +9986,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>There are no boil addition, no timers generated.</source>
-        <translation type="unfinished">Não há adições na fervura; nenhum temporizador foi gerado.</translation>
+        <translation type="obsolete">Não há adições na fervura; nenhum temporizador foi gerado.</translation>
+    </message>
+    <message>
+        <source>There are no boil additions, so no timers were generated.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10998,7 +11006,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>is an descendant of</source>
-        <translation type="unfinished">é descendente de</translation>
+        <translation type="obsolete">é descendente de</translation>
     </message>
     <message>
         <source>Save changes</source>
@@ -11007,6 +11015,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Discard and close</source>
         <translation type="unfinished">Descartar e fechar</translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

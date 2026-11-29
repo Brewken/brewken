@@ -5824,6 +5824,10 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">达到计划 OG 需要额外蒸发的麦汁量</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -9394,7 +9398,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>There are no boil addition, no timers generated.</source>
-        <translation type="unfinished">没有煮沸添加，未生成计时器。</translation>
+        <translation type="obsolete">没有煮沸添加，未生成计时器。</translation>
+    </message>
+    <message>
+        <source>There are no boil additions, so no timers were generated.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10314,7 +10322,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>is an descendant of</source>
-        <translation type="unfinished">是以下项的后代</translation>
+        <translation type="obsolete">是以下项的后代</translation>
     </message>
     <message>
         <source>Save changes</source>
@@ -10323,6 +10331,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Discard and close</source>
         <translation type="unfinished">放弃并关闭</translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

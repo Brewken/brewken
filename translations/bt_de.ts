@@ -6166,6 +6166,10 @@ Möchten Sie eine Kopie dieser Maische für dieses Rezept erstellen, damit Sie d
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">Zusätzliche Würzemenge, die Sie verdampfen müssen, um die geplante Stammwürze zu erreichen</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OldInventory</name>
@@ -10007,7 +10011,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>There are no boil addition, no timers generated.</source>
-        <translation type="unfinished">Es gibt keine Zugaben beim Kochen, daher wurden keine Timer erzeugt.</translation>
+        <translation type="obsolete">Es gibt keine Zugaben beim Kochen, daher wurden keine Timer erzeugt.</translation>
+    </message>
+    <message>
+        <source>There are no boil additions, so no timers were generated.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11011,7 +11019,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>is an descendant of</source>
-        <translation type="unfinished">ist ein Nachfahre von</translation>
+        <translation type="obsolete">ist ein Nachfahre von</translation>
     </message>
     <message>
         <source>Save changes</source>
@@ -11020,6 +11028,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Discard and close</source>
         <translation type="unfinished">Verwerfen und schließen</translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

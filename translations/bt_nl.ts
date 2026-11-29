@@ -6261,6 +6261,10 @@ Wilt u een kopie van dit maischschema maken voor dat recept, zodat u dit kunt do
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">Extra wort die u moet laten verdampen om het geplande begin-SG te halen</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OldInventory</name>
@@ -10205,7 +10209,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>There are no boil addition, no timers generated.</source>
-        <translation>Er zijn geen kook toevoegingen, geen timers gegeneerd.</translation>
+        <translation type="vanished">Er zijn geen kook toevoegingen, geen timers gegeneerd.</translation>
+    </message>
+    <message>
+        <source>There are no boil additions, so no timers were generated.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11217,7 +11225,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>is an descendant of</source>
-        <translation type="unfinished">is een afstammeling van</translation>
+        <translation type="obsolete">is een afstammeling van</translation>
     </message>
     <message>
         <source>Save changes</source>
@@ -11226,6 +11234,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Discard and close</source>
         <translation type="unfinished">Verwerpen en sluiten</translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

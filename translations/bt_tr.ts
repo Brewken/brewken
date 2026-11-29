@@ -4619,6 +4619,10 @@ Başka hiçbir şeyi etkilemeden bunu yapabilmek için bu mayşenin o reçeteye 
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">Planlanan OG&apos;ye ulaşmak için kaynatarak buharlaştırmanız gereken fazla şıra</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -7639,7 +7643,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>There are no boil addition, no timers generated.</source>
+        <source>There are no boil additions, so no timers were generated.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8251,15 +8255,15 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>is an descendant of</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Save changes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Discard and close</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

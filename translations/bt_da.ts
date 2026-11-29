@@ -5962,6 +5962,10 @@ Vil du lave en kopi af denne mæskning til den opskrift, så du kan gøre dette 
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">Ekstra urt, du skal koge væk for at ramme den planlagte OG</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -9945,7 +9949,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>There are no boil addition, no timers generated.</source>
-        <translation>Der er ikke tilføjet kogetid, ingen timere startet.</translation>
+        <translation type="vanished">Der er ikke tilføjet kogetid, ingen timere startet.</translation>
+    </message>
+    <message>
+        <source>There are no boil additions, so no timers were generated.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11017,7 +11025,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>is an descendant of</source>
-        <translation>er kopieret fra</translation>
+        <translation type="vanished">er kopieret fra</translation>
     </message>
     <message>
         <source>Save changes</source>
@@ -11026,6 +11034,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Discard and close</source>
         <translation>Annuller og luk</translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

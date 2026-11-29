@@ -6241,6 +6241,10 @@ Voulez-vous faire une copie de cet empâtage pour cette recette, afin de pouvoir
         <source>Extra wort you need to boil off to hit planned OG</source>
         <translation type="unfinished">Moût supplémentaire à évaporer pour atteindre la DI prévue</translation>
     </message>
+    <message>
+        <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OldInventory</name>
@@ -8489,7 +8493,7 @@ You anticipate losing %1 with the hops.</source>
     </message>
     <message>
         <source>Packaged Volume</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Volume conditionné</translation>
     </message>
     <message>
         <source>plus %1 extra, which will stay in the hot liquor tank</source>
@@ -10101,7 +10105,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>There are no boil addition, no timers generated.</source>
-        <translation type="unfinished">Il n&apos;y a aucun ajout pendant l&apos;ébullition, aucune minuterie n&apos;a été générée.</translation>
+        <translation type="obsolete">Il n&apos;y a aucun ajout pendant l&apos;ébullition, aucune minuterie n&apos;a été générée.</translation>
+    </message>
+    <message>
+        <source>There are no boil additions, so no timers were generated.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11129,7 +11137,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>is an descendant of</source>
-        <translation type="unfinished">est un descendant de</translation>
+        <translation type="obsolete">est un descendant de</translation>
     </message>
     <message>
         <source>Save changes</source>
@@ -11138,6 +11146,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Discard and close</source>
         <translation type="unfinished">Abandonner et fermer</translation>
+    </message>
+    <message>
+        <source>is a descendant of</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14172,7 +14184,7 @@ optionnelles</translation>
     </message>
     <message>
         <source>Packaged</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Conditionné</translation>
     </message>
     <message>
         <source>Beer you can expect to package (bottle or keg): the target batch size, less what is left in the fermenter (including with dry hops) and in any aging or packaging vessel</source>
