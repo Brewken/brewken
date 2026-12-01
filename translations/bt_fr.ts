@@ -12324,11 +12324,11 @@ optionnelles</translation>
     </message>
     <message>
         <source>Add After Boil</source>
-        <translation>Ajouter après l&apos;ébullition</translation>
+        <translation type="vanished">Ajouter après l&apos;ébullition</translation>
     </message>
     <message>
         <source>This ingredient is added post boil.</source>
-        <translation>Cet ingrédient est ajouté après l&apos;ébullition.</translation>
+        <translation type="vanished">Cet ingrédient est ajouté après l&apos;ébullition.</translation>
     </message>
     <message>
         <source>Origin</source>
@@ -12384,15 +12384,15 @@ optionnelles</translation>
     </message>
     <message>
         <source>Recommend this be mashed</source>
-        <translation>Cocher pour recommander d&apos;empâter cet ingrédient</translation>
+        <translation type="vanished">Cocher pour recommander d&apos;empâter cet ingrédient</translation>
     </message>
     <message>
         <source>Is Mashed</source>
-        <translation>Empâté</translation>
+        <translation type="vanished">Empâté</translation>
     </message>
     <message>
         <source>Checked if it is present in mash</source>
-        <translation>À cocher si cet ingrédient est empâté</translation>
+        <translation type="vanished">À cocher si cet ingrédient est empâté</translation>
     </message>
     <message>
         <source>Bitterness (IBU*gal/lb)</source>
@@ -12632,6 +12632,10 @@ optionnelles</translation>
     </message>
     <message>
         <source>Percentage of grain that is &quot;thin&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whether this needs to be mashed, rather than steeped.  For information only: whether it is actually mashed depends on the stage it is added at in the recipe.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
