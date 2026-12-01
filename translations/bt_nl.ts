@@ -4073,7 +4073,7 @@ Klik op &apos;OK&apos; om %2 af te sluiten, zodat u naar een nieuwere versie kun
     </message>
     <message>
         <source>WetLeaf</source>
-        <translation type="unfinished">Natte hop</translation>
+        <translation type="obsolete">Natte hop</translation>
     </message>
     <message>
         <source>Powder</source>
@@ -4214,6 +4214,10 @@ Klik op &apos;OK&apos; om %2 af te sluiten, zodat u naar een nieuwere versie kun
     <message>
         <source>Six Month Alpha Loss</source>
         <translation type="unfinished">Alfaverlies na zes maanden</translation>
+    </message>
+    <message>
+        <source>Wet Leaf</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5831,7 +5835,7 @@ Wilt u een kopie van dit maischschema maken voor dat recept, zodat u dit kunt do
     </message>
     <message>
         <source>Phosphoric acid (H₃PO₄)</source>
-        <translation type="unfinished">Fosforzuur (H₃PO₄)</translation>
+        <translation type="obsolete">Fosforzuur (H₃PO₄)</translation>
     </message>
     <message>
         <source>Anhydrous Calcium Chloride (CaCl₂)</source>
@@ -5863,11 +5867,23 @@ Wilt u een kopie van dit maischschema maken voor dat recept, zodat u dit kunt do
     </message>
     <message>
         <source>sulfuric acid (H₂SO₄)</source>
-        <translation type="unfinished">zwavelzuur (H₂SO₄)</translation>
+        <translation type="obsolete">zwavelzuur (H₂SO₄)</translation>
     </message>
     <message>
         <source>hydrochloric acid (HCl)</source>
-        <translation type="unfinished">zoutzuur (HCl)</translation>
+        <translation type="obsolete">zoutzuur (HCl)</translation>
+    </message>
+    <message>
+        <source>Phosphoric Acid (H₃PO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sulfuric Acid (H₂SO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hydrochloric Acid (HCl)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7275,11 +7291,11 @@ Het logbestand kan meer details bevatten.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Calories per</source>
-        <translation type="unfinished">Soortelijke warmtecapaciteit calorieën per</translation>
+        <translation type="obsolete">Soortelijke warmtecapaciteit calorieën per</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Joules per</source>
-        <translation type="unfinished">Soortelijke warmtecapaciteit joule per</translation>
+        <translation type="obsolete">Soortelijke warmtecapaciteit joule per</translation>
     </message>
     <message>
         <source>c/g·C</source>
@@ -7635,11 +7651,11 @@ Het programma wordt nu afgesloten.</translation>
     </message>
     <message>
         <source>Heat Capacity Kilocalories per</source>
-        <translation type="unfinished">Warmtecapaciteit kilocalorieën per</translation>
+        <translation type="obsolete">Warmtecapaciteit kilocalorieën per</translation>
     </message>
     <message>
         <source>Heat Capacity Joules per</source>
-        <translation type="unfinished">Warmtecapaciteit joule per</translation>
+        <translation type="obsolete">Warmtecapaciteit joule per</translation>
     </message>
     <message>
         <source>kc/C</source>
@@ -7851,11 +7867,11 @@ Het programma wordt nu afgesloten.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity BTUs per</source>
-        <translation type="unfinished">Soortelijke warmtecapaciteit BTU per</translation>
+        <translation type="obsolete">Soortelijke warmtecapaciteit BTU per</translation>
     </message>
     <message>
         <source>Heat Capacity BTUs per</source>
-        <translation type="unfinished">Warmtecapaciteit BTU per</translation>
+        <translation type="obsolete">Warmtecapaciteit BTU per</translation>
     </message>
     <message>
         <source>Garetz&apos;s approximation</source>
@@ -7900,6 +7916,46 @@ Het programma wordt nu afgesloten.</translation>
     <message>
         <source>Extremely Cloudy</source>
         <translation type="unfinished">Extreem troebel</translation>
+    </message>
+    <message>
+        <source>Could not load the %1 database driver (%2).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that the PostgreSQL client library (libpq.dll) or one of its dependencies is missing from the folder where %1 is installed.  Try re-installing %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PostgreSQL support is not currently included in the Mac version of %1.  For now, you will need to build %1 from source to use PostgreSQL.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that Qt&apos;s PostgreSQL driver, or the PostgreSQL client library (libpq) on which it depends, is not installed.  On Debian, Ubuntu and similar, try installing the libqt6sql6-psql package (eg with &apos;sudo apt install libqt6sql6-psql&apos;).  On openSUSE, the package is qt6-sql-postgresql.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Calories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Kilocalories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11993,7 +12049,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Evaporation Loss</source>
-        <translation type="unfinished">Verdampingsverlies</translation>
+        <translation type="obsolete">Verdampingsverlies</translation>
     </message>
     <message>
         <source>Weight</source>
@@ -12297,6 +12353,10 @@ vaten</translation>
         <source>The wort or beer you typically lose with hop material, per weight of hops, when you transfer the liquid off the hops -- in addition to the kettle&apos;s (or fermentor&apos;s) own loss, which should therefore not include an allowance for hops.  This depends on your process (eg loose hops or a hop spider, whether you squeeze or drain the hops, whirlpooling) as well as the hops, so it is best measured, eg by weighing the wet hops left behind, or from the shortfall on a hoppy brew.  If left blank, typical values of about 7 ml per gram (6.7 fl oz per oz, or 3.4 qt per lb) for pellets and 5 ml per gram (4.8 fl oz per oz, or 2.4 qt per lb) for leaf hops are used.  (Right-click the field label to change the units shown.)  Wet (fresh) hops and hop extract are not counted.  Kettle hops increase the pre-boil volume a recipe needs; dry hops reduce the volume of beer you can package.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Aging Vessel Notes</source>
+        <translation type="unfinished">Aantekeningen lagervat</translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -12490,7 +12550,7 @@ vaten</translation>
     </message>
     <message>
         <source>Fermantable Grain Group</source>
-        <translation type="unfinished">Graangroep vergistbaar ingrediënt</translation>
+        <translation type="obsolete">Graangroep vergistbaar ingrediënt</translation>
     </message>
     <message>
         <source>Producer</source>
@@ -12534,7 +12594,7 @@ vaten</translation>
     </message>
     <message>
         <source>Percentage of grain that is &quot;tine&quot;</source>
-        <translation type="unfinished">Percentage graan dat &quot;dun&quot; is</translation>
+        <translation type="obsolete">Percentage graan dat &quot;dun&quot; is</translation>
     </message>
     <message>
         <source>Friability</source>
@@ -12643,6 +12703,14 @@ vaten</translation>
     <message>
         <source>Percentage of this ingredient&apos;s extract that brewing yeast can ferment.  Leave blank for 100%.  Set to 0 for lactose, or about 10 for maltodextrin.  Not normally needed for malts.</source>
         <translation type="unfinished">Percentage van het extract van dit ingrediënt dat brouwgist kan vergisten.  Laat leeg voor 100%.  Stel in op 0 voor lactose, of op ongeveer 10 voor maltodextrine.  Normaal gesproken niet nodig voor mout.</translation>
+    </message>
+    <message>
+        <source>Fermentable Grain Group</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Percentage of grain that is &quot;thin&quot;</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14242,6 +14310,14 @@ vaten</translation>
     </message>
     <message>
         <source>Target pre-boil volume (which follows the target batch size) - See Boil tab below</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Manual (&amp;Online)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open the online manual, which is for the latest release</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16628,15 +16704,15 @@ Alleen mIBU en SMPH geven IBU&apos;s voor hop die na vlam uit wordt toegevoegd (
     </message>
     <message>
         <source>Color (SRM)</source>
-        <translation>Kleur (SRM)</translation>
+        <translation type="vanished">Kleur (SRM)</translation>
     </message>
     <message>
         <source>Carb (vols)</source>
-        <translation>Koolzuur (vol)</translation>
+        <translation type="vanished">Koolzuur (vol)</translation>
     </message>
     <message>
         <source>ABV (pct)</source>
-        <translation>ABV(%)</translation>
+        <translation type="vanished">ABV(%)</translation>
     </message>
     <message>
         <source>Profile</source>
@@ -16717,6 +16793,18 @@ Alleen mIBU en SMPH geven IBU&apos;s voor hop die na vlam uit wordt toegevoegd (
     <message>
         <source>You can normally ignore this, but it&apos;s sometimes useful for debugging.</source>
         <translation type="unfinished">U kunt dit normaal gesproken negeren, maar het is soms nuttig bij het debuggen.</translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation type="unfinished">Kleur</translation>
+    </message>
+    <message>
+        <source>Carbonation</source>
+        <translation type="unfinished">Koolzuur</translation>
+    </message>
+    <message>
+        <source>ABV (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

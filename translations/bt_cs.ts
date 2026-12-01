@@ -3953,7 +3953,7 @@ Klikněte na „OK“ pro ukončení %2, abyste mohli aktualizovat na novější
     </message>
     <message>
         <source>WetLeaf</source>
-        <translation type="unfinished">Čerstvý (nesušený)</translation>
+        <translation type="obsolete">Čerstvý (nesušený)</translation>
     </message>
     <message>
         <source>Powder</source>
@@ -4094,6 +4094,10 @@ Klikněte na „OK“ pro ukončení %2, abyste mohli aktualizovat na novější
     <message>
         <source>Six Month Alpha Loss</source>
         <translation type="unfinished">Ztráta alfa za šest měsíců</translation>
+    </message>
+    <message>
+        <source>Wet Leaf</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5665,7 +5669,7 @@ Chcete vytvořit kopii tohoto rmutu pro tento recept, abyste to mohli udělat, a
     </message>
     <message>
         <source>Phosphoric acid (H₃PO₄)</source>
-        <translation type="unfinished">Kyselina fosforečná (H₃PO₄)</translation>
+        <translation type="obsolete">Kyselina fosforečná (H₃PO₄)</translation>
     </message>
     <message>
         <source>Anhydrous Calcium Chloride (CaCl₂)</source>
@@ -5697,11 +5701,23 @@ Chcete vytvořit kopii tohoto rmutu pro tento recept, abyste to mohli udělat, a
     </message>
     <message>
         <source>sulfuric acid (H₂SO₄)</source>
-        <translation type="unfinished">kyselina sírová (H₂SO₄)</translation>
+        <translation type="obsolete">kyselina sírová (H₂SO₄)</translation>
     </message>
     <message>
         <source>hydrochloric acid (HCl)</source>
-        <translation type="unfinished">kyselina chlorovodíková (HCl)</translation>
+        <translation type="obsolete">kyselina chlorovodíková (HCl)</translation>
+    </message>
+    <message>
+        <source>Phosphoric Acid (H₃PO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sulfuric Acid (H₂SO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hydrochloric Acid (HCl)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7053,11 +7069,11 @@ Soubor protokolu může obsahovat další podrobnosti.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Calories per</source>
-        <translation type="unfinished">Měrná tepelná kapacita, kalorie na</translation>
+        <translation type="obsolete">Měrná tepelná kapacita, kalorie na</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Joules per</source>
-        <translation type="unfinished">Měrná tepelná kapacita, jouly na</translation>
+        <translation type="obsolete">Měrná tepelná kapacita, jouly na</translation>
     </message>
     <message>
         <source>c/g·C</source>
@@ -7421,11 +7437,11 @@ Program se nyní ukončí.</translation>
     </message>
     <message>
         <source>Heat Capacity Kilocalories per</source>
-        <translation type="unfinished">Tepelná kapacita, kilokalorie na</translation>
+        <translation type="obsolete">Tepelná kapacita, kilokalorie na</translation>
     </message>
     <message>
         <source>Heat Capacity Joules per</source>
-        <translation type="unfinished">Tepelná kapacita, jouly na</translation>
+        <translation type="obsolete">Tepelná kapacita, jouly na</translation>
     </message>
     <message>
         <source>kc/C</source>
@@ -7637,11 +7653,11 @@ Program se nyní ukončí.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity BTUs per</source>
-        <translation type="unfinished">Měrná tepelná kapacita, BTU na</translation>
+        <translation type="obsolete">Měrná tepelná kapacita, BTU na</translation>
     </message>
     <message>
         <source>Heat Capacity BTUs per</source>
-        <translation type="unfinished">Tepelná kapacita, BTU na</translation>
+        <translation type="obsolete">Tepelná kapacita, BTU na</translation>
     </message>
     <message>
         <source>Garetz&apos;s approximation</source>
@@ -7686,6 +7702,46 @@ Program se nyní ukončí.</translation>
     <message>
         <source>Extremely Cloudy</source>
         <translation type="unfinished">Extrémně zakalená</translation>
+    </message>
+    <message>
+        <source>Could not load the %1 database driver (%2).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that the PostgreSQL client library (libpq.dll) or one of its dependencies is missing from the folder where %1 is installed.  Try re-installing %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PostgreSQL support is not currently included in the Mac version of %1.  For now, you will need to build %1 from source to use PostgreSQL.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that Qt&apos;s PostgreSQL driver, or the PostgreSQL client library (libpq) on which it depends, is not installed.  On Debian, Ubuntu and similar, try installing the libqt6sql6-psql package (eg with &apos;sudo apt install libqt6sql6-psql&apos;).  On openSUSE, the package is qt6-sql-postgresql.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Calories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Kilocalories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11685,7 +11741,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Evaporation Loss</source>
-        <translation type="unfinished">Ztráty odparem</translation>
+        <translation type="obsolete">Ztráty odparem</translation>
     </message>
     <message>
         <source>Weight</source>
@@ -11989,6 +12045,10 @@ nádob</translation>
         <source>The wort or beer you typically lose with hop material, per weight of hops, when you transfer the liquid off the hops -- in addition to the kettle&apos;s (or fermentor&apos;s) own loss, which should therefore not include an allowance for hops.  This depends on your process (eg loose hops or a hop spider, whether you squeeze or drain the hops, whirlpooling) as well as the hops, so it is best measured, eg by weighing the wet hops left behind, or from the shortfall on a hoppy brew.  If left blank, typical values of about 7 ml per gram (6.7 fl oz per oz, or 3.4 qt per lb) for pellets and 5 ml per gram (4.8 fl oz per oz, or 2.4 qt per lb) for leaf hops are used.  (Right-click the field label to change the units shown.)  Wet (fresh) hops and hop extract are not counted.  Kettle hops increase the pre-boil volume a recipe needs; dry hops reduce the volume of beer you can package.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Aging Vessel Notes</source>
+        <translation type="unfinished">Poznámky k nádobě na zrání</translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -12188,7 +12248,7 @@ nádob</translation>
     </message>
     <message>
         <source>Fermantable Grain Group</source>
-        <translation type="unfinished">Skupina sladu</translation>
+        <translation type="obsolete">Skupina sladu</translation>
     </message>
     <message>
         <source>Producer</source>
@@ -12232,7 +12292,7 @@ nádob</translation>
     </message>
     <message>
         <source>Percentage of grain that is &quot;tine&quot;</source>
-        <translation type="unfinished">Procento zrn, která jsou „tenká“</translation>
+        <translation type="obsolete">Procento zrn, která jsou „tenká“</translation>
     </message>
     <message>
         <source>Friability</source>
@@ -12341,6 +12401,14 @@ nádob</translation>
     <message>
         <source>Percentage of this ingredient&apos;s extract that brewing yeast can ferment.  Leave blank for 100%.  Set to 0 for lactose, or about 10 for maltodextrin.  Not normally needed for malts.</source>
         <translation type="unfinished">Procento extraktu této přísady, které pivovarské kvasnice dokážou zkvasit.  Pro 100% ponechte prázdné.  Pro laktózu nastavte 0, pro maltodextrin asi 10.  U sladů to obvykle není potřeba.</translation>
+    </message>
+    <message>
+        <source>Fermentable Grain Group</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Percentage of grain that is &quot;thin&quot;</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13964,6 +14032,14 @@ nádob</translation>
     </message>
     <message>
         <source>Target pre-boil volume (which follows the target batch size) - See Boil tab below</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Manual (&amp;Online)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open the online manual, which is for the latest release</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16410,15 +16486,15 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     </message>
     <message>
         <source>Color (SRM)</source>
-        <translation>Barva (SRM)</translation>
+        <translation type="vanished">Barva (SRM)</translation>
     </message>
     <message>
         <source>Carb (vols)</source>
-        <translation>Nasycení (obj.)</translation>
+        <translation type="vanished">Nasycení (obj.)</translation>
     </message>
     <message>
         <source>ABV (pct)</source>
-        <translation>Alkohol (%)</translation>
+        <translation type="vanished">Alkohol (%)</translation>
     </message>
     <message>
         <source>Profile</source>
@@ -16499,6 +16575,18 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     <message>
         <source>You can normally ignore this, but it&apos;s sometimes useful for debugging.</source>
         <translation type="unfinished">Obvykle to můžete ignorovat, ale někdy se to hodí při ladění.</translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation type="unfinished">Barva</translation>
+    </message>
+    <message>
+        <source>Carbonation</source>
+        <translation type="unfinished">Nasycení CO2</translation>
+    </message>
+    <message>
+        <source>ABV (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

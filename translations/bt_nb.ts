@@ -4002,7 +4002,7 @@ Klikk «OK» for å avslutte %2 slik at du kan oppgradere til en nyere versjon.
     </message>
     <message>
         <source>WetLeaf</source>
-        <translation type="unfinished">Våt blomst</translation>
+        <translation type="obsolete">Våt blomst</translation>
     </message>
     <message>
         <source>Powder</source>
@@ -4143,6 +4143,10 @@ Klikk «OK» for å avslutte %2 slik at du kan oppgradere til en nyere versjon.
     <message>
         <source>Six Month Alpha Loss</source>
         <translation type="unfinished">Alfatap over seks måneder</translation>
+    </message>
+    <message>
+        <source>Wet Leaf</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5713,7 +5717,7 @@ Vil du lage en kopi av denne mesken for den oppskriften, slik at du kan gjøre d
     </message>
     <message>
         <source>Phosphoric acid (H₃PO₄)</source>
-        <translation type="unfinished">Fosforsyre (H₃PO₄)</translation>
+        <translation type="obsolete">Fosforsyre (H₃PO₄)</translation>
     </message>
     <message>
         <source>Anhydrous Calcium Chloride (CaCl₂)</source>
@@ -5745,11 +5749,23 @@ Vil du lage en kopi av denne mesken for den oppskriften, slik at du kan gjøre d
     </message>
     <message>
         <source>sulfuric acid (H₂SO₄)</source>
-        <translation type="unfinished">svovelsyre (H₂SO₄)</translation>
+        <translation type="obsolete">svovelsyre (H₂SO₄)</translation>
     </message>
     <message>
         <source>hydrochloric acid (HCl)</source>
-        <translation type="unfinished">saltsyre (HCl)</translation>
+        <translation type="obsolete">saltsyre (HCl)</translation>
+    </message>
+    <message>
+        <source>Phosphoric Acid (H₃PO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sulfuric Acid (H₂SO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hydrochloric Acid (HCl)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7101,11 +7117,11 @@ Loggfilen kan inneholde flere detaljer.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Calories per</source>
-        <translation type="unfinished">Spesifikk varmekapasitet kalorier per</translation>
+        <translation type="obsolete">Spesifikk varmekapasitet kalorier per</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Joules per</source>
-        <translation type="unfinished">Spesifikk varmekapasitet joule per</translation>
+        <translation type="obsolete">Spesifikk varmekapasitet joule per</translation>
     </message>
     <message>
         <source>c/g·C</source>
@@ -7469,11 +7485,11 @@ Programmet avsluttes nå.</translation>
     </message>
     <message>
         <source>Heat Capacity Kilocalories per</source>
-        <translation type="unfinished">Varmekapasitet kilokalorier per</translation>
+        <translation type="obsolete">Varmekapasitet kilokalorier per</translation>
     </message>
     <message>
         <source>Heat Capacity Joules per</source>
-        <translation type="unfinished">Varmekapasitet joule per</translation>
+        <translation type="obsolete">Varmekapasitet joule per</translation>
     </message>
     <message>
         <source>kc/C</source>
@@ -7685,11 +7701,11 @@ Programmet avsluttes nå.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity BTUs per</source>
-        <translation type="unfinished">Spesifikk varmekapasitet BTU per</translation>
+        <translation type="obsolete">Spesifikk varmekapasitet BTU per</translation>
     </message>
     <message>
         <source>Heat Capacity BTUs per</source>
-        <translation type="unfinished">Varmekapasitet BTU per</translation>
+        <translation type="obsolete">Varmekapasitet BTU per</translation>
     </message>
     <message>
         <source>Garetz&apos;s approximation</source>
@@ -7734,6 +7750,46 @@ Programmet avsluttes nå.</translation>
     <message>
         <source>Extremely Cloudy</source>
         <translation type="unfinished">Ekstremt uklar</translation>
+    </message>
+    <message>
+        <source>Could not load the %1 database driver (%2).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that the PostgreSQL client library (libpq.dll) or one of its dependencies is missing from the folder where %1 is installed.  Try re-installing %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PostgreSQL support is not currently included in the Mac version of %1.  For now, you will need to build %1 from source to use PostgreSQL.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that Qt&apos;s PostgreSQL driver, or the PostgreSQL client library (libpq) on which it depends, is not installed.  On Debian, Ubuntu and similar, try installing the libqt6sql6-psql package (eg with &apos;sudo apt install libqt6sql6-psql&apos;).  On openSUSE, the package is qt6-sql-postgresql.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Calories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Kilocalories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11753,7 +11809,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Evaporation Loss</source>
-        <translation type="unfinished">Fordampningstap</translation>
+        <translation type="obsolete">Fordampningstap</translation>
     </message>
     <message>
         <source>Weight</source>
@@ -12057,6 +12113,10 @@ faner</translation>
         <source>The wort or beer you typically lose with hop material, per weight of hops, when you transfer the liquid off the hops -- in addition to the kettle&apos;s (or fermentor&apos;s) own loss, which should therefore not include an allowance for hops.  This depends on your process (eg loose hops or a hop spider, whether you squeeze or drain the hops, whirlpooling) as well as the hops, so it is best measured, eg by weighing the wet hops left behind, or from the shortfall on a hoppy brew.  If left blank, typical values of about 7 ml per gram (6.7 fl oz per oz, or 3.4 qt per lb) for pellets and 5 ml per gram (4.8 fl oz per oz, or 2.4 qt per lb) for leaf hops are used.  (Right-click the field label to change the units shown.)  Wet (fresh) hops and hop extract are not counted.  Kettle hops increase the pre-boil volume a recipe needs; dry hops reduce the volume of beer you can package.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Aging Vessel Notes</source>
+        <translation type="unfinished">Notater om lagringskar</translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -12258,7 +12318,7 @@ faner</translation>
     </message>
     <message>
         <source>Fermantable Grain Group</source>
-        <translation type="unfinished">Korngruppe for gjærbar råvare</translation>
+        <translation type="obsolete">Korngruppe for gjærbar råvare</translation>
     </message>
     <message>
         <source>Producer</source>
@@ -12302,7 +12362,7 @@ faner</translation>
     </message>
     <message>
         <source>Percentage of grain that is &quot;tine&quot;</source>
-        <translation type="unfinished">Andel korn som er «tynt»</translation>
+        <translation type="obsolete">Andel korn som er «tynt»</translation>
     </message>
     <message>
         <source>Friability</source>
@@ -12411,6 +12471,14 @@ faner</translation>
     <message>
         <source>Percentage of this ingredient&apos;s extract that brewing yeast can ferment.  Leave blank for 100%.  Set to 0 for lactose, or about 10 for maltodextrin.  Not normally needed for malts.</source>
         <translation type="unfinished">Andelen av ekstraktet i denne ingrediensen som bryggegjær kan gjære.  La stå tomt for 100%.  Sett til 0 for laktose, eller omtrent 10 for maltodekstrin.  Normalt ikke nødvendig for malt.</translation>
+    </message>
+    <message>
+        <source>Fermentable Grain Group</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Percentage of grain that is &quot;thin&quot;</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14034,6 +14102,14 @@ faner</translation>
     </message>
     <message>
         <source>Target pre-boil volume (which follows the target batch size) - See Boil tab below</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Manual (&amp;Online)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open the online manual, which is for the latest release</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16483,15 +16559,15 @@ Bare mIBU og SMPH gir IBU for humle tilsatt etter kokeslutt (f.eks. whirlpool), 
     </message>
     <message>
         <source>Color (SRM)</source>
-        <translation>Farge (SRM)</translation>
+        <translation type="vanished">Farge (SRM)</translation>
     </message>
     <message>
         <source>Carb (vols)</source>
-        <translation>Karb (Vols)</translation>
+        <translation type="vanished">Karb (Vols)</translation>
     </message>
     <message>
         <source>ABV (pct)</source>
-        <translation>ABV (pst)</translation>
+        <translation type="vanished">ABV (pst)</translation>
     </message>
     <message>
         <source>Profile</source>
@@ -16572,6 +16648,18 @@ Bare mIBU og SMPH gir IBU for humle tilsatt etter kokeslutt (f.eks. whirlpool), 
     <message>
         <source>You can normally ignore this, but it&apos;s sometimes useful for debugging.</source>
         <translation type="unfinished">Dette kan du vanligvis se bort fra, men det er noen ganger nyttig for feilsøking.</translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation type="unfinished">Farge</translation>
+    </message>
+    <message>
+        <source>Carbonation</source>
+        <translation type="unfinished">Karbonering</translation>
+    </message>
+    <message>
+        <source>ABV (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

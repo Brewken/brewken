@@ -4085,7 +4085,7 @@ Feu clic a «D&apos;acord» per tancar %2 i poder actualitzar a una versió més
     </message>
     <message>
         <source>WetLeaf</source>
-        <translation type="unfinished">Flor fresca</translation>
+        <translation type="obsolete">Flor fresca</translation>
     </message>
     <message>
         <source>Powder</source>
@@ -4226,6 +4226,10 @@ Feu clic a «D&apos;acord» per tancar %2 i poder actualitzar a una versió més
     <message>
         <source>Six Month Alpha Loss</source>
         <translation type="unfinished">Pèrdua d&apos;alfa en sis mesos</translation>
+    </message>
+    <message>
+        <source>Wet Leaf</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5811,7 +5815,7 @@ Voleu fer una còpia d&apos;aquesta maceració per a aquesta recepta, de manera 
     </message>
     <message>
         <source>Phosphoric acid (H₃PO₄)</source>
-        <translation type="unfinished">Àcid fosfòric (H₃PO₄)</translation>
+        <translation type="obsolete">Àcid fosfòric (H₃PO₄)</translation>
     </message>
     <message>
         <source>Anhydrous Calcium Chloride (CaCl₂)</source>
@@ -5843,11 +5847,23 @@ Voleu fer una còpia d&apos;aquesta maceració per a aquesta recepta, de manera 
     </message>
     <message>
         <source>sulfuric acid (H₂SO₄)</source>
-        <translation type="unfinished">àcid sulfúric (H₂SO₄)</translation>
+        <translation type="obsolete">àcid sulfúric (H₂SO₄)</translation>
     </message>
     <message>
         <source>hydrochloric acid (HCl)</source>
-        <translation type="unfinished">àcid clorhídric (HCl)</translation>
+        <translation type="obsolete">àcid clorhídric (HCl)</translation>
+    </message>
+    <message>
+        <source>Phosphoric Acid (H₃PO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sulfuric Acid (H₂SO₄)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hydrochloric Acid (HCl)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7207,11 +7223,11 @@ El fitxer de registre pot contenir més detalls.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Calories per</source>
-        <translation type="unfinished">Capacitat calorífica específica en calories per</translation>
+        <translation type="obsolete">Capacitat calorífica específica en calories per</translation>
     </message>
     <message>
         <source>Specific Heat Capacity Joules per</source>
-        <translation type="unfinished">Capacitat calorífica específica en joules per</translation>
+        <translation type="obsolete">Capacitat calorífica específica en joules per</translation>
     </message>
     <message>
         <source>c/g·C</source>
@@ -7575,11 +7591,11 @@ El programa es tancarà ara.</translation>
     </message>
     <message>
         <source>Heat Capacity Kilocalories per</source>
-        <translation type="unfinished">Capacitat calorífica en quilocalories per</translation>
+        <translation type="obsolete">Capacitat calorífica en quilocalories per</translation>
     </message>
     <message>
         <source>Heat Capacity Joules per</source>
-        <translation type="unfinished">Capacitat calorífica en joules per</translation>
+        <translation type="obsolete">Capacitat calorífica en joules per</translation>
     </message>
     <message>
         <source>kc/C</source>
@@ -7791,11 +7807,11 @@ El programa es tancarà ara.</translation>
     </message>
     <message>
         <source>Specific Heat Capacity BTUs per</source>
-        <translation type="unfinished">Capacitat calorífica específica en BTU per</translation>
+        <translation type="obsolete">Capacitat calorífica específica en BTU per</translation>
     </message>
     <message>
         <source>Heat Capacity BTUs per</source>
-        <translation type="unfinished">Capacitat calorífica en BTU per</translation>
+        <translation type="obsolete">Capacitat calorífica en BTU per</translation>
     </message>
     <message>
         <source>Garetz&apos;s approximation</source>
@@ -7840,6 +7856,46 @@ El programa es tancarà ara.</translation>
     <message>
         <source>Extremely Cloudy</source>
         <translation type="unfinished">Extremadament tèrbola</translation>
+    </message>
+    <message>
+        <source>Could not load the %1 database driver (%2).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that the PostgreSQL client library (libpq.dll) or one of its dependencies is missing from the folder where %1 is installed.  Try re-installing %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PostgreSQL support is not currently included in the Mac version of %1.  For now, you will need to build %1 from source to use PostgreSQL.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This usually means that Qt&apos;s PostgreSQL driver, or the PostgreSQL client library (libpq) on which it depends, is not installed.  On Debian, Ubuntu and similar, try installing the libqt6sql6-psql package (eg with &apos;sudo apt install libqt6sql6-psql&apos;).  On openSUSE, the package is qt6-sql-postgresql.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Calories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Specific Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Kilocalories per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity Joules per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11925,7 +11981,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Evaporation Loss</source>
-        <translation type="unfinished">Pèrdua per evaporació</translation>
+        <translation type="obsolete">Pèrdua per evaporació</translation>
     </message>
     <message>
         <source>Weight</source>
@@ -12229,6 +12285,10 @@ recipients opcionals</translation>
         <source>The wort or beer you typically lose with hop material, per weight of hops, when you transfer the liquid off the hops -- in addition to the kettle&apos;s (or fermentor&apos;s) own loss, which should therefore not include an allowance for hops.  This depends on your process (eg loose hops or a hop spider, whether you squeeze or drain the hops, whirlpooling) as well as the hops, so it is best measured, eg by weighing the wet hops left behind, or from the shortfall on a hoppy brew.  If left blank, typical values of about 7 ml per gram (6.7 fl oz per oz, or 3.4 qt per lb) for pellets and 5 ml per gram (4.8 fl oz per oz, or 2.4 qt per lb) for leaf hops are used.  (Right-click the field label to change the units shown.)  Wet (fresh) hops and hop extract are not counted.  Kettle hops increase the pre-boil volume a recipe needs; dry hops reduce the volume of beer you can package.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Aging Vessel Notes</source>
+        <translation type="unfinished">Notes del recipient de maduració</translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -12426,7 +12486,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Fermantable Grain Group</source>
-        <translation type="unfinished">Grup de gra del fermentable</translation>
+        <translation type="obsolete">Grup de gra del fermentable</translation>
     </message>
     <message>
         <source>Producer</source>
@@ -12470,7 +12530,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Percentage of grain that is &quot;tine&quot;</source>
-        <translation type="unfinished">Percentatge de gra «prim»</translation>
+        <translation type="obsolete">Percentatge de gra «prim»</translation>
     </message>
     <message>
         <source>Friability</source>
@@ -12579,6 +12639,14 @@ recipients opcionals</translation>
     <message>
         <source>Percentage of this ingredient&apos;s extract that brewing yeast can ferment.  Leave blank for 100%.  Set to 0 for lactose, or about 10 for maltodextrin.  Not normally needed for malts.</source>
         <translation type="unfinished">Percentatge de l&apos;extracte d&apos;aquest ingredient que pot fermentar el llevat de cervesa. Deixeu-ho en blanc per a 100%. Poseu 0 per a la lactosa, o uns 10 per a la maltodextrina. Normalment no cal per a les maltes.</translation>
+    </message>
+    <message>
+        <source>Fermentable Grain Group</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Percentage of grain that is &quot;thin&quot;</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14202,6 +14270,14 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Target pre-boil volume (which follows the target batch size) - See Boil tab below</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Manual (&amp;Online)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open the online manual, which is for the latest release</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16660,15 +16736,15 @@ Només mIBU i SMPH donen IBU per als llúpols afegits després d&apos;apagar el 
     </message>
     <message>
         <source>Color (SRM)</source>
-        <translation>Color (SRM)</translation>
+        <translation type="vanished">Color (SRM)</translation>
     </message>
     <message>
         <source>Carb (vols)</source>
-        <translation>Carb (vols)</translation>
+        <translation type="vanished">Carb (vols)</translation>
     </message>
     <message>
         <source>ABV (pct)</source>
-        <translation>ABV (pct)</translation>
+        <translation type="vanished">ABV (pct)</translation>
     </message>
     <message>
         <source>Profile</source>
@@ -16749,6 +16825,18 @@ Només mIBU i SMPH donen IBU per als llúpols afegits després d&apos;apagar el 
     <message>
         <source>You can normally ignore this, but it&apos;s sometimes useful for debugging.</source>
         <translation type="unfinished">Normalment podeu ignorar-ho, però de vegades és útil per a la depuració.</translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation type="unfinished">Color</translation>
+    </message>
+    <message>
+        <source>Carbonation</source>
+        <translation type="unfinished">Carbonatació</translation>
+    </message>
+    <message>
+        <source>ABV (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
