@@ -1126,6 +1126,183 @@
     </message>
 </context>
 <context>
+    <name>CatalogTranslations</name>
+    <message>
+        <source>Show only non-zero inventory</source>
+        <translation type="unfinished">Mostra solo le giacenze non nulle</translation>
+    </message>
+</context>
+<context>
+    <name>CommonContextMenusTranslations</name>
+    <message>
+        <source>New</source>
+        <translation type="unfinished">Nuovo</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation type="unfinished">Cartella</translation>
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished">Copia</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation type="unfinished">Elimina</translation>
+    </message>
+    <message>
+        <source>Copy %1</source>
+        <translation type="unfinished">Copia %1</translation>
+    </message>
+    <message>
+        <source>Enter a unique name for the copy of %1.</source>
+        <translation type="unfinished">Inserisci un nome univoco per la copia di %1.</translation>
+    </message>
+    <message>
+        <source>An empty name will skip copying this %1.</source>
+        <translation type="unfinished">Lasciando il nome vuoto, la copia di questo %1 verrà saltata.</translation>
+    </message>
+    <message>
+        <source>Cancel All</source>
+        <translation type="unfinished">Annulla tutto</translation>
+    </message>
+    <message>
+        <source>Delete %1</source>
+        <translation type="unfinished">Elimina %1</translation>
+    </message>
+    <message>
+        <source>Delete %1 #%2 &quot;%3&quot;?</source>
+        <translation type="unfinished">Eliminare %1 n. %2 &quot;%3&quot;?</translation>
+    </message>
+    <message>
+        <source>%1 in use</source>
+        <translation type="unfinished">%1 in uso</translation>
+    </message>
+    <message numerus="yes">
+        <source>Cannot delete this %1, as it is used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform>Impossibile eliminare questo %1, perché è usato in %n ricetta</numerusform>
+            <numerusform>Impossibile eliminare questo %1, perché è usato in %n ricette</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Merge %1 records</source>
+        <translation type="unfinished">Unisci record di %1</translation>
+    </message>
+    <message>
+        <source>%1 records differ</source>
+        <translation type="unfinished">I record di %1 sono diversi</translation>
+    </message>
+    <message numerus="yes">
+        <source>WARNING: %1 records to be merged have %n difference(s).  Do you want to merge anyway?</source>
+        <comment>0</comment>
+        <translation type="unfinished">
+            <numerusform>ATTENZIONE: i record di %1 da unire hanno %n differenza.  Vuoi unirli comunque?</numerusform>
+            <numerusform>ATTENZIONE: i record di %1 da unire hanno %n differenze.  Vuoi unirli comunque?</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Attempt to merge %1 %2 records? (NOTE: &lt;b&gt;This action cannot be undone!&lt;/b&gt;  It is intended for use where the records are identical or as near as makes no difference.  Use on non-identical records risks data loss.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Please make sure you have a backup of your database file before using this function!&lt;/b&gt;</source>
+        <translation type="unfinished">Tentare di unire %1 record di %2? (NOTA: &lt;b&gt;Questa azione non può essere annullata!&lt;/b&gt;  È pensata per i casi in cui i record sono identici o quasi.  Usarla su record non identici comporta il rischio di perdere dati.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Assicurati di avere un backup del file del database prima di usare questa funzione!&lt;/b&gt;</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n field(s) differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</source>
+        <comment>0</comment>
+        <translation type="unfinished">
+            <numerusform>%n campo è diverso tra %1 n. %2 e %1 n. %3.  Se continui, %1 n. %3 verrà eliminato e tutti i suoi utilizzi verranno sostituiti da %1 n. %2.  L&apos;operazione &lt;b&gt;non può&lt;/b&gt; essere annullata.&lt;br&gt;&lt;br&gt;%4</numerusform>
+            <numerusform>%n campi sono diversi tra %1 n. %2 e %1 n. %3.  Se continui, %1 n. %3 verrà eliminato e tutti i suoi utilizzi verranno sostituiti da %1 n. %2.  L&apos;operazione &lt;b&gt;non può&lt;/b&gt; essere annullata.&lt;br&gt;&lt;br&gt;%4</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Stock Purchase</source>
+        <translation type="unfinished">Acquisto di scorte</translation>
+    </message>
+    <message>
+        <source>Add to recipe</source>
+        <translation type="unfinished">Aggiungi alla ricetta</translation>
+    </message>
+    <message>
+        <source>Set for recipe</source>
+        <translation type="unfinished">Imposta per la ricetta</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation type="unfinished">Modifica</translation>
+    </message>
+    <message>
+        <source>Show stock purchases</source>
+        <translation type="unfinished">Mostra acquisti di scorte</translation>
+    </message>
+    <message>
+        <source>Merge selected</source>
+        <translation type="unfinished">Unisci selezionati</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation type="unfinished">Rinomina</translation>
+    </message>
+    <message>
+        <source>%1 name</source>
+        <translation type="unfinished">Nome %1</translation>
+    </message>
+    <message>
+        <source>%1 name:</source>
+        <translation type="unfinished">Nome %1:</translation>
+    </message>
+    <message>
+        <source>Change %1 Name</source>
+        <translation type="unfinished">Cambia nome %1</translation>
+    </message>
+    <message>
+        <source>Snapshots</source>
+        <translation type="unfinished">Istantanee</translation>
+    </message>
+    <message>
+        <source>Show Snapshots</source>
+        <translation type="unfinished">Mostra istantanee</translation>
+    </message>
+    <message>
+        <source>Hide Snapshots</source>
+        <translation type="unfinished">Nascondi istantanee</translation>
+    </message>
+    <message>
+        <source>Detach Recipe</source>
+        <translation type="unfinished">Scollega ricetta</translation>
+    </message>
+    <message>
+        <source>Snapshot Recipe</source>
+        <translation type="unfinished">Istantanea ricetta</translation>
+    </message>
+    <message>
+        <source>Brew It!</source>
+        <translation type="unfinished">Fai la cotta!</translation>
+    </message>
+    <message>
+        <source>Brew again</source>
+        <translation type="unfinished">Rifai la cotta</translation>
+    </message>
+    <message>
+        <source>Change date</source>
+        <translation type="unfinished">Cambia data</translation>
+    </message>
+    <message>
+        <source>Nothing to Export</source>
+        <translation type="unfinished">Niente da esportare</translation>
+    </message>
+    <message>
+        <source>Nothing is selected or none of the selected things can be exported</source>
+        <translation type="unfinished">Non è selezionato nulla oppure nessuno degli elementi selezionati può essere esportato</translation>
+    </message>
+    <message>
+        <source>Export (to dotBeer, BeerXML or BeerJSON)</source>
+        <translation type="unfinished">Esporta (in dotBeer, BeerXML o BeerJSON)</translation>
+    </message>
+    <message>
+        <source>Import (from dotBeer, BeerXML or BeerJSON)</source>
+        <translation type="unfinished">Importa (da dotBeer, BeerXML o BeerJSON)</translation>
+    </message>
+</context>
+<context>
     <name>ConverterTool</name>
     <message>
         <source>Converter Tool</source>
@@ -2543,22 +2720,6 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
 <context>
     <name>Derived</name>
     <message>
-        <source>New</source>
-        <translation type="unfinished">Nuovo</translation>
-    </message>
-    <message>
-        <source>Folder</source>
-        <translation type="unfinished">Cartella</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation type="unfinished">Copia</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation type="unfinished">Elimina</translation>
-    </message>
-    <message>
         <source>Export</source>
         <translation type="obsolete">Esporta</translation>
     </message>
@@ -2567,296 +2728,10 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
         <translation type="obsolete">Importa</translation>
     </message>
     <message>
-        <source>Copy %1</source>
-        <translation type="unfinished">Copia %1</translation>
-    </message>
-    <message>
-        <source>Enter a unique name for the copy of %1.</source>
-        <translation type="unfinished">Inserisci un nome univoco per la copia di %1.</translation>
-    </message>
-    <message>
-        <source>An empty name will skip copying this %1.</source>
-        <translation type="unfinished">Lasciando il nome vuoto, la copia di questo %1 verrà saltata.</translation>
-    </message>
-    <message>
-        <source>Cancel All</source>
-        <translation type="unfinished">Annulla tutto</translation>
-    </message>
-    <message>
-        <source>Delete %1</source>
-        <translation type="unfinished">Elimina %1</translation>
-    </message>
-    <message>
         <source>Delete %1 %2?</source>
         <translation type="obsolete">Rimuovere %1 %2 ?</translation>
     </message>
-    <message>
-        <source>Folder name</source>
-        <translation type="unfinished">Nome cartella</translation>
-    </message>
-    <message>
-        <source>Folder name:</source>
-        <translation type="unfinished">Nome cartella:</translation>
-    </message>
-    <message>
-        <source>Bad Name</source>
-        <translation type="unfinished">Nome non valido</translation>
-    </message>
-    <message>
-        <source>A folder name must have at least one non-whitespace character in it</source>
-        <translation type="unfinished">Il nome di una cartella deve contenere almeno un carattere diverso dallo spazio</translation>
-    </message>
-    <message>
-        <source>A folder name must have at least one non-/ character in it</source>
-        <translation type="unfinished">Il nome di una cartella deve contenere almeno un carattere diverso da /</translation>
-    </message>
-    <message>
-        <source>Remove %1</source>
-        <translation type="unfinished">Rimuovi %1</translation>
-    </message>
-    <message>
-        <source>Delete %1 #%2 &quot;%3&quot;?</source>
-        <translation type="unfinished">Eliminare %1 n. %2 &quot;%3&quot;?</translation>
-    </message>
-    <message>
-        <source>%1 in use</source>
-        <translation type="unfinished">%1 in uso</translation>
-    </message>
-    <message numerus="yes">
-        <source>Cannot delete this %1, as it is used in %n recipe(s)</source>
-        <translation type="unfinished">
-            <numerusform>Impossibile eliminare questo %1, perché è usato in %n ricetta</numerusform>
-            <numerusform>Impossibile eliminare questo %1, perché è usato in %n ricette</numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Invalid!</source>
-        <translation type="unfinished">Non valido!</translation>
-    </message>
-    <message>
-        <source>Merge %1 records</source>
-        <translation type="unfinished">Unisci record di %1</translation>
-    </message>
-    <message>
-        <source>%1 records differ</source>
-        <translation type="unfinished">I record di %1 sono diversi</translation>
-    </message>
-    <message numerus="yes">
-        <source>WARNING: %1 records to be merged have %n difference(s).  Do you want to merge anyway?</source>
-        <comment>0</comment>
-        <translation type="unfinished">
-            <numerusform>ATTENZIONE: i record di %1 da unire hanno %n differenza.  Vuoi unirli comunque?</numerusform>
-            <numerusform>ATTENZIONE: i record di %1 da unire hanno %n differenze.  Vuoi unirli comunque?</numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Attempt to merge %1 %2 records? (NOTE: &lt;b&gt;This action cannot be undone!&lt;/b&gt;  It is intended for use where the records are identical or as near as makes no difference.  Use on non-identical records risks data loss.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Please make sure you have a backup of your database file before using this function!&lt;/b&gt;</source>
-        <translation type="unfinished">Tentare di unire %1 record di %2? (NOTA: &lt;b&gt;Questa azione non può essere annullata!&lt;/b&gt;  È pensata per i casi in cui i record sono identici o quasi.  Usarla su record non identici comporta il rischio di perdere dati.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Assicurati di avere un backup del file del database prima di usare questa funzione!&lt;/b&gt;</translation>
-    </message>
-    <message numerus="yes">
-        <source>%n field(s) differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</source>
-        <comment>0</comment>
-        <translation type="unfinished">
-            <numerusform>%n campo è diverso tra %1 n. %2 e %1 n. %3.  Se continui, %1 n. %3 verrà eliminato e tutti i suoi utilizzi verranno sostituiti da %1 n. %2.  L&apos;operazione &lt;b&gt;non può&lt;/b&gt; essere annullata.&lt;br&gt;&lt;br&gt;%4</numerusform>
-            <numerusform>%n campi sono diversi tra %1 n. %2 e %1 n. %3.  Se continui, %1 n. %3 verrà eliminato e tutti i suoi utilizzi verranno sostituiti da %1 n. %2.  L&apos;operazione &lt;b&gt;non può&lt;/b&gt; essere annullata.&lt;br&gt;&lt;br&gt;%4</numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Owner ID</source>
-        <translation type="unfinished">ID proprietario</translation>
-    </message>
-    <message>
-        <source>Amount</source>
-        <translation type="unfinished">Quantità</translation>
-    </message>
-    <message>
-        <source>Is Weight</source>
-        <translation type="unfinished">È un peso</translation>
-    </message>
-    <message>
-        <source>Measure</source>
-        <translation type="unfinished">Misura</translation>
-    </message>
-    <message>
-        <source>Quantity</source>
-        <translation type="unfinished">Quantità</translation>
-    </message>
-    <message>
-        <source>Unit</source>
-        <translation type="unfinished">Unità</translation>
-    </message>
-    <message>
-        <source>Ramp Time</source>
-        <translation type="unfinished">Tempo di rampa</translation>
-    </message>
-    <message>
-        <source>Start Temperature</source>
-        <translation type="unfinished">Temperatura iniziale</translation>
-    </message>
-    <message>
-        <source>Step Time</source>
-        <translation type="unfinished">Durata passo</translation>
-    </message>
-    <message>
-        <source>№ Steps</source>
-        <translation type="unfinished">N. passi</translation>
-    </message>
-    <message>
-        <source>Steps</source>
-        <translation type="unfinished">Passi</translation>
-    </message>
-    <message>
-        <source>Ingredient ID</source>
-        <translation type="unfinished">ID ingrediente</translation>
-    </message>
-    <message>
-        <source>Amount Ordered</source>
-        <translation type="unfinished">Quantità ordinata</translation>
-    </message>
-    <message>
-        <source>Amount Received</source>
-        <translation type="unfinished">Quantità ricevuta</translation>
-    </message>
-    <message>
-        <source>Amount Remaining</source>
-        <translation type="unfinished">Quantità rimanente</translation>
-    </message>
-    <message>
-        <source>Amount Used</source>
-        <translation type="unfinished">Quantità usata</translation>
-    </message>
-    <message>
-        <source>Number</source>
-        <translation type="unfinished">Numero</translation>
-    </message>
-    <message>
-        <source>Quantity Remaining</source>
-        <translation type="unfinished">Quantità rimanente</translation>
-    </message>
-    <message>
-        <source>Show only non-zero inventory</source>
-        <translation type="unfinished">Mostra solo le giacenze non nulle</translation>
-    </message>
-    <message>
-        <source>Stock Purchase</source>
-        <translation type="unfinished">Acquisto di scorte</translation>
-    </message>
-    <message>
-        <source>Add to recipe</source>
-        <translation type="unfinished">Aggiungi alla ricetta</translation>
-    </message>
-    <message>
-        <source>Set for recipe</source>
-        <translation type="unfinished">Imposta per la ricetta</translation>
-    </message>
-    <message>
-        <source>Edit</source>
-        <translation type="unfinished">Modifica</translation>
-    </message>
-    <message>
-        <source>Show stock purchases</source>
-        <translation type="unfinished">Mostra acquisti di scorte</translation>
-    </message>
-    <message>
-        <source>Merge selected</source>
-        <translation type="unfinished">Unisci selezionati</translation>
-    </message>
-    <message>
-        <source>Rename</source>
-        <translation type="unfinished">Rinomina</translation>
-    </message>
-    <message>
-        <source>%1 name</source>
-        <translation type="unfinished">Nome %1</translation>
-    </message>
-    <message>
-        <source>%1 name:</source>
-        <translation type="unfinished">Nome %1:</translation>
-    </message>
-    <message>
-        <source>Change %1 Name</source>
-        <translation type="unfinished">Cambia nome %1</translation>
-    </message>
-    <message>
-        <source>Snapshots</source>
-        <translation type="unfinished">Istantanee</translation>
-    </message>
-    <message>
-        <source>Show Snapshots</source>
-        <translation type="unfinished">Mostra istantanee</translation>
-    </message>
-    <message>
-        <source>Hide Snapshots</source>
-        <translation type="unfinished">Nascondi istantanee</translation>
-    </message>
-    <message>
-        <source>Detach Recipe</source>
-        <translation type="unfinished">Scollega ricetta</translation>
-    </message>
-    <message>
-        <source>Snapshot Recipe</source>
-        <translation type="unfinished">Istantanea ricetta</translation>
-    </message>
-    <message>
-        <source>Brew It!</source>
-        <translation type="unfinished">Fai la cotta!</translation>
-    </message>
-    <message>
-        <source>Brew again</source>
-        <translation type="unfinished">Rifai la cotta</translation>
-    </message>
-    <message>
-        <source>Change date</source>
-        <translation type="unfinished">Cambia data</translation>
-    </message>
-    <message>
-        <source>Contained in Folder</source>
-        <translation type="unfinished">Contenuto nella cartella</translation>
-    </message>
-    <message>
-        <source>Contained in Folder ID</source>
-        <translation type="unfinished">ID cartella contenitore</translation>
-    </message>
-    <message>
-        <source>Invalid Name</source>
-        <translation type="unfinished">Nome non valido</translation>
-    </message>
-    <message>
-        <source>Folder name cannot be blank (and cannot contain &apos;/&apos;)</source>
-        <translation type="unfinished">Il nome della cartella non può essere vuoto (né contenere &apos;/&apos;)</translation>
-    </message>
-    <message>
-        <source>Nothing to Export</source>
-        <translation type="unfinished">Niente da esportare</translation>
-    </message>
-    <message>
-        <source>Nothing is selected or none of the selected things can be exported</source>
-        <translation type="unfinished">Non è selezionato nulla oppure nessuno degli elementi selezionati può essere esportato</translation>
-    </message>
-    <message>
-        <source>Export (to dotBeer, BeerXML or BeerJSON)</source>
-        <translation type="unfinished">Esporta (in dotBeer, BeerXML o BeerJSON)</translation>
-    </message>
-    <message>
-        <source>Import (from dotBeer, BeerXML or BeerJSON)</source>
-        <translation type="unfinished">Importa (da dotBeer, BeerXML o BeerJSON)</translation>
-    </message>
-    <message>
-        <source>Contained in Folder Path</source>
-        <translation type="unfinished">Percorso della cartella contenitore</translation>
-    </message>
-    <message>
-        <source>Locked</source>
-        <translation type="unfinished">Bloccato</translation>
-    </message>
-</context>
-<context>
-    <name>Derived::StockUseClass</name>
-    <message>
-        <source>Use of %1 in %2</source>
-        <translation type="unfinished">Uso di %1 in %2</translation>
-    </message>
-</context>
+    </context>
 <context>
     <name>EditorBase</name>
     <message>
@@ -2866,6 +2741,87 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     <message>
         <source>You have made changes to %1 &quot;%2&quot; that have not been saved.  Discard them?</source>
         <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>EditorTranslations</name>
+    <message>
+        <source>%1 #%2</source>
+        <translation type="unfinished">%1 n. %2</translation>
+    </message>
+    <message>
+        <source>This new %1 will be used by this recipe when you click Save.</source>
+        <translation type="unfinished">Questo nuovo %1 verrà usato da questa ricetta quando fai clic su Salva.</translation>
+    </message>
+    <message>
+        <source>Unlock %1?</source>
+        <translation type="unfinished">Sbloccare %1?</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to unlock &quot;%1&quot;?</source>
+        <translation type="unfinished">Vuoi davvero sbloccare &quot;%1&quot;?</translation>
+    </message>
+    <message>
+        <source>Locking is there to stop this %1 being changed by accident.  If you want to make changes for one recipe, it is usually better to make a copy for that recipe instead.
+
+%2</source>
+        <translation type="unfinished">Il blocco serve a evitare che questo %1 venga modificato per errore.  Se vuoi fare modifiche per una ricetta, di solito è meglio creare una copia per quella ricetta.
+
+%2</translation>
+    </message>
+    <message>
+        <source>Unlock</source>
+        <translation type="unfinished">Sblocca</translation>
+    </message>
+    <message>
+        <source>Recipe is locked</source>
+        <translation type="unfinished">La ricetta è bloccata</translation>
+    </message>
+    <message>
+        <source>This recipe is locked, so you cannot add a %1 to it.</source>
+        <translation type="unfinished">Questa ricetta è bloccata, quindi non puoi aggiungervi un %1.</translation>
+    </message>
+    <message>
+        <source>%1 for %2</source>
+        <translation type="unfinished">%1 per %2</translation>
+    </message>
+</context>
+<context>
+    <name>EnumeratedItemsWidgetTranslations</name>
+    <message>
+        <source>Remove %1</source>
+        <translation type="unfinished">Rimuovi %1</translation>
+    </message>
+    <message>
+        <source>Add %1</source>
+        <translation type="unfinished">Aggiungi %1</translation>
+    </message>
+    <message>
+        <source>Remove selected %1</source>
+        <translation type="unfinished">Rimuovi %1 selezionato</translation>
+    </message>
+    <message>
+        <source>Move selected %1 up</source>
+        <translation type="unfinished">Sposta su %1 selezionato</translation>
+    </message>
+    <message>
+        <source>Move selected %1 down</source>
+        <translation type="unfinished">Sposta giù %1 selezionato</translation>
+    </message>
+    <message>
+        <source>Edit selected %1</source>
+        <translation type="unfinished">Modifica %1 selezionato</translation>
+    </message>
+</context>
+<context>
+    <name>EnumeratedTranslations</name>
+    <message>
+        <source>Owner ID</source>
+        <translation type="unfinished">ID proprietario</translation>
+    </message>
+    <message>
+        <source>Number</source>
+        <translation type="unfinished">Numero</translation>
     </message>
 </context>
 <context>
@@ -3943,6 +3899,21 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     </message>
 </context>
 <context>
+    <name>FolderPropertyTranslations</name>
+    <message>
+        <source>Contained in Folder</source>
+        <translation type="unfinished">Contenuto nella cartella</translation>
+    </message>
+    <message>
+        <source>Contained in Folder ID</source>
+        <translation type="unfinished">ID cartella contenitore</translation>
+    </message>
+    <message>
+        <source>Contained in Folder Path</source>
+        <translation type="unfinished">Percorso della cartella contenitore</translation>
+    </message>
+</context>
+<context>
     <name>HelpDialog</name>
     <message>
         <source>Online Help</source>
@@ -4522,10 +4493,34 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     </message>
 </context>
 <context>
-    <name>IngredientName</name>
+    <name>IngredientAmountTranslations</name>
     <message>
-        <source>Purchase of %1 </source>
-        <translation type="unfinished">Acquisto di %1 </translation>
+        <source>Invalid!</source>
+        <translation type="unfinished">Non valido!</translation>
+    </message>
+    <message>
+        <source>Amount</source>
+        <translation type="unfinished">Quantità</translation>
+    </message>
+    <message>
+        <source>Is Weight</source>
+        <translation type="unfinished">È un peso</translation>
+    </message>
+    <message>
+        <source>Measure</source>
+        <translation type="unfinished">Misura</translation>
+    </message>
+    <message>
+        <source>Quantity</source>
+        <translation type="unfinished">Quantità</translation>
+    </message>
+    <message>
+        <source>Unit</source>
+        <translation type="unfinished">Unità</translation>
+    </message>
+    <message>
+        <source>Ingredient ID</source>
+        <translation type="unfinished">ID ingrediente</translation>
     </message>
 </context>
 <context>
@@ -4608,29 +4603,6 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     </message>
 </context>
 <context>
-    <name>Item</name>
-    <message>
-        <source>Add %1</source>
-        <translation type="unfinished">Aggiungi %1</translation>
-    </message>
-    <message>
-        <source>Remove selected %1</source>
-        <translation type="unfinished">Rimuovi %1 selezionato</translation>
-    </message>
-    <message>
-        <source>Move selected %1 up</source>
-        <translation type="unfinished">Sposta su %1 selezionato</translation>
-    </message>
-    <message>
-        <source>Move selected %1 down</source>
-        <translation type="unfinished">Sposta giù %1 selezionato</translation>
-    </message>
-    <message>
-        <source>Edit selected %1</source>
-        <translation type="unfinished">Modifica %1 selezionato</translation>
-    </message>
-</context>
-<context>
     <name>LockAndShareBar</name>
     <message>
         <source>Make a copy for this recipe</source>
@@ -4655,6 +4627,13 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     <message>
         <source>Prevent this from being changed.  You will still be able to use it in recipes, and to make copies of it.</source>
         <translation type="unfinished">Impedisce che venga modificato.  Potrai comunque usarlo nelle ricette e farne delle copie.</translation>
+    </message>
+</context>
+<context>
+    <name>LockablePropertyTranslations</name>
+    <message>
+        <source>Locked</source>
+        <translation type="unfinished">Bloccato</translation>
     </message>
 </context>
 <context>
@@ -5025,6 +5004,34 @@ Se hai bisogno di aiuto, apri una segnalazione su %1</translation>
     <message>
         <source>Could not open the user manual.  You can read it online at %1</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change %1 on %2 Recipe</source>
+        <translation type="unfinished">Cambia %1 nella ricetta %2</translation>
+    </message>
+    <message>
+        <source>Use a copy of mash?</source>
+        <translation type="unfinished">Usare una copia dell&apos;ammostamento?</translation>
+    </message>
+    <message>
+        <source>The mash &quot;%1&quot; adjusts automatically to the recipe that uses it (&quot;%2&quot;), so it can&apos;t be shared with another recipe.</source>
+        <translation type="unfinished">L&apos;ammostamento &quot;%1&quot; si regola automaticamente in base alla ricetta che lo usa (&quot;%2&quot;), quindi non può essere condiviso con un&apos;altra ricetta.</translation>
+    </message>
+    <message>
+        <source>Do you want to use a copy of it for this recipe?</source>
+        <translation type="unfinished">Vuoi usarne una copia per questa ricetta?</translation>
+    </message>
+    <message>
+        <source>Use a copy</source>
+        <translation type="unfinished">Usa una copia</translation>
+    </message>
+    <message>
+        <source>Use equipment sizes?</source>
+        <translation type="unfinished">Usare le dimensioni dell&apos;attrezzatura?</translation>
+    </message>
+    <message>
+        <source>Would you like to set the recipe&apos;s batch size to %1 and pre-boil size to %2, as specified by the equipment &quot;%3&quot;?</source>
+        <translation type="unfinished">Vuoi impostare il volume del lotto della ricetta a %1 e il volume pre-bollitura a %2, come specificato dall&apos;attrezzatura &quot;%3&quot;?</translation>
     </message>
 </context>
 <context>
@@ -5977,142 +5984,10 @@ Vuoi creare una copia di questo ammostamento per quella ricetta, così da poterl
 <context>
     <name>NE</name>
     <message>
-        <source>Change %1 %2</source>
-        <translation type="unfinished">Cambia %1 %2</translation>
-    </message>
-    <message>
-        <source>Change %1 on %2 Recipe</source>
-        <translation type="unfinished">Cambia %1 nella ricetta %2</translation>
-    </message>
-    <message>
         <source>Name</source>
         <translation type="obsolete">Nome</translation>
     </message>
-    <message>
-        <source>%1 #%2</source>
-        <translation type="unfinished">%1 n. %2</translation>
-    </message>
-    <message>
-        <source>This new %1 will be used by this recipe when you click Save.</source>
-        <translation type="unfinished">Questo nuovo %1 verrà usato da questa ricetta quando fai clic su Salva.</translation>
-    </message>
-    <message>
-        <source>Unlock %1?</source>
-        <translation type="unfinished">Sbloccare %1?</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to unlock &quot;%1&quot;?</source>
-        <translation type="unfinished">Vuoi davvero sbloccare &quot;%1&quot;?</translation>
-    </message>
-    <message>
-        <source>Locking is there to stop this %1 being changed by accident.  If you want to make changes for one recipe, it is usually better to make a copy for that recipe instead.
-
-%2</source>
-        <translation type="unfinished">Il blocco serve a evitare che questo %1 venga modificato per errore.  Se vuoi fare modifiche per una ricetta, di solito è meglio creare una copia per quella ricetta.
-
-%2</translation>
-    </message>
-    <message>
-        <source>Unlock</source>
-        <translation type="unfinished">Sblocca</translation>
-    </message>
-    <message>
-        <source>Recipe is locked</source>
-        <translation type="unfinished">La ricetta è bloccata</translation>
-    </message>
-    <message>
-        <source>This recipe is locked, so you cannot add a %1 to it.</source>
-        <translation type="unfinished">Questa ricetta è bloccata, quindi non puoi aggiungervi un %1.</translation>
-    </message>
-    <message>
-        <source>%1 for %2</source>
-        <translation type="unfinished">%1 per %2</translation>
-    </message>
-    <message>
-        <source>%1 (copy for %2)</source>
-        <translation type="unfinished">%1 (copia per %2)</translation>
-    </message>
-    <message>
-        <source>It is locked, so it cannot be changed.</source>
-        <translation type="unfinished">È bloccato, quindi non può essere modificato.</translation>
-    </message>
-    <message numerus="yes">
-        <source>It cannot be changed because it is used by %n locked recipe(s): %1.</source>
-        <translation type="unfinished">
-            <numerusform>Non può essere modificato perché è usato da %n ricetta bloccata: %1.</numerusform>
-            <numerusform>Non può essere modificato perché è usato da %n ricette bloccate: %1.</numerusform>
-        </translation>
-    </message>
-    <message>
-        <source>Any changes you make here will affect all of them.</source>
-        <translation type="unfinished">Qualsiasi modifica fatta qui avrà effetto su tutte.</translation>
-    </message>
-    <message>
-        <source>It cannot be changed because the recipe &quot;%1&quot; is locked.</source>
-        <translation type="unfinished">Non può essere modificato perché la ricetta &quot;%1&quot; è bloccata.</translation>
-    </message>
-    <message>
-        <source>Use a copy of mash?</source>
-        <translation type="unfinished">Usare una copia dell&apos;ammostamento?</translation>
-    </message>
-    <message>
-        <source>The mash &quot;%1&quot; adjusts automatically to the recipe that uses it (&quot;%2&quot;), so it can&apos;t be shared with another recipe.</source>
-        <translation type="unfinished">L&apos;ammostamento &quot;%1&quot; si regola automaticamente in base alla ricetta che lo usa (&quot;%2&quot;), quindi non può essere condiviso con un&apos;altra ricetta.</translation>
-    </message>
-    <message>
-        <source>Do you want to use a copy of it for this recipe?</source>
-        <translation type="unfinished">Vuoi usarne una copia per questa ricetta?</translation>
-    </message>
-    <message>
-        <source>Use a copy</source>
-        <translation type="unfinished">Usa una copia</translation>
-    </message>
-    <message>
-        <source>Use equipment sizes?</source>
-        <translation type="unfinished">Usare le dimensioni dell&apos;attrezzatura?</translation>
-    </message>
-    <message>
-        <source>Would you like to set the recipe&apos;s batch size to %1 and pre-boil size to %2, as specified by the equipment &quot;%3&quot;?</source>
-        <translation type="unfinished">Vuoi impostare il volume del lotto della ricetta a %1 e il volume pre-bollitura a %2, come specificato dall&apos;attrezzatura &quot;%3&quot;?</translation>
-    </message>
-    <message>
-        <source>Change Batch Size</source>
-        <translation type="unfinished">Cambia volume del lotto</translation>
-    </message>
-    <message>
-        <source>Change Pre-Boil Size</source>
-        <translation type="unfinished">Cambia volume pre-bollitura</translation>
-    </message>
-    <message>
-        <source>%1 not used by any recipe.</source>
-        <translation type="unfinished">%1 non usato da alcuna ricetta.</translation>
-    </message>
-    <message>
-        <source>%1 used only by one recipe (%2)%3.</source>
-        <translation type="unfinished">%1 usato solo da una ricetta (%2)%3.</translation>
-    </message>
-    <message numerus="yes">
-        <source>%1 also used by %n other recipe(s): %2.</source>
-        <translation type="unfinished">
-            <numerusform>%1 usato anche da %n altra ricetta: %2.</numerusform>
-            <numerusform>%1 usato anche da altre %n ricette: %2.</numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <source>%1 used by %n recipe(s): %2.</source>
-        <translation type="unfinished">
-            <numerusform>%1 usato da %n ricetta: %2.</numerusform>
-            <numerusform>%1 usato da %n ricette: %2.</numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <source>Note that this includes %n locked recipe(s): %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-</context>
+    </context>
 <context>
     <name>NamedEntity</name>
     <message>
@@ -6141,7 +6016,7 @@ Vuoi creare una copia di questo ammostamento per quella ricetta, così da poterl
     </message>
 </context>
 <context>
-    <name>ObjectStoreUtils::NE</name>
+    <name>ObjectStoreUtilsTranslations</name>
     <message>
         <source>Unnamed %1</source>
         <translation type="unfinished">%1 senza nome</translation>
@@ -6455,7 +6330,7 @@ Vuoi creare una copia di questo ammostamento per quella ricetta, così da poterl
     </message>
 </context>
 <context>
-    <name>Owner</name>
+    <name>OwnedSetTranslations</name>
     <message>
         <source>Items</source>
         <translation type="unfinished">Elementi</translation>
@@ -6486,6 +6361,13 @@ Vuoi creare una copia di questo ammostamento per quella ricetta, così da poterl
     <message>
         <source>File %1 filename could not be saved</source>
         <translation type="unfinished">Impossibile salvare il file %1</translation>
+    </message>
+</context>
+<context>
+    <name>PropertyHelperTranslations</name>
+    <message>
+        <source>Change %1 %2</source>
+        <translation type="unfinished">Cambia %1 %2</translation>
     </message>
 </context>
 <context>
@@ -8492,6 +8374,13 @@ You anticipate losing %1 with the hops.</source>
 Allow for losing about %1 between the fermenter and packaging (what is left in the fermenter, including with any dry hops, and in any aging or packaging vessel).</source>
         <translation type="unfinished"></translation>
     </message>
+    <message numerus="yes">
+        <source>Used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform>Usato in %n ricetta</numerusform>
+            <numerusform>Usato in %n ricette</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -9336,6 +9225,61 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
 </context>
 <context>
+    <name>RecipeUtilsTranslations</name>
+    <message>
+        <source>%1 (copy for %2)</source>
+        <translation type="unfinished">%1 (copia per %2)</translation>
+    </message>
+    <message>
+        <source>It is locked, so it cannot be changed.</source>
+        <translation type="unfinished">È bloccato, quindi non può essere modificato.</translation>
+    </message>
+    <message numerus="yes">
+        <source>It cannot be changed because it is used by %n locked recipe(s): %1.</source>
+        <translation type="unfinished">
+            <numerusform>Non può essere modificato perché è usato da %n ricetta bloccata: %1.</numerusform>
+            <numerusform>Non può essere modificato perché è usato da %n ricette bloccate: %1.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Any changes you make here will affect all of them.</source>
+        <translation type="unfinished">Qualsiasi modifica fatta qui avrà effetto su tutte.</translation>
+    </message>
+    <message>
+        <source>It cannot be changed because the recipe &quot;%1&quot; is locked.</source>
+        <translation type="unfinished">Non può essere modificato perché la ricetta &quot;%1&quot; è bloccata.</translation>
+    </message>
+    <message>
+        <source>%1 not used by any recipe.</source>
+        <translation type="unfinished">%1 non usato da alcuna ricetta.</translation>
+    </message>
+    <message>
+        <source>%1 used only by one recipe (%2)%3.</source>
+        <translation type="unfinished">%1 usato solo da una ricetta (%2)%3.</translation>
+    </message>
+    <message numerus="yes">
+        <source>%1 also used by %n other recipe(s): %2.</source>
+        <translation type="unfinished">
+            <numerusform>%1 usato anche da %n altra ricetta: %2.</numerusform>
+            <numerusform>%1 usato anche da altre %n ricette: %2.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%1 used by %n recipe(s): %2.</source>
+        <translation type="unfinished">
+            <numerusform>%1 usato da %n ricetta: %2.</numerusform>
+            <numerusform>%1 usato da %n ricette: %2.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Note that this includes %n locked recipe(s): %1.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+</context>
+<context>
     <name>RecipeWaterWidget</name>
     <message>
         <source>Minimum expected concentration is %1 ppm</source>
@@ -9596,6 +9540,32 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
 </context>
 <context>
+    <name>StepOwnerTranslations</name>
+    <message>
+        <source>№ Steps</source>
+        <translation type="unfinished">N. passi</translation>
+    </message>
+    <message>
+        <source>Steps</source>
+        <translation type="unfinished">Passi</translation>
+    </message>
+</context>
+<context>
+    <name>StepTranslations</name>
+    <message>
+        <source>Ramp Time</source>
+        <translation type="unfinished">Tempo di rampa</translation>
+    </message>
+    <message>
+        <source>Start Temperature</source>
+        <translation type="unfinished">Temperatura iniziale</translation>
+    </message>
+    <message>
+        <source>Step Time</source>
+        <translation type="unfinished">Durata passo</translation>
+    </message>
+</context>
+<context>
     <name>StockPurchase</name>
     <message>
         <source>Date Ordered</source>
@@ -9686,6 +9656,37 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
 </context>
 <context>
+    <name>StockPurchaseTranslations</name>
+    <message>
+        <source>Amount Ordered</source>
+        <translation type="unfinished">Quantità ordinata</translation>
+    </message>
+    <message>
+        <source>Amount Received</source>
+        <translation type="unfinished">Quantità ricevuta</translation>
+    </message>
+    <message>
+        <source>Amount Remaining</source>
+        <translation type="unfinished">Quantità rimanente</translation>
+    </message>
+    <message>
+        <source>Quantity Remaining</source>
+        <translation type="unfinished">Quantità rimanente</translation>
+    </message>
+    <message>
+        <source>Use of %1 in %2</source>
+        <translation type="unfinished">Uso di %1 in %2</translation>
+    </message>
+    <message>
+        <source>%1 Stock Purchase</source>
+        <translation type="unfinished">Acquisto di scorte (%1)</translation>
+    </message>
+    <message>
+        <source>Purchase of %1 (%2)</source>
+        <translation type="unfinished">Acquisto di %1 (%2)</translation>
+    </message>
+</context>
+<context>
     <name>StockPurchaseYeastEditor</name>
     <message>
         <source>Yeast Stock Purchase Editor</source>
@@ -9758,6 +9759,21 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>%1 Stock Use Editor</source>
         <translation type="unfinished">Editor uso delle scorte di %1</translation>
+    </message>
+</context>
+<context>
+    <name>StockUseTranslations</name>
+    <message>
+        <source>Amount Remaining</source>
+        <translation type="unfinished">Quantità rimanente</translation>
+    </message>
+    <message>
+        <source>Amount Used</source>
+        <translation type="unfinished">Quantità usata</translation>
+    </message>
+    <message>
+        <source>Quantity Remaining</source>
+        <translation type="unfinished">Quantità rimanente</translation>
     </message>
 </context>
 <context>
@@ -9942,16 +9958,6 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Category</source>
         <translation type="obsolete">Categoria</translation>
-    </message>
-</context>
-<context>
-    <name>T</name>
-    <message numerus="yes">
-        <source>Used in %n recipe(s)</source>
-        <translation type="unfinished">
-            <numerusform>Usato in %n ricetta</numerusform>
-            <numerusform>Usato in %n ricette</numerusform>
-        </translation>
     </message>
 </context>
 <context>
@@ -10314,6 +10320,72 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>BrewNote</source>
         <translation type="obsolete">Appunti di cotta</translation>
+    </message>
+</context>
+<context>
+    <name>TreeViewTranslations</name>
+    <message>
+        <source>Copy %1</source>
+        <translation type="unfinished">Copia %1</translation>
+    </message>
+    <message>
+        <source>Enter a unique name for the copy of %1.</source>
+        <translation type="unfinished">Inserisci un nome univoco per la copia di %1.</translation>
+    </message>
+    <message>
+        <source>An empty name will skip copying this %1.</source>
+        <translation type="unfinished">Lasciando il nome vuoto, la copia di questo %1 verrà saltata.</translation>
+    </message>
+    <message>
+        <source>Cancel All</source>
+        <translation type="unfinished">Annulla tutto</translation>
+    </message>
+    <message>
+        <source>Delete %1</source>
+        <translation type="unfinished">Elimina %1</translation>
+    </message>
+    <message>
+        <source>Folder name</source>
+        <translation type="unfinished">Nome cartella</translation>
+    </message>
+    <message>
+        <source>Folder name:</source>
+        <translation type="unfinished">Nome cartella:</translation>
+    </message>
+    <message>
+        <source>Bad Name</source>
+        <translation type="unfinished">Nome non valido</translation>
+    </message>
+    <message>
+        <source>A folder name must have at least one non-whitespace character in it</source>
+        <translation type="unfinished">Il nome di una cartella deve contenere almeno un carattere diverso dallo spazio</translation>
+    </message>
+    <message>
+        <source>A folder name must have at least one non-/ character in it</source>
+        <translation type="unfinished">Il nome di una cartella deve contenere almeno un carattere diverso da /</translation>
+    </message>
+    <message>
+        <source>Delete %1 #%2 &quot;%3&quot;?</source>
+        <translation type="unfinished">Eliminare %1 n. %2 &quot;%3&quot;?</translation>
+    </message>
+    <message>
+        <source>%1 in use</source>
+        <translation type="unfinished">%1 in uso</translation>
+    </message>
+    <message numerus="yes">
+        <source>Cannot delete this %1, as it is used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform>Impossibile eliminare questo %1, perché è usato in %n ricetta</numerusform>
+            <numerusform>Impossibile eliminare questo %1, perché è usato in %n ricette</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Invalid Name</source>
+        <translation type="unfinished">Nome non valido</translation>
+    </message>
+    <message>
+        <source>Folder name cannot be blank (and cannot contain &apos;/&apos;)</source>
+        <translation type="unfinished">Il nome della cartella non può essere vuoto (né contenere &apos;/&apos;)</translation>
     </message>
 </context>
 <context>
