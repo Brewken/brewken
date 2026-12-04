@@ -1192,6 +1192,7 @@ add_test(NAME SerializationTests.testNullSentinel                   COMMAND ./${
 add_test(NAME SerializationTests.testBeerJsonRoundTrip              COMMAND ./${fileName_unitTestRunner} SerializationTests testBeerJsonRoundTrip             )
 add_test(NAME SerializationTests.testAllInOneEquipmentImport        COMMAND ./${fileName_unitTestRunner} SerializationTests testAllInOneEquipmentImport       )
 add_test(NAME SerializationTests.testBeerXmlFoundationVolume        COMMAND ./${fileName_unitTestRunner} SerializationTests testBeerXmlFoundationVolume       )
+add_test(NAME SerializationTests.testBeerXmlMashTunFigures          COMMAND ./${fileName_unitTestRunner} SerializationTests testBeerXmlMashTunFigures         )
 add_test(NAME SerializationTests.testFolderPaths                    COMMAND ./${fileName_unitTestRunner} SerializationTests testFolderPaths                   )
 add_test(NAME SerializationTests.testEquipmentComparison            COMMAND ./${fileName_unitTestRunner} SerializationTests testEquipmentComparison           )
 add_test(NAME SerializationTests.testEquipmentVolumes               COMMAND ./${fileName_unitTestRunner} SerializationTests testEquipmentVolumes              )

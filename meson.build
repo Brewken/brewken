@@ -2117,6 +2117,7 @@ test('Test NullSentinel'                     , testRunner, args : ['Serializatio
 test('Test BeerJSON round trip'              , testRunner, args : ['SerializationTests', 'testBeerJsonRoundTrip'             ], suite : 'serialization')
 test('Test all-in-one equipment import'      , testRunner, args : ['SerializationTests', 'testAllInOneEquipmentImport'       ], suite : 'serialization')
 test('Test BeerXML foundation volume'        , testRunner, args : ['SerializationTests', 'testBeerXmlFoundationVolume'       ], suite : 'serialization')
+test('Test BeerXML mash tun figures'         , testRunner, args : ['SerializationTests', 'testBeerXmlMashTunFigures'         ], suite : 'serialization')
 test('Test folder paths'                     , testRunner, args : ['SerializationTests', 'testFolderPaths'                   ], suite : 'serialization')
 test('Test equipment comparison'             , testRunner, args : ['SerializationTests', 'testEquipmentComparison'           ], suite : 'serialization')
 test('Test equipment volumes'                , testRunner, args : ['SerializationTests', 'testEquipmentVolumes'              ], suite : 'serialization')

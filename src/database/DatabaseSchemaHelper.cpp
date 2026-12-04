@@ -19,7 +19,9 @@
  =====================================================================================================================*/
 #include "database/DatabaseSchemaHelper.h"
 
-#include <algorithm> // For std::sort and std::set_difference
+#include <algorithm> // For std::sort, std::set_difference, std::max and std::none_of
+#include <cmath>     // For std::abs
+#include <optional>
 #include <utility>   // For std::pair
 
 #include <QDebug>
@@ -37,6 +39,7 @@
 #include "database/Database.h"
 #include "database/DbTransaction.h"
 #include "database/ObjectStoreTyped.h"
+#include "utils/AutoCompare.h"
 
 int constexpr DatabaseSchemaHelper::latestVersion = 24;
 
@@ -112,6 +115,16 @@ namespace {
       }
       return true;
    }
+
+   /**
+    * \brief Convert non-positive values to std::nullopt
+    */
+   std::optional<double> positiveOnly(std::optional<double> const value) {
+      if (value && *value > 0.0) {
+         return value;
+      }
+      return std::nullopt;
+   };
 
    //
    // These migrate_to_Xyz functions are deliberately hard-coded.  Because we're migrating from version N to version
@@ -3551,16 +3564,298 @@ namespace {
 
    /**
     * \brief Add hop absorption rates for pellet and leaf hops to equipment (see Equipment::hopAbsorptionPellet_LKg and
-    *        Equipment::hopAbsorptionLeaf_LKg).
+    *        Equipment::hopAbsorptionLeaf_LKg).  For new equipment, not set means we use typical values.  However, for
+    *        existing records, we set both rates to zero, so that upgrading does not change the volumes (and pre-boil
+    *        sizes) of anyone's existing recipes.
     *
-    *        For new equipment, not set means we use typical values.  However, for existing records, we set both rates
-    *        to zero, so that upgrading does not change the volumes (and pre-boil sizes) of anyone's existing recipes.
+    *        Drop the mash tun weight and specific heat, and the unused "adjust for equipment" flag, from mash.  Where
+    *        possible (ie where equipment only used with one mash), we copy figures across to equipment records.
+    *        (Previously these mash figures were overrides for the equipment ones.)
     */
    bool migrate_to_24(Database & db, BtSqlQuery & q) {
-      QString const doubleType = db.getDbNativeTypeName<double>();
+      //
+      // Migrate the "equipment override" fields on mash first.  This is the complicated bit.  Once it's done, we can
+      // drop the columns and do the other simpler updates.
+      //
+      // Previously, if a recipe's equipment had a (separate) mash tun but not both its weight and specific heat, we
+      // used the figures from the recipe's mash instead.  So, to avoid changing the strike temperatures of existing
+      // recipes, where we can, we use the mash figures to fill in the gaps in the equipment.  We can only do this where
+      // it won't change things for other recipes, ie where every (non-deleted) recipe using the equipment has the same
+      // mash tun figures.  Typically, this means the equipment is used by only one recipe, but it also covers, eg,
+      // several versions of a recipe that share a mash.
+      //
+      // Where the equipment already has both figures, they are what we have been using, so we leave the equipment
+      // alone.  Similarly, where the mash happens in the kettle (ie the equipment has no separate mash tun), as we
+      // ignored the mash figures in that case.
+      //
+      // In all cases where we can't copy mash figures to the equipment, we log a warning, as we are discarding a small
+      // amount of user data.  (We don't however do this for deleted mashes or ones that are not used in any recipe,
+      // because, in those cases, none of the data on the to-be-dropped columns is being used for anything.)
+      //
+      // For the mash figures, and for "gaps" in the equipment, we treat zero the same as not set, as a zero weight or
+      // specific heat just means the tun gets ignored.
+      //
+
+      struct TunFigures {
+         std::optional<double> weight_kg;
+         std::optional<double> specificHeat_calGC;
+         bool isEmpty() const { return !weight_kg && !specificHeat_calGC; }
+      };
+      auto sameFigures = [](TunFigures const & lhs, TunFigures const & rhs) {
+         return Utils::AutoCompare(lhs.weight_kg         , rhs.weight_kg         ) &&
+                Utils::AutoCompare(lhs.specificHeat_calGC, rhs.specificHeat_calGC);
+      };
+      auto figuresAsString = [](TunFigures const & figures) {
+         return QString("weight %1, specific heat %2").arg(
+            figures.weight_kg          ? QString("%1 kg"         ).arg(*figures.weight_kg         ) : QString("not set"),
+            figures.specificHeat_calGC ? QString("%1 cal/(g·°C)").arg(*figures.specificHeat_calGC) : QString("not set")
+         );
+      };
+
+      //
+      // Normally we would try to update everything directly with SQL.  But, here, the logic is a bit more involved, so
+      // it's easier to read in all the relevant mashes, recipes and equipment records.  (Obviously we only need to
+      // read in the fields we care about.)
+      //
+      // We want the non-deleted mashes that are used in at least one non-deleted recipe and have a valid tun weight
+      // and/or a valid specific heat set.  For each such mash, in each recipe it's used in we want the (non-deleted)
+      // equipment (if any) used by that recipe.
+      //
+      // (Note below that we use `some_table.deleted IS NOT TRUE` rather than `NOT some_table.deleted` because, when the
+      // column is NULL, the former evaluates to TRUE, whereas the latter gives FALSE.)
+      //
+      if (
+         !executeQuery(
+            q,
+            "SELECT recipe.id AS recipe_id, "
+                   "recipe.mash_id, "
+                   "recipe.equipment_id, "
+                   "mash.name AS mash_name, "
+                   "recipe.name AS recipe_name, "
+                   "equipment.name AS equipment_name, "
+                   // Non-positive weights are invalid
+                   "CASE WHEN mash.tun_weight_kg > 0 "
+                        "THEN mash.tun_weight_kg "
+                        "ELSE NULL "
+                   "END AS tun_weight_kg, "
+                   // Non-positive specific heat capacities are also invalid
+                   "CASE WHEN mash.tun_specific_heat_calgc > 0 "
+                        "THEN mash.tun_specific_heat_calgc "
+                        "ELSE NULL "
+                   "END AS tun_specific_heat_calgc, "
+                   "equipment.mash_tun_volume_l, "
+                   "equipment.mash_tun_weight_kg, "
+                   "equipment.mash_tun_specific_heat_calgc "
+            "FROM mash "
+                  // Inner join gives us a result row for each recipe corresponding with a matching mash record
+                  "INNER JOIN recipe "
+                          "ON recipe.mash_id = mash.id "
+                  // Left join gives us a result row even when there is no matching equipment record
+                  "LEFT JOIN equipment "
+                         "ON recipe.equipment_id = equipment.id "
+                        "AND equipment.deleted IS NOT TRUE "
+            "WHERE mash.deleted IS NOT TRUE " // Don't care about deleted mashes
+            "AND   recipe.deleted IS NOT TRUE " // Don't care about mashes used in deleted recipes
+            "AND   (mash.tun_weight_kg > 0 OR mash.tun_specific_heat_calgc > 0) ",
+            {}
+         )
+      ) {
+         return false;
+      }
+      struct MashInfo {
+         QString name;
+         TunFigures figures;
+      };
+      QMap<int, MashInfo> mashes;
+      struct EquipmentInfo {
+         QString name;
+         bool mashesInKettle;
+         // Here we need to distinguish between zero and not set, so these are unaltered from the DB
+         std::optional<double> weight_kg;
+         std::optional<double> specificHeat_calGC;
+         // IDs of the non-deleted recipes using this equipment
+         QList<int> recipeIds = {};
+      };
+      QMap<int, EquipmentInfo> equipments;
+      struct RecipeInfo {
+         QString name;
+         // Although we could make this std::optional<int>, look-ups into equipments are simpler if we leave it as int
+         // with -1 sentinel value for null.
+         int equipmentId;
+         int mashId;
+      };
+      QMap<int, RecipeInfo> recipes;
+      while (q.next()) {
+         int const mashId = q.value("mash_id").toInt();
+         if (!mashes.contains(mashId)) {
+            mashes.insert(
+               mashId,
+               MashInfo{
+                  .name    = q.value("mash_name").toString(),
+                  .figures = {
+                     .weight_kg          = Optional::optFromRaw<double>(q.value("tun_weight_kg")),
+                     .specificHeat_calGC = Optional::optFromRaw<double>(q.value("tun_specific_heat_calgc"))
+                  }
+               }
+            );
+         }
+         int const recipeId = q.value("recipe_id").toInt();
+         std::optional<int> const equipmentId = Optional::optFromRaw<int>(q.value("equipment_id"));
+         if (equipmentId) {
+            if (!equipments.contains(*equipmentId)) {
+               equipments.insert(
+                  *equipmentId,
+                  EquipmentInfo{
+                     .name               = q.value("equipment_name").toString(),
+                     // Same logic as Equipment::mashesInKettle
+                     .mashesInKettle     = q.value("mash_tun_volume_l").toDouble() <= 0.0,
+                     .weight_kg          = Optional::optFromRaw<double>(q.value("mash_tun_weight_kg")),
+                     .specificHeat_calGC = Optional::optFromRaw<double>(q.value("mash_tun_specific_heat_calgc"))
+                  }
+               );
+            }
+            equipments.value(*equipmentId).recipeIds.append(recipeId);
+         }
+         if (!recipes.contains(recipeId)) {
+            recipes.insert(
+               recipeId,
+               RecipeInfo{.name        = q.value("recipe_name").toString(),
+                          .equipmentId = equipmentId.value_or(-1),
+                          .mashId      = mashId}
+            );
+         }
+      }
+
+      //
+      // We only have anything to do if we found any relevant mashes above
+      //
+      if (!mashes.isEmpty()) {
+
+         auto describeRecipe = [&mashes, &figuresAsString](int        const   recipeId,
+                                                           RecipeInfo const & recipe) {
+            return QString("recipe #%1 (%2), mash #%3 (%4): %5").arg(
+               QString::number(recipeId),
+               recipe.name,
+               QString::number(recipe.mashId),
+               mashes.value(recipe.mashId).name,
+               figuresAsString(mashes.value(recipe.mashId).figures)
+            );
+         };
+
+         //
+         // We have to work out what to keep and what we have to discard.  In the latter case, we log warnings, since
+         // we're discarding user data that could have an effect on a recipe.  (We hope and believe this is somewhere
+         // between no cases and very few.)
+         //
+         // Start by noting mashes used on recipes with no equipment set.  There's nowhere to copy the mash record's
+         // tun_weight_kg and tun_specific_heat_calgc columns, so we'll discard them.  (We don't have anywhere near
+         // enough information to create a new equipment record here, so that's not an option either.)
+         //
+         auto logDiscarding = [](QString const & what, QString const & reason) {
+            qWarning().noquote() << Q_FUNC_INFO << "Discarding mash tun figures for" << what << "as" << reason;
+            return;
+         };
+         for (auto const & [recipeId, recipe] : recipes.asKeyValueRange()) {
+            if (recipe.equipmentId <= 0) {
+               logDiscarding(describeRecipe(recipeId, recipe), "the recipe has no equipment to which to copy them");
+            }
+         }
+
+         //
+         // Now go through all the equipments to find which ones we can safely copy the mash "override" figures into...
+         //
+         QVector<QueryAndParameters> updateQueries;
+         for (auto const & [equipmentId, equipment] : equipments.asKeyValueRange()) {
+            //
+            // Get the distinct sets of mash tun figures for the recipes using this equipment
+            //
+            QList<TunFigures> distinctFigures;
+            QStringList recipeDescriptions;
+            for (int const recipeId : equipment.recipeIds) {
+               RecipeInfo const & recipe = recipes[recipeId];
+               recipeDescriptions.append(describeRecipe(recipeId, recipe));
+               TunFigures const figures = mashes.value(recipe.mashId).figures;
+               if (std::none_of(distinctFigures.cbegin(),
+                                distinctFigures.cend(),
+                                [&](TunFigures const & ff) { return sameFigures(ff, figures); })) {
+                  distinctFigures.append(figures);
+               }
+            }
+
+            QString const equipmentDescription = QString("equipment #%1 (%2), which has %3").arg(
+               QString::number(equipmentId),
+               equipment.name,
+               figuresAsString(TunFigures{equipment.weight_kg, equipment.specificHeat_calGC})
+            );
+
+            if (equipment.mashesInKettle) {
+               logDiscarding(recipeDescriptions.join("; "),
+                             equipmentDescription + ", has no separate mash tun (so the figures were not being used)");
+               continue;
+            }
+
+            if (equipment.weight_kg && equipment.specificHeat_calGC) {
+               //
+               // The equipment figures are the ones we have been using, so we leave the equipment alone.  We only need
+               // to warn if we are discarding mash figures that are different from what's on the equipment.
+               //
+               TunFigures const equipmentFigures{positiveOnly(equipment.weight_kg),
+                                                 positiveOnly(equipment.specificHeat_calGC)};
+               for (int const recipeId : equipment.recipeIds) {
+                  RecipeInfo const & recipe = recipes[recipeId];
+                  TunFigures const figures = mashes.value(recipe.mashId).figures;
+                  if (!figures.isEmpty() && !sameFigures(figures, equipmentFigures)) {
+                     logDiscarding(describeRecipe(recipeId, recipe),
+                                   equipmentDescription + ", which are the ones that were being used");
+                  }
+               }
+               continue;
+            }
+
+            //
+            // We can only use the mash figures to fill in the gaps in the equipment if doing so does not change things
+            // for any of the recipes using the equipment.
+            //
+            if (distinctFigures.size() > 1) {
+               logDiscarding(recipeDescriptions.join("; "),
+                             equipmentDescription + ", is shared by recipes with different mash tun figures");
+               continue;
+            }
+
+            TunFigures const & figures = distinctFigures.first();
+            auto fillGap = [&](std::optional<double> const   equipmentValue,
+                               std::optional<double> const   mashValue,
+                               char                  const * columnName) {
+               if (!mashValue) {
+                  return;
+               }
+               if (!equipmentValue || *equipmentValue <= 0.0) {
+                  qInfo().noquote() <<
+                     Q_FUNC_INFO << "Setting" << columnName << "to" << *mashValue << "on" << equipmentDescription <<
+                     ", from mash tun figures for" << recipeDescriptions.join("; ");
+                  updateQueries.append(
+                     {QString("UPDATE equipment SET %1 = ? WHERE id = ?").arg(columnName),
+                      {QVariant{*mashValue}, QVariant{equipmentId}}}
+                  );
+               } else if (!Utils::AutoCompare(equipmentValue, mashValue)) {
+                  logDiscarding(QString("%1 (%2 = %3)").arg(recipeDescriptions.join("; "),
+                                                            columnName,
+                                                            QString::number(*mashValue)),
+                                equipmentDescription + ", which we are keeping");
+               }
+               return;
+            };
+            fillGap(equipment.weight_kg         , figures.weight_kg         , "mash_tun_weight_kg"          );
+            fillGap(equipment.specificHeat_calGC, figures.specificHeat_calGC, "mash_tun_specific_heat_calgc");
+         }
+      }
+
+      //
+      // Now we can do the more straightforward database updates
+      //
       QVector<QueryAndParameters> const migrationQueries{
-         {QString("ALTER TABLE equipment ADD COLUMN hop_absorption_pellet_lkg %1").arg(doubleType)},
-         {QString("ALTER TABLE equipment ADD COLUMN hop_absorption_leaf_lkg   %1").arg(doubleType)},
+         {QString("ALTER TABLE equipment ADD COLUMN hop_absorption_pellet_lkg %1").arg(db.getDbNativeTypeName<double>())},
+         {QString("ALTER TABLE equipment ADD COLUMN hop_absorption_leaf_lkg   %1").arg(db.getDbNativeTypeName<double>())},
          {QString("UPDATE equipment SET hop_absorption_pellet_lkg = ?, hop_absorption_leaf_lkg = ?"),
           {QVariant{0.0}, QVariant{0.0}}},
          //
@@ -3573,6 +3868,9 @@ namespace {
           {QVariant{QString::fromUtf8("select it on a recipe's Mash tab and click \"Adjust Mash\u2026\".")},
            QVariant{QString::fromUtf8("select it on a recipe's Mash tab, click the edit button next to it, then click "
                                       "\"Auto-Adjust\" in the mash editor.")}}},
+         {QString("ALTER TABLE mash DROP COLUMN tun_weight_kg")},
+         {QString("ALTER TABLE mash DROP COLUMN tun_specific_heat_calgc")},
+         {QString("ALTER TABLE mash DROP COLUMN equip_adjust")},
       };
       return executeSqlQueries(q, migrationQueries);
    }
