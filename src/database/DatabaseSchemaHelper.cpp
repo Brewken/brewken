@@ -124,7 +124,7 @@ namespace {
          return value;
       }
       return std::nullopt;
-   };
+   }
 
    //
    // These migrate_to_Xyz functions are deliberately hard-coded.  Because we're migrating from version N to version
@@ -2958,14 +2958,7 @@ namespace {
          // everything below.)
          //
          QHash<QString, FolderInfo> emptyFolders{};
-#if QT_VERSION >= QT_VERSION_CHECK(6, 4, 0)
          for (auto const & [key, value] : existingFolders.asKeyValueRange()) {
-#else
-         // This is the old way, that we still need on Ubuntu 22.04 as we don't have Qt 6.4 there
-         for (auto it = existingFolders.keyValueBegin(); it != existingFolders.keyValueEnd(); ++it) {
-            auto const & key = it->first;
-            auto const & value = it->second;
-#endif
             // We make a copy of the folder's full path because we're going to chop up the string to get the parent
             // folders.
             QString folderFullPath = key;
@@ -3016,14 +3009,7 @@ namespace {
          //      constructed by chaining back the parent IDs.
          //
          existingFolders.insert(emptyFolders);
-#if QT_VERSION >= QT_VERSION_CHECK(6, 4, 0)
          for (auto const & [folderFullPath, folderInfo] : existingFolders.asKeyValueRange()) {
-#else
-         // This is the old way, that we still need on Ubuntu 22.04 as we don't have Qt 6.4 there
-         for (auto it = existingFolders.keyValueBegin(); it != existingFolders.keyValueEnd(); ++it) {
-            auto const & folderFullPath = it->first;
-            auto const & folderInfo = it->second;
-#endif
             //
             // We only need to update folders that have parents.  For the others, name = path and parentId remains
             // NULL.
@@ -3143,7 +3129,7 @@ namespace {
                                     "water_agent_percent_acid) "
                   //
                   // NB: We use || rather than CONCAT(), as the latter only arrived in SQLite 3.44 (2023), which is
-                  //     newer than the SQLite on, eg, Debian 12 or Ubuntu 22.04.  Unlike CONCAT(), || gives NULL if
+                  //     newer than the SQLite on, eg, Debian 12.  Unlike CONCAT(), || gives NULL if
                   //     either argument is NULL, hence the COALESCE().
                   //
                   "SELECT id, "
@@ -3617,9 +3603,16 @@ namespace {
       // it's easier to read in all the relevant mashes, recipes and equipment records.  (Obviously we only need to
       // read in the fields we care about.)
       //
-      // We want the non-deleted mashes that are used in at least one non-deleted recipe and have a valid tun weight
-      // and/or a valid specific heat set.  For each such mash, in each recipe it's used in we want the (non-deleted)
-      // equipment (if any) used by that recipe.
+      // We want the non-deleted mashes that are used in at least one non-deleted recipe.  For each such mash, in each
+      // recipe it's used in we want the (non-deleted) equipment (if any) used by that recipe.
+      //
+      // Note that we do NOT restrict ourselves here to mashes with a valid tun weight and/or specific heat set.  If we
+      // did, we would not see recipes whose mash has no tun figures, and so we would not know that an equipment
+      // record is shared between such a recipe and one whose mash does have tun figures.  (In that case, copying the
+      // figures to the equipment would change things for the former recipe.)
+      //
+      // Similarly, we take the equipment ID from the equipment table rather than the recipe table, so that a recipe
+      // whose equipment has been deleted is treated as not having any equipment.
       //
       // (Note below that we use `some_table.deleted IS NOT TRUE` rather than `NOT some_table.deleted` because, when the
       // column is NULL, the former evaluates to TRUE, whereas the latter gives FALSE.)
@@ -3629,7 +3622,7 @@ namespace {
             q,
             "SELECT recipe.id AS recipe_id, "
                    "recipe.mash_id, "
-                   "recipe.equipment_id, "
+                   "equipment.id AS equipment_id, "
                    "mash.name AS mash_name, "
                    "recipe.name AS recipe_name, "
                    "equipment.name AS equipment_name, "
@@ -3655,8 +3648,7 @@ namespace {
                          "ON recipe.equipment_id = equipment.id "
                         "AND equipment.deleted IS NOT TRUE "
             "WHERE mash.deleted IS NOT TRUE " // Don't care about deleted mashes
-            "AND   recipe.deleted IS NOT TRUE " // Don't care about mashes used in deleted recipes
-            "AND   (mash.tun_weight_kg > 0 OR mash.tun_specific_heat_calgc > 0) ",
+            "AND   recipe.deleted IS NOT TRUE ", // Don't care about mashes used in deleted recipes
             {}
          )
       ) {
@@ -3714,7 +3706,8 @@ namespace {
                   }
                );
             }
-            equipments.value(*equipmentId).recipeIds.append(recipeId);
+            // NB: QMap::value() returns a copy, so we must use operator[] here to modify the stored record
+            equipments[*equipmentId].recipeIds.append(recipeId);
          }
          if (!recipes.contains(recipeId)) {
             recipes.insert(
@@ -3726,128 +3719,138 @@ namespace {
          }
       }
 
-      //
-      // We only have anything to do if we found any relevant mashes above
-      //
-      if (!mashes.isEmpty()) {
+      auto describeRecipe = [&mashes, &figuresAsString](int        const   recipeId,
+                                                        RecipeInfo const & recipe) {
+         return QString("recipe #%1 (%2), mash #%3 (%4): %5").arg(
+            QString::number(recipeId),
+            recipe.name,
+            QString::number(recipe.mashId),
+            mashes.value(recipe.mashId).name,
+            figuresAsString(mashes.value(recipe.mashId).figures)
+         );
+      };
 
-         auto describeRecipe = [&mashes, &figuresAsString](int        const   recipeId,
-                                                           RecipeInfo const & recipe) {
-            return QString("recipe #%1 (%2), mash #%3 (%4): %5").arg(
-               QString::number(recipeId),
-               recipe.name,
-               QString::number(recipe.mashId),
-               mashes.value(recipe.mashId).name,
-               figuresAsString(mashes.value(recipe.mashId).figures)
-            );
-         };
+      //
+      // We have to work out what to keep and what we have to discard.  In the latter case, we log warnings, since
+      // we're discarding user data that could have an effect on a recipe.  (We hope and believe this is somewhere
+      // between no cases and very few.)  Note that, since we read in all recipes above, not just the ones whose mash
+      // has tun figures, we have to be careful only to log about mashes that actually have figures to discard.
+      //
+      // Start by noting mashes used on recipes with no equipment set.  There's nowhere to copy the mash record's
+      // tun_weight_kg and tun_specific_heat_calgc columns, so we'll discard them.  (We don't have anywhere near
+      // enough information to create a new equipment record here, so that's not an option either.)
+      //
+      auto logDiscarding = [](QString const & what, QString const & reason) {
+         qWarning().noquote() << Q_FUNC_INFO << "Discarding mash tun figures for" << what << "as" << reason;
+         return;
+      };
+      for (auto const & [recipeId, recipe] : recipes.asKeyValueRange()) {
+         if (recipe.equipmentId <= 0 && !mashes.value(recipe.mashId).figures.isEmpty()) {
+            logDiscarding(describeRecipe(recipeId, recipe), "the recipe has no equipment to which to copy them");
+         }
+      }
 
+      //
+      // Now go through all the equipments to find which ones we can safely copy the mash "override" figures into...
+      //
+      QVector<QueryAndParameters> updateQueries;
+      for (auto const & [equipmentId, equipment] : equipments.asKeyValueRange()) {
          //
-         // We have to work out what to keep and what we have to discard.  In the latter case, we log warnings, since
-         // we're discarding user data that could have an effect on a recipe.  (We hope and believe this is somewhere
-         // between no cases and very few.)
+         // Get the distinct sets of mash tun figures for the recipes using this equipment.  Note that "no figures"
+         // counts as a distinct set here, because a recipe whose mash has no tun figures will have been using whatever
+         // is (or isn't) on the equipment.
          //
-         // Start by noting mashes used on recipes with no equipment set.  There's nowhere to copy the mash record's
-         // tun_weight_kg and tun_specific_heat_calgc columns, so we'll discard them.  (We don't have anywhere near
-         // enough information to create a new equipment record here, so that's not an option either.)
+         // We also make a note of the recipes whose mashes have figures, for logging.
          //
-         auto logDiscarding = [](QString const & what, QString const & reason) {
-            qWarning().noquote() << Q_FUNC_INFO << "Discarding mash tun figures for" << what << "as" << reason;
-            return;
-         };
-         for (auto const & [recipeId, recipe] : recipes.asKeyValueRange()) {
-            if (recipe.equipmentId <= 0) {
-               logDiscarding(describeRecipe(recipeId, recipe), "the recipe has no equipment to which to copy them");
+         QList<TunFigures> distinctFigures;
+         QStringList recipeDescriptions;
+         for (int const recipeId : equipment.recipeIds) {
+            RecipeInfo const & recipe = recipes[recipeId];
+            TunFigures const figures = mashes.value(recipe.mashId).figures;
+            if (!figures.isEmpty()) {
+               recipeDescriptions.append(describeRecipe(recipeId, recipe));
+            }
+            if (std::none_of(distinctFigures.cbegin(),
+                             distinctFigures.cend(),
+                             [&](TunFigures const & ff) { return sameFigures(ff, figures); })) {
+               distinctFigures.append(figures);
             }
          }
 
-         //
-         // Now go through all the equipments to find which ones we can safely copy the mash "override" figures into...
-         //
-         QVector<QueryAndParameters> updateQueries;
-         for (auto const & [equipmentId, equipment] : equipments.asKeyValueRange()) {
+         if (recipeDescriptions.isEmpty()) {
+            // None of the recipes using this equipment has a mash with tun figures, so there is nothing to do
+            continue;
+         }
+
+         QString const equipmentDescription = QString("equipment #%1 (%2), which has %3").arg(
+            QString::number(equipmentId),
+            equipment.name,
+            figuresAsString(TunFigures{equipment.weight_kg, equipment.specificHeat_calGC})
+         );
+
+         if (equipment.mashesInKettle) {
+            logDiscarding(recipeDescriptions.join("; "),
+                          equipmentDescription + ", has no separate mash tun (so the figures were not being used)");
+            continue;
+         }
+
+         if (equipment.weight_kg && equipment.specificHeat_calGC) {
             //
-            // Get the distinct sets of mash tun figures for the recipes using this equipment
+            // The equipment figures are the ones we have been using, so we leave the equipment alone.  We only need
+            // to warn if we are discarding mash figures that are different from what's on the equipment.
             //
-            QList<TunFigures> distinctFigures;
-            QStringList recipeDescriptions;
+            TunFigures const equipmentFigures{positiveOnly(equipment.weight_kg),
+                                              positiveOnly(equipment.specificHeat_calGC)};
             for (int const recipeId : equipment.recipeIds) {
                RecipeInfo const & recipe = recipes[recipeId];
-               recipeDescriptions.append(describeRecipe(recipeId, recipe));
                TunFigures const figures = mashes.value(recipe.mashId).figures;
-               if (std::none_of(distinctFigures.cbegin(),
-                                distinctFigures.cend(),
-                                [&](TunFigures const & ff) { return sameFigures(ff, figures); })) {
-                  distinctFigures.append(figures);
+               if (!figures.isEmpty() && !sameFigures(figures, equipmentFigures)) {
+                  logDiscarding(describeRecipe(recipeId, recipe),
+                                equipmentDescription + ", which are the ones that were being used");
                }
             }
-
-            QString const equipmentDescription = QString("equipment #%1 (%2), which has %3").arg(
-               QString::number(equipmentId),
-               equipment.name,
-               figuresAsString(TunFigures{equipment.weight_kg, equipment.specificHeat_calGC})
-            );
-
-            if (equipment.mashesInKettle) {
-               logDiscarding(recipeDescriptions.join("; "),
-                             equipmentDescription + ", has no separate mash tun (so the figures were not being used)");
-               continue;
-            }
-
-            if (equipment.weight_kg && equipment.specificHeat_calGC) {
-               //
-               // The equipment figures are the ones we have been using, so we leave the equipment alone.  We only need
-               // to warn if we are discarding mash figures that are different from what's on the equipment.
-               //
-               TunFigures const equipmentFigures{positiveOnly(equipment.weight_kg),
-                                                 positiveOnly(equipment.specificHeat_calGC)};
-               for (int const recipeId : equipment.recipeIds) {
-                  RecipeInfo const & recipe = recipes[recipeId];
-                  TunFigures const figures = mashes.value(recipe.mashId).figures;
-                  if (!figures.isEmpty() && !sameFigures(figures, equipmentFigures)) {
-                     logDiscarding(describeRecipe(recipeId, recipe),
-                                   equipmentDescription + ", which are the ones that were being used");
-                  }
-               }
-               continue;
-            }
-
-            //
-            // We can only use the mash figures to fill in the gaps in the equipment if doing so does not change things
-            // for any of the recipes using the equipment.
-            //
-            if (distinctFigures.size() > 1) {
-               logDiscarding(recipeDescriptions.join("; "),
-                             equipmentDescription + ", is shared by recipes with different mash tun figures");
-               continue;
-            }
-
-            TunFigures const & figures = distinctFigures.first();
-            auto fillGap = [&](std::optional<double> const   equipmentValue,
-                               std::optional<double> const   mashValue,
-                               char                  const * columnName) {
-               if (!mashValue) {
-                  return;
-               }
-               if (!equipmentValue || *equipmentValue <= 0.0) {
-                  qInfo().noquote() <<
-                     Q_FUNC_INFO << "Setting" << columnName << "to" << *mashValue << "on" << equipmentDescription <<
-                     ", from mash tun figures for" << recipeDescriptions.join("; ");
-                  updateQueries.append(
-                     {QString("UPDATE equipment SET %1 = ? WHERE id = ?").arg(columnName),
-                      {QVariant{*mashValue}, QVariant{equipmentId}}}
-                  );
-               } else if (!Utils::AutoCompare(equipmentValue, mashValue)) {
-                  logDiscarding(QString("%1 (%2 = %3)").arg(recipeDescriptions.join("; "),
-                                                            columnName,
-                                                            QString::number(*mashValue)),
-                                equipmentDescription + ", which we are keeping");
-               }
-               return;
-            };
-            fillGap(equipment.weight_kg         , figures.weight_kg         , "mash_tun_weight_kg"          );
-            fillGap(equipment.specificHeat_calGC, figures.specificHeat_calGC, "mash_tun_specific_heat_calgc");
+            continue;
          }
+
+         //
+         // We can only use the mash figures to fill in the gaps in the equipment if doing so does not change things
+         // for any of the recipes using the equipment.
+         //
+         if (distinctFigures.size() > 1) {
+            logDiscarding(recipeDescriptions.join("; "),
+                          equipmentDescription + ", is shared by recipes with different mash tun figures");
+            continue;
+         }
+
+         TunFigures const & figures = distinctFigures.first();
+         auto fillGap = [&](std::optional<double> const   equipmentValue,
+                            std::optional<double> const   mashValue,
+                            char                  const * columnName) {
+            if (!mashValue) {
+               return;
+            }
+            if (!equipmentValue || *equipmentValue <= 0.0) {
+               qInfo().noquote() <<
+                  Q_FUNC_INFO << "Setting" << columnName << "to" << *mashValue << "on" << equipmentDescription <<
+                  ", from mash tun figures for" << recipeDescriptions.join("; ");
+               updateQueries.append(
+                  {QString("UPDATE equipment SET %1 = ? WHERE id = ?").arg(columnName),
+                   {QVariant{*mashValue}, QVariant{equipmentId}}}
+               );
+            } else if (!Utils::AutoCompare(equipmentValue, mashValue)) {
+               logDiscarding(QString("%1 (%2 = %3)").arg(recipeDescriptions.join("; "),
+                                                         columnName,
+                                                         QString::number(*mashValue)),
+                             equipmentDescription + ", which we are keeping");
+            }
+            return;
+         };
+         fillGap(equipment.weight_kg         , figures.weight_kg         , "mash_tun_weight_kg"          );
+         fillGap(equipment.specificHeat_calGC, figures.specificHeat_calGC, "mash_tun_specific_heat_calgc");
+      }
+
+      if (!updateQueries.isEmpty() && !executeSqlQueries(q, updateQueries)) {
+         return false;
       }
 
       //

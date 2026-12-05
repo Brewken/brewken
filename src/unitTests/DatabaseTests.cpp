@@ -62,7 +62,7 @@ namespace {
 
    /**
     * \brief The last schema version in which \c mash had tun weight and specific heat columns.  We stop the upgrade
-    *        here to set up some data for testing the next migration (\c migrate_to_25 in DatabaseSchemaHelper.cpp).
+    *        here to set up some data for testing the next migration (\c migrate_to_24 in DatabaseSchemaHelper.cpp).
     */
    int constexpr lastSchemaVersionWithMashTunFigures = 23;
 
