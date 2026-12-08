@@ -117,7 +117,7 @@ endif()
 #=======================================================================================================================
 # It's simplest to keep the project name all lower-case as it means we can use a lot more of the default settings for
 # Linux packaging (where directory names etc are expected to be all lower-case)
-project(brewken VERSION 5.4.1 LANGUAGES CXX)
+project(brewken VERSION 5.5.0 LANGUAGES CXX)
 message(STATUS "Building ${PROJECT_NAME} version ${PROJECT_VERSION} with CMake ${CMAKE_VERSION}")
 message(STATUS "PROJECT_SOURCE_DIR is ${PROJECT_SOURCE_DIR}")
 
@@ -1109,6 +1109,22 @@ add_executable(${fileName_unitTestRunner}
                $<TARGET_OBJECTS:btobjlib>)
 #set_target_properties(${fileName_unitTestRunner} PROPERTIES RUNTIME_OUTPUT_DIRECTORY bin)
 
+# Some unit tests include headers (eg widgets/RecipeExtrasWidget.h) that themselves include uic-generated ui_*.h files.
+# AUTOUIC generates those for btobjlib, in btobjlib's own autogen directory, which is not otherwise on the test runner's
+# include path.  (AUTOUIC on the test runner itself won't help, as it only looks at ui_*.h includes in the target's own
+# sources and their matching headers.)  Multi-config generators (eg Visual Studio, Xcode) put the files in a
+# per-configuration subdirectory.  Since we compile against these files, we also need to make sure they've been
+# generated before we compile the test sources.  (Depending on btobjlib_autogen, rather than btobjlib, means we don't
+# have to wait for all of btobjlib to compile first.)
+get_property(isMultiConfigGenerator GLOBAL PROPERTY GENERATOR_IS_MULTI_CONFIG)
+if(isMultiConfigGenerator)
+   set(btobjlibUicIncludeDir ${CMAKE_CURRENT_BINARY_DIR}/btobjlib_autogen/include_$<CONFIG>)
+else()
+   set(btobjlibUicIncludeDir ${CMAKE_CURRENT_BINARY_DIR}/btobjlib_autogen/include)
+endif()
+target_include_directories(${fileName_unitTestRunner} PRIVATE ${btobjlibUicIncludeDir})
+add_dependencies(${fileName_unitTestRunner} btobjlib_autogen)
+
 # Test app needs all the same libraries as the main app, plus Qt6::Test
 target_link_libraries(${fileName_unitTestRunner} PRIVATE ${appAndTestCommonLibraries} Qt6::Test)
 
@@ -1151,6 +1167,7 @@ add_test(NAME MeasurementTests.testUnitInverses                     COMMAND ./${
 add_test(NAME MeasurementTests.testNumberDisplayAndParsing          COMMAND ./${fileName_unitTestRunner} MeasurementTests testNumberDisplayAndParsing         )
 add_test(NAME MeasurementTests.testAlgorithms                       COMMAND ./${fileName_unitTestRunner} MeasurementTests testAlgorithms                      )
 add_test(NAME MeasurementTests.testPercentageDecimalPlaces          COMMAND ./${fileName_unitTestRunner} MeasurementTests testPercentageDecimalPlaces         )
+add_test(NAME MeasurementTests.testDimensionlessDecimalPlaces       COMMAND ./${fileName_unitTestRunner} MeasurementTests testDimensionlessDecimalPlaces      )
 add_test(NAME RecipeCalcTests.recipeCalcTest_allGrain               COMMAND ./${fileName_unitTestRunner} RecipeCalcTests recipeCalcTest_allGrain              )
 add_test(NAME RecipeCalcTests.postBoilLossOgTest                    COMMAND ./${fileName_unitTestRunner} RecipeCalcTests postBoilLossOgTest                   )
 add_test(NAME RecipeCalcTests.testBoilAdditionTiming                COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testBoilAdditionTiming               )
@@ -1191,6 +1208,7 @@ add_test(NAME SerializationTests.testFolderPaths                    COMMAND ./${
 add_test(NAME SerializationTests.testEquipmentComparison            COMMAND ./${fileName_unitTestRunner} SerializationTests testEquipmentComparison           )
 add_test(NAME SerializationTests.testEquipmentVolumes               COMMAND ./${fileName_unitTestRunner} SerializationTests testEquipmentVolumes              )
 add_test(NAME SerializationTests.testClearUnusedMashTun             COMMAND ./${fileName_unitTestRunner} SerializationTests testClearUnusedMashTun            )
+add_test(NAME RecipeExtrasWidgetTests.testDecimalTasteRating        COMMAND ./${fileName_unitTestRunner} RecipeExtrasWidgetTests testDecimalTasteRating       )
 add_test(NAME WaterAutoAdjusterTests.testSaltChemistry              COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testSaltChemistry             )
 add_test(NAME WaterAutoAdjusterTests.testExactAmounts               COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testExactAmounts              )
 add_test(NAME WaterAutoAdjusterTests.testDefaultSalts               COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testDefaultSalts              )

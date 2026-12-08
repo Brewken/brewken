@@ -4,6 +4,7 @@
  *   • Matt Young <mfsy@yahoo.com>
  *   • Mik Firestone <mikfire@gmail.com>
  *   • Philip Greggory Lee <rocketman768@gmail.com>
+ *   • Rodrigo F A <rodrigoandriollo@gmail.com>
  *
  * Brewken is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License
  * as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
@@ -56,7 +57,6 @@ private slots:
    void updateAcidity();
    void updateAttenuation();
 
-   void changeRatings(int rating);
    void saveAll();
 
    void changed(QMetaProperty, QVariant);
@@ -70,7 +70,6 @@ protected:
 
 private:
    Recipe* m_recipeObs;
-   bool ratingChanged;
 
    void showChanges(QMetaProperty * prop = nullptr);
 
