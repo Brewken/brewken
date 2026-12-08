@@ -117,7 +117,7 @@ endif()
 #=======================================================================================================================
 # It's simplest to keep the project name all lower-case as it means we can use a lot more of the default settings for
 # Linux packaging (where directory names etc are expected to be all lower-case)
-project(brewken VERSION 5.4.1 LANGUAGES CXX)
+project(brewken VERSION 5.5.0 LANGUAGES CXX)
 message(STATUS "Building ${PROJECT_NAME} version ${PROJECT_VERSION} with CMake ${CMAKE_VERSION}")
 message(STATUS "PROJECT_SOURCE_DIR is ${PROJECT_SOURCE_DIR}")
 
@@ -1191,6 +1191,7 @@ add_test(NAME SerializationTests.testFolderPaths                    COMMAND ./${
 add_test(NAME SerializationTests.testEquipmentComparison            COMMAND ./${fileName_unitTestRunner} SerializationTests testEquipmentComparison           )
 add_test(NAME SerializationTests.testEquipmentVolumes               COMMAND ./${fileName_unitTestRunner} SerializationTests testEquipmentVolumes              )
 add_test(NAME SerializationTests.testClearUnusedMashTun             COMMAND ./${fileName_unitTestRunner} SerializationTests testClearUnusedMashTun            )
+add_test(NAME RecipeExtrasWidgetTests.testDecimalTasteRating        COMMAND ./${fileName_unitTestRunner} RecipeExtrasWidgetTests testDecimalTasteRating       )
 add_test(NAME WaterAutoAdjusterTests.testSaltChemistry              COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testSaltChemistry             )
 add_test(NAME WaterAutoAdjusterTests.testExactAmounts               COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testExactAmounts              )
 add_test(NAME WaterAutoAdjusterTests.testDefaultSalts               COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testDefaultSalts              )

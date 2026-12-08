@@ -87,6 +87,17 @@
     </message>
 </context>
 <context>
+    <name>BeerColorWidget</name>
+    <message>
+        <source>Glass Width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The color bar shows beer colors as seen through %1 of beer, which is the width of the glass where the line crosses it.  Drag the line, or use the mouse wheel or arrow keys, to change this.  Double-click to go back to %2 (the width used for the BJCP color guide).  Right-click to choose units.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Boil</name>
     <message>
         <source>Boil</source>
@@ -8256,6 +8267,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
             <numerusform>Χρησιμοποιείται σε %n συνταγές</numerusform>
         </translation>
     </message>
+    <message>
+        <source>Treat Mash and Sparge Water Separately</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -9203,6 +9218,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Predicted mash pH is %1.</source>
         <translation type="unfinished">Το προβλεπόμενο pH σακχαροποίησης είναι %1.</translation>
+    </message>
+    <message>
+        <source>Change how water agents are added</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15722,6 +15741,18 @@ Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using
     <message>
         <source>Things to check after the last Auto-Adjust, eg ions that couldn&apos;t be brought close to the target, and why</source>
         <translation type="unfinished">Σημεία προς έλεγχο μετά την τελευταία Αυτόματη προσαρμογή, π.χ. ιόντα που δεν μπόρεσαν να πλησιάσουν τον στόχο, και γιατί</translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Treat all water together at start of brew</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Treat mash and sparge water separately</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
