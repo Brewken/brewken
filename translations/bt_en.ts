@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1">
+<TS version="2.1" language="en">
 <context>
     <name>AboutDialog</name>
     <message>
@@ -621,6 +621,14 @@ Right-click to choose units.</source>
         <source>Miscellaneous</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>What you have in stock of the ingredients for this recipe, and what you would need to buy to brew it.  This uses the number of batches and other settings from the Stock Check tab.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock Check</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BtSplashScreen</name>
@@ -691,8 +699,9 @@ Right-click to choose units.</source>
     </message>
     <message numerus="yes">
         <source>Cannot delete this %1, as it is used in %n recipe(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Cannot delete this %1, as it is used in %n recipe</numerusform>
+            <numerusform>Cannot delete this %1, as it is used in %n recipes</numerusform>
         </translation>
     </message>
     <message>
@@ -706,8 +715,9 @@ Right-click to choose units.</source>
     <message numerus="yes">
         <source>WARNING: %1 records to be merged have %n difference(s).  Do you want to merge anyway?</source>
         <comment>0</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>WARNING: %1 records to be merged have %n difference.  Do you want to merge anyway?</numerusform>
+            <numerusform>WARNING: %1 records to be merged have %n differences.  Do you want to merge anyway?</numerusform>
         </translation>
     </message>
     <message>
@@ -717,8 +727,9 @@ Right-click to choose units.</source>
     <message numerus="yes">
         <source>%n field(s) differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</source>
         <comment>0</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n field differs between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</numerusform>
+            <numerusform>%n fields differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</numerusform>
         </translation>
     </message>
     <message>
@@ -3550,8 +3561,9 @@ If you need help, please open an issue at %1</source>
     </message>
     <message numerus="yes">
         <source>Shared with %n other recipe(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Shared with %n other recipe</numerusform>
+            <numerusform>Shared with %n other recipes</numerusform>
         </translation>
     </message>
     <message>
@@ -6137,8 +6149,9 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message numerus="yes">
         <source>Used in %n recipe(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Used in %n recipe</numerusform>
+            <numerusform>Used in %n recipes</numerusform>
         </translation>
     </message>
     <message>
@@ -6652,8 +6665,9 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message numerus="yes">
         <source>It cannot be changed because it is used by %n locked recipe(s): %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>It cannot be changed because it is used by %n locked recipe: %1.</numerusform>
+            <numerusform>It cannot be changed because it is used by %n locked recipes: %1.</numerusform>
         </translation>
     </message>
     <message>
@@ -6674,20 +6688,23 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message numerus="yes">
         <source>%1 also used by %n other recipe(s): %2.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 also used by %n other recipe: %2.</numerusform>
+            <numerusform>%1 also used by %n other recipes: %2.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 used by %n recipe(s): %2.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 used by %n recipe: %2.</numerusform>
+            <numerusform>%1 used by %n recipes: %2.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Note that this includes %n locked recipe(s): %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Note that this includes %n locked recipe: %1.</numerusform>
+            <numerusform>Note that this includes %n locked recipes: %1.</numerusform>
         </translation>
     </message>
 </context>
@@ -6723,8 +6740,9 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message numerus="yes">
         <source>See the &lt;i&gt;Auto-Adjust Notes&lt;/i&gt; tab below for details (%n item(s)).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>See the &lt;i&gt;Auto-Adjust Notes&lt;/i&gt; tab below for details (%n item).</numerusform>
+            <numerusform>See the &lt;i&gt;Auto-Adjust Notes&lt;/i&gt; tab below for details (%n items).</numerusform>
         </translation>
     </message>
     <message>
@@ -6965,9 +6983,6 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Notes</source>
         <translation type="unfinished"></translation>
     </message>
-</context>
-<context>
-    <name>StockCheckWidget</name>
     <message>
         <source>No recipe selected.</source>
         <translation type="unfinished"></translation>
@@ -6982,16 +6997,33 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message numerus="yes">
         <source>%n ingredient(s) to buy.</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n ingredient to buy.</numerusform>
             <numerusform>%n ingredients to buy.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <source>For %n ingredient(s), some stock is measured differently from the recipe, so you need to check these yourself.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <source>For %n ingredient(s), some stock is measured differently from the recipe.</source>
+        <translation>
+            <numerusform>For %n ingredient, some stock is measured differently from the recipe.</numerusform>
+            <numerusform>For %n ingredients, some stock is measured differently from the recipe.</numerusform>
         </translation>
+    </message>
+    <message>
+        <source>You need to check these yourself.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock Check</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Number of batches: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Only showing what needs to be bought</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7583,8 +7615,9 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message numerus="yes">
         <source>Cannot delete this %1, as it is used in %n recipe(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Cannot delete this %1, as it is used in %n recipe</numerusform>
+            <numerusform>Cannot delete this %1, as it is used in %n recipes</numerusform>
         </translation>
     </message>
     <message>

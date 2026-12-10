@@ -961,6 +961,14 @@ Right-click to choose units.</source>
         <source>Miscellaneous</source>
         <translation type="unfinished">Divers</translation>
     </message>
+    <message>
+        <source>What you have in stock of the ingredients for this recipe, and what you would need to buy to brew it.  This uses the number of batches and other settings from the Stock Check tab.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock Check</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BtSplashScreen</name>
@@ -9699,9 +9707,6 @@ Prévoyez de perdre environ %1 entre le fermenteur et le conditionnement (ce qui
         <source>Notes</source>
         <translation type="unfinished">Notes</translation>
     </message>
-</context>
-<context>
-    <name>StockCheckWidget</name>
     <message>
         <source>No recipe selected.</source>
         <translation type="unfinished"></translation>
@@ -9730,6 +9735,18 @@ Prévoyez de perdre environ %1 entre le fermenteur et le conditionnement (ce qui
     </message>
     <message>
         <source>You need to check these yourself.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock Check</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Number of batches: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Only showing what needs to be bought</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
