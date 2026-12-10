@@ -85,7 +85,9 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>The color bar shows beer colors as seen through %1 of beer, which is the width of the glass where the line crosses it.  Drag the line, or use the mouse wheel or arrow keys, to change this.  Double-click to go back to %2 (the width used for the BJCP color guide).  Right-click to choose units.</source>
+        <source>Color bar (above) is as seen through %1 of beer.
+Double-click for default (as used in BJCP color guide).
+Right-click to choose units.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -908,6 +910,14 @@
     <message>
         <source>Miscellaneous</source>
         <translation type="unfinished">Прочее</translation>
+    </message>
+    <message>
+        <source>What you have in stock of the ingredients for this recipe, and what you would need to buy to brew it.  This uses the number of batches and other settings from the Stock Check tab.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock Check</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9439,6 +9449,101 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
 </context>
 <context>
+    <name>StockCheckTableModel</name>
+    <message>
+        <source>%1 past best before date</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 not yet marked as received</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Also %1 in stock, measured differently</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Can&apos;t compare</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some of the stock of this ingredient is measured differently from the way it is measured in the recipe (eg by volume rather than by weight), so we can&apos;t tell how much more you need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation type="unfinished">Тип</translation>
+    </message>
+    <message>
+        <source>Ingredient</source>
+        <translation type="unfinished">Ингредиент</translation>
+    </message>
+    <message>
+        <source>Needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>In Stock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>To Buy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No recipe selected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This recipe does not have any ingredients yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You have enough of everything in stock to brew this.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n ingredient(s) to buy.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>For %n ingredient(s), some stock is measured differently from the recipe.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>You need to check these yourself.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock Check</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Number of batches: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Only showing what needs to be bought</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>StockPurchase</name>
     <message>
         <source>Date Ordered</source>
@@ -14045,6 +14150,14 @@ Tabs</source>
         <source>Open the online manual, which is for the latest release</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Stock Check</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>What you have in stock of the ingredients for this recipe, and what you would need to buy to brew it</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -15649,6 +15762,10 @@ Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using
         <source>&lt;p&gt;How clear you expect the wort to be when it goes into the fermenter (eg depending on whether you use kettle finings or whirlpool).&lt;/p&gt;&lt;p&gt;Cloudier wort loses more bitterness during fermentation.&lt;/p&gt;&lt;p&gt;Only used by the SMPH IBU formula.&lt;/p&gt;</source>
         <translation type="unfinished">&lt;p&gt;Насколько прозрачным, по-вашему, будет сусло при переливе в ферментер (например, в зависимости от того, используете ли вы осветлители в котле или вирпул).&lt;/p&gt;&lt;p&gt;Более мутное сусло теряет больше горечи при брожении.&lt;/p&gt;&lt;p&gt;Используется только формулой IBU SMPH.&lt;/p&gt;</translation>
     </message>
+    <message>
+        <source>0 to 50, as on a BJCP score sheet</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>recipeNotesWidget</name>
@@ -15904,6 +16021,29 @@ Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using
     <message>
         <source>Cancel</source>
         <translation type="obsolete">Отменить</translation>
+    </message>
+</context>
+<context>
+    <name>stockCheckWidget</name>
+    <message>
+        <source>Form</source>
+        <translation type="unfinished">Форма</translation>
+    </message>
+    <message>
+        <source>Number of batches</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How many batches of this recipe you want to brew.  Use 2 for a double batch, 0.5 for a half batch, etc.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hide ingredients of which you already have enough in stock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Only show what I need to buy</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
