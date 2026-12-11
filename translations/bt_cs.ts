@@ -4944,6 +4944,18 @@ Pokud potřebujete pomoc, založte prosím issue na %1</translation>
         <source>Would you like to set the recipe&apos;s batch size to %1 and pre-boil size to %2, as specified by the equipment &quot;%3&quot;?</source>
         <translation type="unfinished">Chcete nastavit objem várky receptu na %1 a objem před chmelovarem na %2, jak určuje vybavení „%3“?</translation>
     </message>
+    <message>
+        <source>Recipe is a snapshot</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is a snapshot of an earlier version of &quot;%1&quot;, not the latest version of the recipe.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>To brew the latest version, open it from the recipe tree first.  Do you want to brew this snapshot anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -6200,6 +6212,34 @@ Chcete vytvořit kopii tohoto rmutu pro tento recept, abyste to mohli udělat, a
     <message>
         <source>Default</source>
         <translation type="unfinished">Výchozí</translation>
+    </message>
+    <message>
+        <source>Advanced Mode</source>
+        <translation type="unfinished">Pokročilý režim</translation>
+    </message>
+    <message>
+        <source>In advanced mode, you can choose units and decimal places separately for each type of measurement</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Units</source>
+        <translation type="unfinished">Jednotky</translation>
+    </message>
+    <message>
+        <source>Decimal places</source>
+        <translation type="unfinished">Desetinná místa</translation>
+    </message>
+    <message>
+        <source>Mixed</source>
+        <translation type="unfinished">Mix</translation>
+    </message>
+    <message>
+        <source>Sets the units for weight, volume, length, temperature and other measurements that can be Metric or US Customary.  Units for color, gravity, etc can be set in advanced mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sets the number of decimal places for all measurements</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7640,6 +7680,14 @@ Program se nyní ukončí.</translation>
     </message>
     <message>
         <source>Heat Capacity BTUs per ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unit</source>
+        <translation type="unfinished">Jednotka</translation>
+    </message>
+    <message>
+        <source>FolderPath</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14249,6 +14297,10 @@ nádob</translation>
     </message>
     <message>
         <source>What you have in stock of the ingredients for this recipe, and what you would need to buy to brew it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Past Brews</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
