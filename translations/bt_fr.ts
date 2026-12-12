@@ -5086,6 +5086,18 @@ Si vous avez besoin d&apos;aide, veuillez ouvrir un ticket sur %1</translation>
         <source>Would you like to set the recipe&apos;s batch size to %1 and pre-boil size to %2, as specified by the equipment &quot;%3&quot;?</source>
         <translation type="unfinished">Voulez-vous régler le volume du brassin de la recette sur %1 et le volume pré-ébullition sur %2, comme spécifié par l&apos;équipement « %3 » ?</translation>
     </message>
+    <message>
+        <source>Recipe is a snapshot</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is a snapshot of an earlier version of &quot;%1&quot;, not the latest version of the recipe.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>To brew the latest version, open it from the recipe tree first.  Do you want to brew this snapshot anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -6350,6 +6362,34 @@ Voulez-vous faire une copie de cet empâtage pour cette recette, afin de pouvoir
     <message>
         <source>Default</source>
         <translation type="unfinished">Par défaut</translation>
+    </message>
+    <message>
+        <source>Advanced Mode</source>
+        <translation type="unfinished">Mode avancé</translation>
+    </message>
+    <message>
+        <source>In advanced mode, you can choose units and decimal places separately for each type of measurement</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Units</source>
+        <translation type="unfinished">Unités</translation>
+    </message>
+    <message>
+        <source>Decimal places</source>
+        <translation type="unfinished">Décimales</translation>
+    </message>
+    <message>
+        <source>Mixed</source>
+        <translation type="unfinished">Mixte</translation>
+    </message>
+    <message>
+        <source>Sets the units for weight, volume, length, temperature and other measurements that can be Metric or US Customary.  Units for color, gravity, etc can be set in advanced mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sets the number of decimal places for all measurements</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7803,6 +7843,14 @@ Le programme va maintenant se fermer.</translation>
     <message>
         <source>Heat Capacity BTUs per ...</source>
         <translation type="unfinished">Capacité thermique BTU par ...</translation>
+    </message>
+    <message>
+        <source>Unit</source>
+        <translation type="unfinished">Unité</translation>
+    </message>
+    <message>
+        <source>FolderPath</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14476,6 +14524,10 @@ optionnelles</translation>
     </message>
     <message>
         <source>What you have in stock of the ingredients for this recipe, and what you would need to buy to brew it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Past Brews</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

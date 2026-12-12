@@ -1,6 +1,7 @@
 /*======================================================================================================================
  * serialization/xml/XmlRecordDefinition.cpp is part of Brewken, and is copyright the following authors 2020-2026:
  *   • Matt Young <mfsy@yahoo.com>
+ *   • Rodrigo F Andreoli <rodrigoandriollo@gmail.com>
  *
  * Brewken is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License
  * as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
@@ -16,6 +17,7 @@
 #include "serialization/xml/XmlRecordDefinition.h"
 
 #include <QDebug>
+#include <QVariant>
 
 #include "utils/EnumStringMapping.h"
 #include "serialization/xml/XmlRecord.h"
@@ -32,6 +34,8 @@ namespace {
       {XmlRecordDefinition::FieldType::RequiredConstant, QObject::tr("RequiredConstant")},
       {XmlRecordDefinition::FieldType::Record          , QObject::tr("Record"          )},
       {XmlRecordDefinition::FieldType::ListOfRecords   , QObject::tr("ListOfRecords"   )},
+      {XmlRecordDefinition::FieldType::Unit            , QObject::tr("Unit"            )},
+      {XmlRecordDefinition::FieldType::FolderPath      , QObject::tr("FolderPath"      )},
    };
 }
 
@@ -55,11 +59,23 @@ XmlRecordDefinition::FieldDefinition::FieldDefinition(FieldType    const type,
    Q_ASSERT((XmlRecordDefinition::FieldType::Record        == this->type ||
              XmlRecordDefinition::FieldType::ListOfRecords == this->type) ==
             std::holds_alternative<XmlRecordDefinition const *>(this->valueDecoder));
-   // We assert that nullSentinel can only be set for the types supported by Serialization::NullSentinel
-   Q_ASSERT(!this->nullSentinel ||
-            XmlRecordDefinition::FieldType::Double == this->type ||
-            XmlRecordDefinition::FieldType::Int    == this->type ||
-            XmlRecordDefinition::FieldType::UInt   == this->type);
+   // nullSentinel's QVariant type has to match the field.
+   //
+   // Note that extra parentheses here are an extra bit of safety here.  Q_ASSERT is a macro, and the preprocessor only
+   // treats parentheses as grouping, not braces, so any comma in the lambda body would split the macro argument.
+   Q_ASSERT((
+      !this->nullSentinel || [this]() {
+         QMetaType const sentinelType = this->nullSentinel->m_value.metaType();
+         switch (this->type) {
+            case XmlRecordDefinition::FieldType::String        : return sentinelType == QMetaType::fromType<QString     >();
+            case XmlRecordDefinition::FieldType::ListOfRecords : return sentinelType == QMetaType::fromType<QVariantList>();
+            case XmlRecordDefinition::FieldType::Int           : return sentinelType == QMetaType::fromType<int         >();
+            case XmlRecordDefinition::FieldType::UInt          : return sentinelType == QMetaType::fromType<unsigned int>();
+            case XmlRecordDefinition::FieldType::Double        : return sentinelType == QMetaType::fromType<double      >();
+            default                                            : return false;
+         }
+      }()
+   ));
    return;
 }
 
@@ -89,17 +105,7 @@ XmlRecordDefinition::XmlRecordDefinition(
 ) :
    SerializationRecordDefinition{recordName, typeLookup, namedEntityClassName, localisedEntityName, upAndDownCasters},
    xmlRecordConstructorWrapper{xmlRecordConstructorWrapper},
-   fieldDefinitions{} {
-   // This is a bit clunky, but it works and the inefficiency is a one-off cost at start-up
-   for (auto const & list : fieldDefinitionLists) {
-      // After you've initialised a const, you can't modify it, even in the constructor, unless you cast away the
-      // constness (is that a word?) via a pointer or reference to tell the compiler you really do want to modify the
-      // member variable.
-      std::vector<XmlRecordDefinition::FieldDefinition> & myFieldDefinitions =
-         const_cast<std::vector<XmlRecordDefinition::FieldDefinition> &>(this->fieldDefinitions);
-      // You can't do the following with QVector, which is why we're using std::vector here
-      myFieldDefinitions.insert(myFieldDefinitions.end(), list.begin(), list.end());
-   }
+   fieldDefinitions{Serialization::flattenFieldDefinitions(fieldDefinitionLists)} {
    return;
 }
 
