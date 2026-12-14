@@ -22,6 +22,7 @@
 
 #include "calculations/Algorithms.h"
 #include "measurement/PhysicalConstants.h"
+#include "measurement/Unit.h"
 
 double Priming::residualCo2_vols(double const maxTemperature_c) {
    //
@@ -32,7 +33,7 @@ double Priming::residualCo2_vols(double const maxTemperature_c) {
    // where V is volumes of CO₂, P is gauge pressure in psi and T is temperature in °F.  For residual CO₂, the beer has
    // been at atmospheric pressure, so P = 0.
    //
-   double const temperature_f = (maxTemperature_c * 9.0 / 5.0) + 32.0;
+   double const temperature_f = Measurement::Units::fahrenheit.fromCanonical(maxTemperature_c);
    double const residual_vols =
       (14.695 * (0.01821 + 0.090115 * std::exp(-(temperature_f - 32.0) / 43.11))) - 0.003342;
    // The formula isn't meaningful for temperatures much above what beer would ever be at, but, just in case, make sure
