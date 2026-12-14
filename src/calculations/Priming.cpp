@@ -23,14 +23,6 @@
 #include "calculations/Algorithms.h"
 #include "measurement/PhysicalConstants.h"
 
-namespace {
-   //
-   // Balling's figures: 2.0665 g of extract ferments to 1 g of ethanol, 0.9565 g of CO₂ and 0.11 g of yeast.
-   //
-   double constexpr balling_extractPerEthanol = 2.0665;
-   double constexpr balling_co2PerEthanol     = 0.9565;
-}
-
 double Priming::residualCo2_vols(double const maxTemperature_c) {
    //
    // A.J. deLange's fit to the ASBC tables is:
@@ -74,22 +66,20 @@ double Priming::extractFermented_gPer100g(double const startSg, double const fin
       return 0.0;
    }
    //
-   // Balling's formulae, with OE = original extract and AE = apparent extract, both in Plato:
-   //
-   //    Real extract, RE = 0.1808 × OE + 0.8192 × AE
-   //    Alcohol by weight, ABW = (OE - RE) / (2.0665 - 0.010665 × OE)
-   //
-   // ABW is grams of alcohol per 100 g of fermented beer.  But, per 100 g of original wort, there is less than 100 g
-   // of beer, because CO₂ and yeast have been lost.  Working through Balling's mass balance, if F is the extract
-   // fermented per 100 g of wort, then
+   // We get alcohol by weight (ABW) from Balling's formulae -- see Algorithms::Balling.  ABW is grams of alcohol per
+   // 100 g of fermented beer.  But, per 100 g of original wort, there is less than 100 g of beer, because CO₂ and yeast
+   // have been lost.  Working through Balling's mass balance, if F is the extract fermented per 100 g of wort, then
    //
    //    F = 2.0665 × ABW / (1 + 0.010665 × ABW)
    //
    double const originalExtract_plato = Algorithms::SG_20C20C_toPlato(startSg);
    double const apparentExtract_plato = Algorithms::SG_20C20C_toPlato(finalSg);
-   double const realExtract_plato = (0.1808 * originalExtract_plato) + (0.8192 * apparentExtract_plato);
-   double const abw = (originalExtract_plato - realExtract_plato) / (2.0665 - (0.010665 * originalExtract_plato));
-   return balling_extractPerEthanol * abw / (1.0 + (0.010665 * abw));
+   double const realExtract_plato =
+      Algorithms::Balling::realExtract_plato(originalExtract_plato, apparentExtract_plato);
+   double const abw = Algorithms::Balling::alcoholByWeight_pct(originalExtract_plato, realExtract_plato);
+   double constexpr massLostPer100gOfWort =
+      (Algorithms::Balling::co2PerEthanol + Algorithms::Balling::yeastPerEthanol) / 100.0;
+   return Algorithms::Balling::extractPerEthanol * abw / (1.0 + (massLostPer100gOfWort * abw));
 }
 
 double Priming::dryMaltExtractCo2Yield_gPerG(double const beerOg, double const beerFg) {
@@ -102,12 +92,12 @@ double Priming::dryMaltExtractCo2Yield_gPerG(double const beerOg, double const b
       Priming::extractFermented_gPer100g(beerOg, beerFg) / originalExtract_plato;
    return Priming::dryMaltExtractSolidsFraction *
           realDegreeOfFermentation *
-          balling_co2PerEthanol / balling_extractPerEthanol;
+          Algorithms::Balling::co2PerEthanol / Algorithms::Balling::extractPerEthanol;
 }
 
 double Priming::liquidCo2Yield_gPerL(double const startSg, double const finalSg) {
    double const co2_gPer100g =
-      Priming::extractFermented_gPer100g(startSg, finalSg) * balling_co2PerEthanol / balling_extractPerEthanol;
+      Priming::extractFermented_gPer100g(startSg, finalSg) * Algorithms::Balling::co2PerEthanol / Algorithms::Balling::extractPerEthanol;
    // Specific gravity is 20°C/20°C, so is relative to water at 20°C
    double const liquidDensity_gPerL = startSg * PhysicalConstants::Density::water_kgL * 1000.0;
    return co2_gPer100g / 100.0 * liquidDensity_gPerL;
