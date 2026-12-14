@@ -6510,6 +6510,45 @@ Vill du göra en kopia av denna mäsk för det receptet, så att du kan göra de
     </message>
 </context>
 <context>
+    <name>PrimingDialog</name>
+    <message>
+        <source>Krausen Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speise Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At this temperature, the beer already has at least this much CO₂ dissolved in it, so needs no priming.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter the beer&apos;s OG and FG (with the OG higher than the FG).  Dry malt extract ferments about as far as the beer did, so we need these to work out how much to use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>krausen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>speise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter the gravity of the %1 and the gravity it will ferment down to (which must be lower).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This %1 is too weak to reach the desired carbonation: even pure %1 would not end up carbonated enough.  Use %1 with a higher gravity, or choose a different way of priming.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is a lot of %1 (%2% of the volume of beer), so small errors in measuring its gravity will make a big difference to the carbonation.  Please double-check the gravities.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>PrintAndPreviewDialog</name>
     <message>
         <source>File %1 filname &lt;&lt; could not be saved</source>
@@ -15952,11 +15991,11 @@ Bara mIBU och SMPH ger IBU för humle som tillsätts efter flameout (t.ex. whirl
     </message>
     <message>
         <source>Beer Temperature</source>
-        <translation>Öltemperatur</translation>
+        <translation type="vanished">Öltemperatur</translation>
     </message>
     <message>
         <source>Temp of the beer</source>
-        <translation>Öltemp</translation>
+        <translation type="vanished">Öltemp</translation>
     </message>
     <message>
         <source>Desired Volumes</source>
@@ -15964,7 +16003,7 @@ Bara mIBU och SMPH ger IBU för humle som tillsätts efter flameout (t.ex. whirl
     </message>
     <message>
         <source>How many volumes of CO2 you want (1 L CO2 @ STP per L beer)</source>
-        <translation>Hur mycket CO2 du vill ha (1L CO2 @ STP per L öl)</translation>
+        <translation type="vanished">Hur mycket CO2 du vill ha (1L CO2 @ STP per L öl)</translation>
     </message>
     <message>
         <source>Glucose Monohydrate (corn sugar)</source>
@@ -15997,6 +16036,102 @@ Bara mIBU och SMPH ger IBU för humle som tillsätts efter flameout (t.ex. whirl
     <message>
         <source>Calculate</source>
         <translation type="vanished">Beräkna</translation>
+    </message>
+    <message>
+        <source>Max Post-Fermentation Temp</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The highest temperature the beer has reached since fermentation finished.  This determines how much CO₂ is still dissolved in it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How many volumes of CO₂ you want (1 L CO₂ @ STP per L beer)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Prime with:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dextrose / corn sugar as usually sold for brewing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pure glucose with no water of crystallisation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ordinary white sugar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dry malt extract.  This ferments about as far as the beer did, so we need the beer&apos;s OG and FG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speise / Gyle (unfermented wort)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wort set aside on brew day (or made up from malt extract) and added at packaging</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Krausen (fermenting beer)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Actively fermenting beer, usually from a later batch, added at packaging</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Beer OG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original gravity of the beer being primed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Beer FG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Final gravity of the beer being primed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speise Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Current gravity of the speise or krausen.  NB: if you measure krausen with a refractometer, use the Refractometer tool to correct the reading for alcohol first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ferments Down To</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity the speise or krausen will ferment down to.  For speise from the same batch, this is the beer&apos;s final gravity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Residual CO₂</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CO₂ already dissolved in the beer, from fermentation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Equivalent Table Sugar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The amount of table sugar (sucrose) that would give the same carbonation, for comparison</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
