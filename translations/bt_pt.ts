@@ -3558,7 +3558,7 @@ Clique em &apos;OK&apos; para encerrar o %2 e poder atualizar para uma versão m
     </message>
     <message>
         <source>IBU Gal Per Lb</source>
-        <translation type="unfinished">IBU Gal por Lb</translation>
+        <translation type="obsolete">IBU Gal por Lb</translation>
     </message>
     <message>
         <source>Lactic Acid content (% weight)</source>
@@ -4480,7 +4480,7 @@ Clique em &apos;OK&apos; para encerrar o %2 e poder atualizar para uma versão m
     </message>
     <message>
         <source>Completed </source>
-        <translation type="unfinished">Concluído </translation>
+        <translation type="obsolete">Concluído </translation>
     </message>
     <message>
         <source>Directions</source>
@@ -4488,7 +4488,7 @@ Clique em &apos;OK&apos; para encerrar o %2 e poder atualizar para uma versão m
     </message>
     <message>
         <source>Has Timer</source>
-        <translation type="unfinished">Tem Temporizador</translation>
+        <translation type="obsolete">Tem Temporizador</translation>
     </message>
     <message>
         <source>Interval</source>
@@ -4496,7 +4496,7 @@ Clique em &apos;OK&apos; para encerrar o %2 e poder atualizar para uma versão m
     </message>
     <message>
         <source>Timer Value</source>
-        <translation type="unfinished">Valor do Temporizador</translation>
+        <translation type="obsolete">Valor do Temporizador</translation>
     </message>
     <message>
         <source>No</source>
@@ -7729,6 +7729,22 @@ O programa será encerrado.</translation>
         <source>FolderPath</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Novotný (quadratic)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Novotný (linear)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Terrill (cubic)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Terrill (linear)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -8100,7 +8116,7 @@ O volume final do fermentador primário é %1.</translation>
     </message>
     <message>
         <source>Calories Per 33cl</source>
-        <translation type="unfinished">Calorias por 33cl</translation>
+        <translation type="obsolete">Calorias por 33cl</translation>
     </message>
     <message>
         <source>Calories Per Liter</source>
@@ -8108,7 +8124,7 @@ O volume final do fermentador primário é %1.</translation>
     </message>
     <message>
         <source>Calories Per US 12oz</source>
-        <translation type="unfinished">Calorias por 12oz EUA</translation>
+        <translation type="obsolete">Calorias por 12oz EUA</translation>
     </message>
     <message>
         <source>Calories Per US Pint</source>
@@ -8398,6 +8414,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Treat Mash and Sparge Water Separately</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 for %2</source>
+        <translation type="unfinished">%1 para %2</translation>
     </message>
 </context>
 <context>
@@ -9393,7 +9413,15 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Based on the given original plato, the OG should be %1, but you have entered %2. Continuing with the calculated OG.</source>
-        <translation>Com base no grau Plato inicial dosado, a OG deve ser %1, porém você inseriu %2. Continue com a OG calculada.</translation>
+        <translation type="vanished">Com base no grau Plato inicial dosado, a OG deve ser %1, porém você inseriu %2. Continue com a OG calculada.</translation>
+    </message>
+    <message>
+        <source>Please enter a wort correction factor between %1 and %2.  (If you have not measured it for your refractometer, %3 is a typical value.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Your original reading and hydrometer OG imply a wort correction factor of %1.  (The calculations use the hydrometer OG.)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12505,11 +12533,11 @@ Opcionais</translation>
     </message>
     <message>
         <source>Bitterness (IBU*gal/lb)</source>
-        <translation>Amargor (IBU*gal/lb)</translation>
+        <translation type="vanished">Amargor (IBU*gal/lb)</translation>
     </message>
     <message>
         <source>Bitterness of pre-hopped extracts</source>
-        <translation>Amargor de extratos de malte pré-lupulados</translation>
+        <translation type="vanished">Amargor de extratos de malte pré-lupulados</translation>
     </message>
     <message>
         <source>Notes:</source>
@@ -16194,15 +16222,15 @@ Apenas mIBU e SMPH dão IBUs para lúpulos adicionados após desligar o fogo (po
     </message>
     <message>
         <source>Original Plato</source>
-        <translation>Platô inicial</translation>
+        <translation type="vanished">Platô inicial</translation>
     </message>
     <message>
         <source>OG (20 C)</source>
-        <translation>OG (20 C)</translation>
+        <translation type="vanished">OG (20 C)</translation>
     </message>
     <message>
         <source>Current Plato</source>
-        <translation>Platô atual</translation>
+        <translation type="vanished">Platô atual</translation>
     </message>
     <message>
         <source>Calculate</source>
@@ -16238,15 +16266,63 @@ Apenas mIBU e SMPH dão IBUs para lúpulos adicionados após desligar o fogo (po
     </message>
     <message>
         <source>Measured original plato</source>
-        <translation type="unfinished">Plato original medido</translation>
+        <translation type="obsolete">Plato original medido</translation>
     </message>
     <message>
         <source>Measured original gravity</source>
-        <translation>Gravidade original medida</translation>
+        <translation type="vanished">Gravidade original medida</translation>
     </message>
     <message>
         <source>Current measured plato</source>
-        <translation type="unfinished">Plato atual medido</translation>
+        <translation type="obsolete">Plato atual medido</translation>
+    </message>
+    <message>
+        <source>Wort correction factor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Your refractometer&apos;s wort correction factor (WCF): its Brix reading of unfermented wort divided by the true Plato value (eg from a hydrometer).  Typically about 1.04.  To measure it, enter both an original reading and a hydrometer OG below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Formula</source>
+        <translation type="unfinished">Fórmula</translation>
+    </message>
+    <message>
+        <source>Formula for estimating gravity once fermentation has started.  Novotný&apos;s formulae are intended to work throughout fermentation; Terrill&apos;s were fitted to well-fermented beer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original reading (Brix)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Refractometer reading of the unfermented wort, as read off the instrument (ie before applying the wort correction factor)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>or hydrometer OG (20°C)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original gravity measured with a hydrometer.  If you give this as well as the original refractometer reading, it is used in preference, and we show the wort correction factor that the two readings imply.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Current reading (Brix)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Current refractometer reading, as read off the instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use this factor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set the wort correction factor to the value implied by your original refractometer reading and hydrometer OG</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
