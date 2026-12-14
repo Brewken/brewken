@@ -99,8 +99,7 @@ double Priming::dryMaltExtractCo2Yield_gPerG(double const beerOg, double const b
 double Priming::liquidCo2Yield_gPerL(double const startSg, double const finalSg) {
    double const co2_gPer100g =
       Priming::extractFermented_gPer100g(startSg, finalSg) * Algorithms::Balling::co2PerEthanol / Algorithms::Balling::extractPerEthanol;
-   // Specific gravity is 20°C/20°C, so is relative to water at 20°C
-   double const liquidDensity_gPerL = startSg * PhysicalConstants::Density::water_kgL * 1000.0;
+   double const liquidDensity_gPerL = Algorithms::WortComposition::fromSgAndVolume(startSg, 1.0).mass_kg() * 1000.0;
    return co2_gPer100g / 100.0 * liquidDensity_gPerL;
 }
 
