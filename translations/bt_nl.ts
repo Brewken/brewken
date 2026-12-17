@@ -2355,11 +2355,11 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Sierra Leonean New Leone</source>
-        <translation type="unfinished">Sierra Leoonse nieuwe leone</translation>
+        <translation type="obsolete">Sierra Leoonse nieuwe leone</translation>
     </message>
     <message>
         <source>New Leone</source>
-        <translation type="unfinished">Nieuwe leone</translation>
+        <translation type="obsolete">Nieuwe leone</translation>
     </message>
     <message>
         <source>Somali Shilling</source>
@@ -2604,6 +2604,18 @@ Right-click to choose units.</source>
     <message>
         <source>Gold</source>
         <translation type="unfinished">Goud</translation>
+    </message>
+    <message>
+        <source>Sierra Leonean Leone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Leone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Venezuelan Digital Bolívar</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7963,6 +7975,25 @@ Het programma wordt nu afgesloten.</translation>
         <source>Terrill (linear)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Stock purchases can only be exported to dotBeer (.beer) files, so nothing was exported to &quot;%1&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n stock use(s) referred to a brew log of a recipe that was not exported with them, so those references to brew logs were not written.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Stock purchase &quot;%1&quot; was not exported, because it has neither an order date nor a received date.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Currency-Amount</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -9881,10 +9912,6 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>%1 not yet marked as received</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Also %1 in stock, measured differently</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9966,6 +9993,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Only showing what needs to be bought</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>%1 on order</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>StockPurchase</name>
@@ -10012,6 +10043,17 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Note</source>
         <translation type="unfinished">Opmerking</translation>
+    </message>
+</context>
+<context>
+    <name>StockPurchaseEditor</name>
+    <message>
+        <source>Date Required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please set the date ordered or the date received (or both) before saving.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11449,6 +11491,18 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Yeast Purchases</source>
         <translation type="unfinished">Aankopen gist</translation>
     </message>
+    <message>
+        <source>Packet Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Packet Size Quantity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Packet Size Unit</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>YeastDialog</name>
@@ -11498,6 +11552,25 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Yeast name:</source>
         <translation type="obsolete">Gist naam:</translation>
+    </message>
+    <message>
+        <source>not set</source>
+        <translation type="unfinished">niet ingesteld</translation>
+    </message>
+    <message>
+        <source>Packet Size Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n recipe(s) measure %1 in packets.  Changing its packet size from %2 to %3 will change the amount of yeast in those recipes.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>If you only want to use a different packet size in some recipes, cancel this change, and make a copy of this yeast with the new packet size instead.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17767,6 +17840,22 @@ Alleen mIBU en SMPH geven IBU&apos;s voor hop die na vlam uit wordt toegevoegd (
     <message>
         <source>Create a new stock purchase record for this yeast</source>
         <translation type="unfinished">Nieuwe voorraadaankoop aanmaken voor deze gist</translation>
+    </message>
+    <message>
+        <source>Packet Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much yeast is in one packet (eg sachet, pouch or vial), eg 11.5 g for many dry yeast sachets.  This is what one packet means when an amount of this yeast is measured in packets.  Leave blank if not known.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Packet Size Type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whether the packet size is a weight or a volume</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

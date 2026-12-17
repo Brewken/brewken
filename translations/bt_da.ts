@@ -2269,11 +2269,11 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Sierra Leonean New Leone</source>
-        <translation type="unfinished">Sierraleonsk ny leone</translation>
+        <translation type="obsolete">Sierraleonsk ny leone</translation>
     </message>
     <message>
         <source>New Leone</source>
-        <translation type="unfinished">Ny leone</translation>
+        <translation type="obsolete">Ny leone</translation>
     </message>
     <message>
         <source>Somali Shilling</source>
@@ -2518,6 +2518,18 @@ Right-click to choose units.</source>
     <message>
         <source>Gold</source>
         <translation type="unfinished">Guld</translation>
+    </message>
+    <message>
+        <source>Sierra Leonean Leone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Leone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Venezuelan Digital Bolívar</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7571,6 +7583,25 @@ Logfil indeholder evt. flere detaljer.</translation>
         <source>Terrill (linear)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Stock purchases can only be exported to dotBeer (.beer) files, so nothing was exported to &quot;%1&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n stock use(s) referred to a brew log of a recipe that was not exported with them, so those references to brew logs were not written.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Stock purchase &quot;%1&quot; was not exported, because it has neither an order date nor a received date.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Currency-Amount</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -9600,10 +9631,6 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>%1 not yet marked as received</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Also %1 in stock, measured differently</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9685,6 +9712,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Only showing what needs to be bought</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>%1 on order</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>StockPurchase</name>
@@ -9731,6 +9762,17 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Note</source>
         <translation type="unfinished">Note</translation>
+    </message>
+</context>
+<context>
+    <name>StockPurchaseEditor</name>
+    <message>
+        <source>Date Required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please set the date ordered or the date received (or both) before saving.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11337,6 +11379,40 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Yeast Purchases</source>
         <translation type="unfinished">Gærkøb</translation>
+    </message>
+    <message>
+        <source>Packet Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Packet Size Quantity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Packet Size Unit</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>YeastEditor</name>
+    <message>
+        <source>not set</source>
+        <translation type="unfinished">ikke angivet</translation>
+    </message>
+    <message>
+        <source>Packet Size Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n recipe(s) measure %1 in packets.  Changing its packet size from %2 to %3 will change the amount of yeast in those recipes.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>If you only want to use a different packet size in some recipes, cancel this change, and make a copy of this yeast with the new packet size instead.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17781,6 +17857,22 @@ Kun mIBU og SMPH giver IBU for humle tilsat efter slukning af varmen (fx whirlpo
     <message>
         <source>Create a new stock purchase record for this yeast</source>
         <translation type="unfinished">Opret en ny registrering af lagerkøb for denne gær</translation>
+    </message>
+    <message>
+        <source>Packet Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much yeast is in one packet (eg sachet, pouch or vial), eg 11.5 g for many dry yeast sachets.  This is what one packet means when an amount of this yeast is measured in packets.  Leave blank if not known.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Packet Size Type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whether the packet size is a weight or a volume</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>
