@@ -1246,6 +1246,10 @@ Right-click to choose units.</source>
         <source>Import (from dotBeer, BeerXML or BeerJSON)</source>
         <translation type="unfinished">Import (z dotBeer, BeerXML nebo BeerJSON)</translation>
     </message>
+    <message>
+        <source>Export (to dotBeer)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ConverterTool</name>
@@ -2741,6 +2745,34 @@ Klikněte na „OK“ pro ukončení %2, abyste mohli aktualizovat na novější
     <message>
         <source>%1 for %2</source>
         <translation type="unfinished">%1 pro %2</translation>
+    </message>
+    <message>
+        <source>Name Required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please give this %1 a name before saving.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Step %1</source>
+        <translation type="unfinished">Krok %1</translation>
+    </message>
+    <message>
+        <source>New %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New %1 &apos;%2&apos;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit %1 &apos;%2&apos;</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4602,11 +4634,11 @@ Klikněte na „OK“ pro ukončení %2, abyste mohli aktualizovat na novější
     </message>
     <message>
         <source>Recipe name</source>
-        <translation>Název receptu</translation>
+        <translation type="vanished">Název receptu</translation>
     </message>
     <message>
         <source>Recipe name:</source>
-        <translation>Název receptu:</translation>
+        <translation type="vanished">Název receptu:</translation>
     </message>
     <message>
         <source>Backup Database</source>
@@ -4758,7 +4790,7 @@ Klikněte na „OK“ pro ukončení %2, abyste mohli aktualizovat na novější
     </message>
     <message>
         <source>None of the selected items is exportable</source>
-        <translation type="unfinished">Žádnou z vybraných položek nelze exportovat</translation>
+        <translation type="obsolete">Žádnou z vybraných položek nelze exportovat</translation>
     </message>
     <message>
         <source>Error Loading Data</source>
@@ -4966,6 +4998,22 @@ Pokud potřebujete pomoc, založte prosím issue na %1</translation>
     </message>
     <message>
         <source>To brew the latest version, open it from the recipe tree first.  Do you want to brew this snapshot anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is nothing to export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wrote everything to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error writing to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select one or more items in one of the trees on the left to export them</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5951,6 +5999,53 @@ Chcete vytvořit kopii tohoto rmutu pro tento recept, abyste to mohli udělat, a
     </message>
 </context>
 <context>
+    <name>NewRecipeDialog</name>
+    <message>
+        <source>New Recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name (required)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No mash</source>
+        <translation type="unfinished">Žádný rmut</translation>
+    </message>
+    <message>
+        <source>New mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A new mash will be opened in the mash editor, so you can add steps to it, after the recipe is created.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New boil</source>
+        <translation type="unfinished">Nový chmelovar</translation>
+    </message>
+    <message>
+        <source>New fermentation</source>
+        <translation type="unfinished">Nové kvašení</translation>
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mash:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boil:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fermentation:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>ObjectStoreUtilsTranslations</name>
     <message>
         <source>Unnamed %1</source>
@@ -6293,6 +6388,41 @@ Chcete vytvořit kopii tohoto rmutu pro tento recept, abyste to mohli udělat, a
     <message>
         <source>Items</source>
         <translation type="unfinished">Položky</translation>
+    </message>
+</context>
+<context>
+    <name>PitchDialog</name>
+    <message numerus="yes">
+        <source>With %1, that is %n packet(s) (%2).</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>With %1, that is %n pack(s) without a starter.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>The recipe pitches %1 ≈ %L2 billion cells (%L3% of what is needed).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The recipe pitches %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>(The recipe has %n yeast additions.  This uses the first one.)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -7211,11 +7341,11 @@ Program se nyní ukončí.</translation>
     </message>
     <message>
         <source>%1 name</source>
-        <translation type="unfinished">Název %1</translation>
+        <translation type="obsolete">Název %1</translation>
     </message>
     <message>
         <source>%1 name:</source>
-        <translation type="unfinished">Název %1:</translation>
+        <translation type="obsolete">Název %1:</translation>
     </message>
     <message>
         <source>Merge Database</source>
@@ -7777,6 +7907,26 @@ Program se nyní ukončí.</translation>
         <source>Currency-Amount</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>DotBeer format (*.beer)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock purchases were not exported, because only dotBeer (.beer) files support them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The value for &quot;%1&quot; in %2 cannot be exported as a BeerJSON integer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whole-Value-With-Units</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error writing &quot;%1&quot;: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -7964,7 +8114,7 @@ Celkový objem pro hlavní kvašení je %1.</translation>
     </message>
     <message>
         <source>%1 %2 yeast, </source>
-        <translation>%1 (%2) yeast, </translation>
+        <translation type="vanished">%1 (%2) yeast, </translation>
     </message>
     <message>
         <source>to the primary.</source>
@@ -8455,6 +8605,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>%1 for %2</source>
         <translation type="unfinished">%1 pro %2</translation>
+    </message>
+    <message>
+        <source>%1 of %2 %3 yeast, </source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11215,6 +11369,26 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Packet Size Unit</source>
         <translation type="unfinished"></translation>
     </message>
+    <message numerus="yes">
+        <source>%n packet(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>%L1 packets</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (%2 = %3)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>YeastDialog</name>
@@ -12595,7 +12769,7 @@ nádob</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Hlavní</translation>
+        <translation type="obsolete">Hlavní</translation>
     </message>
     <message>
         <source>Required</source>
@@ -12800,6 +12974,10 @@ nádob</translation>
     <message>
         <source>Whether this needs to be mashed, rather than steeped.  For information only: whether it is actually mashed depends on the stage it is added at in the recipe.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Obecné</translation>
     </message>
 </context>
 <context>
@@ -13144,7 +13322,7 @@ nádob</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Hlavní</translation>
+        <translation type="obsolete">Hlavní</translation>
     </message>
     <message>
         <source>Required</source>
@@ -13373,6 +13551,10 @@ nádob</translation>
     <message>
         <source>α-Pinene</source>
         <translation type="unfinished">α-pinen</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Obecné</translation>
     </message>
 </context>
 <context>
@@ -14199,7 +14381,7 @@ nádob</translation>
     </message>
     <message>
         <source>&amp;Export to File</source>
-        <translation type="unfinished">&amp;Export do souboru</translation>
+        <translation type="obsolete">&amp;Export do souboru</translation>
     </message>
     <message>
         <source>M&amp;iscs</source>
@@ -14445,6 +14627,30 @@ nádob</translation>
         <source>Past Brews</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Export &amp;Current Recipe to File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export the recipe shown in the main window, and everything it uses, to a dotBeer, BeerJSON or BeerXML file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Export Selected to File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export the items selected in the tree on the left to a dotBeer, BeerJSON or BeerXML file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export E&amp;verything to File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export all recipes, ingredients, equipment, styles etc, and (to dotBeer only) all stock purchases, to a file</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -14581,7 +14787,7 @@ nádob</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Hlavní</translation>
+        <translation type="obsolete">Hlavní</translation>
     </message>
     <message>
         <source>ID in database</source>
@@ -14694,6 +14900,10 @@ nádob</translation>
     <message>
         <source>Volume of strike water per mass of grain (not counting any water that sits below the grain bed) to aim for when adjusting the mash.  Most often around 2.5 to 3.2 L/kg (1.2 to 1.5 qt/lb).  Not used if there is no sparge, as then all the water goes in the mash, nor if the amount of strike water is pinned.  The Water:Grain column in the table of steps shows what the steps actually give.</source>
         <translation type="unfinished">Objem vystírací vody na hmotnost sladu (bez vody pod vrstvou sladu), ke kterému se má při úpravě rmutu směřovat.  Nejčastěji kolem 2,5 až 3,2 L/kg (1,2 až 1,5 qt/lb).  Nepoužívá se, pokud se nevyslazuje, protože pak jde veškerá voda do rmutu, ani pokud je množství vystírací vody zafixováno.  Sloupec Voda:slad v tabulce kroků ukazuje, co kroky skutečně dávají.</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Obecné</translation>
     </message>
 </context>
 <context>
@@ -14966,7 +15176,7 @@ nádob</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Hlavní</translation>
+        <translation type="obsolete">Hlavní</translation>
     </message>
     <message>
         <source>Use for</source>
@@ -15039,6 +15249,10 @@ nádob</translation>
     <message>
         <source>Percent Acid</source>
         <translation type="unfinished">Procento kyseliny</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Obecné</translation>
     </message>
 </context>
 <context>
@@ -15895,6 +16109,10 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
         <source>Starter size to reach pitch rate</source>
         <translation type="unfinished">Objem startéru k dosažení dávky zakvašení</translation>
     </message>
+    <message>
+        <source>How this compares with the yeast in the current recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>primingDialog</name>
@@ -16559,7 +16777,7 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     <name>stockPurchaseIngredientEditor</name>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Hlavní</translation>
+        <translation type="obsolete">Hlavní</translation>
     </message>
     <message>
         <source>Supplier</source>
@@ -16660,6 +16878,10 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     <message>
         <source>Note</source>
         <translation type="unfinished">Poznámka</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Obecné</translation>
     </message>
 </context>
 <context>
@@ -17112,7 +17334,7 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Hlavní</translation>
+        <translation type="obsolete">Hlavní</translation>
     </message>
     <message>
         <source>Required</source>
@@ -17173,6 +17395,10 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     <message>
         <source>ABV (%)</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Obecné</translation>
     </message>
 </context>
 <context>
@@ -17478,7 +17704,7 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Hlavní</translation>
+        <translation type="obsolete">Hlavní</translation>
     </message>
     <message>
         <source>Extras</source>
@@ -17639,6 +17865,10 @@ Pouze mIBU a SMPH dávají IBU pro chmel přidaný po vypnutí plamene (např. w
     <message>
         <source>Whether the packet size is a weight or a volume</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Obecné</translation>
     </message>
 </context>
 </TS>

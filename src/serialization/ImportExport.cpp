@@ -2,6 +2,7 @@
  * serialization/ImportExport.cpp is part of Brewken, and is copyright the following authors 2013-2026:
  *   • Matt Young <mfsy@yahoo.com>
  *   • Mik Firestone <mikfire@gmail.com>
+ *   • Rodrigo F Andreoli <rodrigoandriollo@gmail.com>
  *
  * Brewken is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License
  * as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
@@ -16,10 +17,11 @@
  =====================================================================================================================*/
 #include "serialization/ImportExport.h"
 
-#include <QFile>
+#include <QApplication>
 #include <QFileDialog>
 #include <QMessageBox>
 #include <QObject>
+#include <QSaveFile>
 
 #include "Application.h"
 #include "MainWindow.h"
@@ -32,6 +34,7 @@
 #include "model/RecipeAdditionHop.h"
 #include "model/RecipeAdditionMisc.h"
 #include "model/RecipeAdditionYeast.h"
+#include "model/RecipeUtils.h"
 #include "model/StockPurchaseFermentable.h"
 #include "model/StockPurchaseHop.h"
 #include "model/StockPurchaseMisc.h"
@@ -42,6 +45,7 @@
 #include "serialization/json/beerJson/BeerJson.h"
 #include "serialization/json/dotBeer/DotBeer.h"
 #include "serialization/xml/BeerXml.h"
+#include "utils/NoCopy.h"
 
 namespace {
    enum class ImportOrExport {
@@ -311,6 +315,33 @@ namespace {
    }
 }
 
+namespace {
+   /**
+    * \brief Mini RAII class to show the "busy" cursor for the time it's in scope
+    */
+   class BusyCursor {
+   public:
+      BusyCursor() {
+         QApplication::setOverrideCursor(Qt::WaitCursor);
+         QApplication::processEvents();
+         return;
+      }
+      ~BusyCursor() {
+         QApplication::restoreOverrideCursor();
+         return;
+      }
+   private:
+      // RAII class shouldn't be getting copied or moved
+      NO_COPY_DECLARATIONS(BusyCursor)
+   };
+}
+
+bool ImportExport::runImport(std::function<bool()> const & loadFunction) {
+   RecipeUtils::SuspendRecipeVersioning suspendRecipeVersioning;
+   BusyCursor busyCursor;
+   return loadFunction();
+}
+
 bool ImportExport::importFromFiles(QString const & targetFolderPath, std::optional<QStringList> inputFiles) {
    if (!inputFiles) {
       inputFiles = selectFiles(ImportOrExport::IMPORT);
@@ -380,13 +411,22 @@ bool ImportExport::exportToFile(QString const & baseFolderPath, ImportExport::Li
    QString userMessage;
    QTextStream userMessageAsStream{&userMessage};
 
-   // Destructor will close the file if nec when we exit the function
-   QFile outFile;
-   outFile.setFileName(filename);
+   //
+   // We write via QSaveFile so that, if anything goes wrong, and we were going to overwrite an existing file, that file
+   // is left intact.  (QSaveFile writes to a temporary file, and only replaces the target file with it when we call
+   // commit().  If we don't call commit(), the temporary file is discarded.)
+   //
+   // QSaveFile needs to be able to create the temporary file in the same directory as the target file.  If that's not
+   // possible (eg because a sandbox (eg Flatpak's document portal) has only given us access to the target file itself),
+   // then we fall back to writing directly to the target file -- which is no worse than not using QSaveFile in the
+   // first place.
+   //
+   QSaveFile outFile{filename};
+   outFile.setDirectWriteFallback(true);
 
    bool succeeded = false;
 
-   if (!outFile.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
+   if (!outFile.open(QIODevice::WriteOnly)) {
       qWarning() << Q_FUNC_INFO << "Could not open" << filename << "for writing.";
       userMessageAsStream << QObject::tr("Could not open \"%1\" for writing").arg(filename);
 
@@ -443,8 +483,7 @@ bool ImportExport::exportToFile(QString const & baseFolderPath, ImportExport::Li
       if (exportLists.stockPurchaseMiscs        && !exportLists.stockPurchaseMiscs       ->isEmpty()) { exporter.add(baseFolderPath, *exportLists.stockPurchaseMiscs       ); }
       if (exportLists.stockPurchaseYeasts       && !exportLists.stockPurchaseYeasts      ->isEmpty()) { exporter.add(baseFolderPath, *exportLists.stockPurchaseYeasts      ); }
 
-      exporter.close();
-      succeeded = true;
+      succeeded = exporter.close();
 
    } else if (onlyStockPurchases) {
       //
@@ -452,8 +491,6 @@ bool ImportExport::exportToFile(QString const & baseFolderPath, ImportExport::Li
       // still type a different extension.  Since there is nothing else to export, we export nothing.
       //
       qInfo() << Q_FUNC_INFO << "Not exporting stock purchases to" << filename << "as only dotBeer supports them";
-      // We already opened (and truncated) the file, so remove it rather than leave an empty file behind
-      outFile.remove();
       userMessageAsStream <<
          QObject::tr("Stock purchases can only be exported to dotBeer (.beer) files, so nothing was exported to "
                      "\"%1\".").arg(filename);
@@ -506,8 +543,8 @@ bool ImportExport::exportToFile(QString const & baseFolderPath, ImportExport::Li
       if (exportLists.fermentations && exportLists.fermentations->size() > 0) { exporter.add(*exportLists.fermentations); }
       if (exportLists.recipes       && exportLists.recipes      ->size() > 0) { exporter.add(*exportLists.recipes      ); }
 
-      exporter.close();
-      succeeded = true;
+      succeeded = exporter.close();
+
    } else if (filename.endsWith(".xml", Qt::CaseInsensitive)) {
       if (exportLists.hasStockPurchases()) {
          // As above for BeerJSON
@@ -562,7 +599,23 @@ bool ImportExport::exportToFile(QString const & baseFolderPath, ImportExport::Li
    }
 
 
+   //
+   // Only now do we replace any existing file.  (QSaveFile::commit() also returns false if there was an error writing
+   // to the temporary file, so this catches eg running out of disk space.)
+   //
+   if (succeeded) {
+      succeeded = outFile.commit();
+      if (!succeeded) {
+         qWarning() << Q_FUNC_INFO << "Error writing" << filename << ":" << outFile.errorString();
+         userMessageAsStream << QObject::tr("Error writing \"%1\": %2").arg(filename, outFile.errorString());
+      }
+   } else {
+      // Leaves any existing file intact.  (Calling this if open() failed is harmless.)
+      outFile.cancelWriting();
+   }
+
    qDebug() << Q_FUNC_INFO << "Export" << (succeeded ? "succeeded" : "failed");
+   userMessageAsStream.flush();
    importExportMsg(ImportOrExport::EXPORT, filename, succeeded, userMessage);
 
    return succeeded;
