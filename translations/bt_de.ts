@@ -7982,6 +7982,14 @@ Das Programm wird jetzt beendet.</translation>
         <source>Stock purchases were not exported, because only dotBeer (.beer) files support them.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>The value for &quot;%1&quot; in %2 cannot be exported as a BeerJSON integer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whole-Value-With-Units</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
