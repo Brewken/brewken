@@ -640,6 +640,13 @@ message(STATUS "Using Qt version " ${Qt6Core_VERSION})
 #    Boost.Core, part of collection of the Boost C++ Libraries, is a collection of core utilities used by other Boost
 #    libraries.  Boost JSON needs a more recent version than 1.71.
 #
+#    *******************************
+#    *** Boost.NumericConversion ***
+#    *******************************
+#
+#    The Boost Numeric Conversion header-only library is useful, eg, for converting between floating point and integer
+#    types (where you have to handle the case that one type can hold larger numbers than the other).
+#
 set(Boost_USE_STATIC_LIBS ON)
 #
 # Newer versions of Boost.JSON use Boost.Charconv for serialising floating-point numbers.  Unlike Boost.JSON,
@@ -1222,6 +1229,7 @@ add_test(NAME RecipeCalcTests.testWaterAlkalinity                   COMMAND ./${
 add_test(NAME RecipeCalcTests.testLateFermentableAdditions          COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testLateFermentableAdditions         )
 add_test(NAME RecipeCalcTests.testTimeWeightedBoilGravity           COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testTimeWeightedBoilGravity          )
 add_test(NAME RecipeCalcTests.testRecipeSnapshot                    COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testRecipeSnapshot                   )
+add_test(NAME RecipeCalcTests.testKettleGravityAveragingInterval    COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testKettleGravityAveragingInterval   )
 add_test(NAME SerializationTests.testDotBeerImportedRecipeCalcs     COMMAND ./${fileName_unitTestRunner} SerializationTests testDotBeerImportedRecipeCalcs    )
 add_test(NAME SerializationTests.testDotBeerAdditionStepCorrection  COMMAND ./${fileName_unitTestRunner} SerializationTests testDotBeerAdditionStepCorrection )
 add_test(NAME SerializationTests.testBrewLogCalcs                   COMMAND ./${fileName_unitTestRunner} SerializationTests testBrewLogCalcs                  )
@@ -1233,6 +1241,8 @@ add_test(NAME SerializationTests.testClearUnusedOptionalVessels     COMMAND ./${
 add_test(NAME SerializationTests.testBeerXmlNullYield               COMMAND ./${fileName_unitTestRunner} SerializationTests testBeerXmlNullYield              )
 add_test(NAME SerializationTests.testNullSentinel                   COMMAND ./${fileName_unitTestRunner} SerializationTests testNullSentinel                  )
 add_test(NAME SerializationTests.testBeerJsonRoundTrip              COMMAND ./${fileName_unitTestRunner} SerializationTests testBeerJsonRoundTrip             )
+add_test(NAME SerializationTests.testBeerJsonIntegerTimes           COMMAND ./${fileName_unitTestRunner} SerializationTests testBeerJsonIntegerTimes           )
+add_test(NAME SerializationTests.testBeerJsonHopAdditionTiming      COMMAND ./${fileName_unitTestRunner} SerializationTests testBeerJsonHopAdditionTiming      )
 add_test(NAME SerializationTests.testOmitEmptyOptionalFields        COMMAND ./${fileName_unitTestRunner} SerializationTests testOmitEmptyOptionalFields       )
 add_test(NAME SerializationTests.testYeastPacketSize                COMMAND ./${fileName_unitTestRunner} SerializationTests testYeastPacketSize               )
 add_test(NAME SerializationTests.testDotBeerStockPurchases          COMMAND ./${fileName_unitTestRunner} SerializationTests testDotBeerStockPurchases         )

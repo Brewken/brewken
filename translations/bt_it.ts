@@ -1322,6 +1322,10 @@ Right-click to choose units.</source>
         <source>Import (from dotBeer, BeerXML or BeerJSON)</source>
         <translation type="unfinished">Importa (da dotBeer, BeerXML o BeerJSON)</translation>
     </message>
+    <message>
+        <source>Export (to dotBeer)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ConverterTool</name>
@@ -2817,6 +2821,34 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     <message>
         <source>%1 for %2</source>
         <translation type="unfinished">%1 per %2</translation>
+    </message>
+    <message>
+        <source>Name Required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please give this %1 a name before saving.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Step %1</source>
+        <translation type="unfinished">Passo %1</translation>
+    </message>
+    <message>
+        <source>New %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New %1 &apos;%2&apos;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit %1 &apos;%2&apos;</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4713,11 +4745,11 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     </message>
     <message>
         <source>Recipe name</source>
-        <translation>Nome Ricetta</translation>
+        <translation type="vanished">Nome Ricetta</translation>
     </message>
     <message>
         <source>Recipe name:</source>
-        <translation>Nome Ricetta:</translation>
+        <translation type="vanished">Nome Ricetta:</translation>
     </message>
     <message>
         <source>Backup Database</source>
@@ -4869,7 +4901,7 @@ Fai clic su &apos;OK&apos; per chiudere %2 e poter passare a una versione più r
     </message>
     <message>
         <source>None of the selected items is exportable</source>
-        <translation type="unfinished">Nessuno degli elementi selezionati è esportabile</translation>
+        <translation type="obsolete">Nessuno degli elementi selezionati è esportabile</translation>
     </message>
     <message>
         <source>Error Loading Data</source>
@@ -5076,6 +5108,22 @@ Se hai bisogno di aiuto, apri una segnalazione su %1</translation>
     </message>
     <message>
         <source>To brew the latest version, open it from the recipe tree first.  Do you want to brew this snapshot anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is nothing to export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wrote everything to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error writing to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select one or more items in one of the trees on the left to export them</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6061,6 +6109,53 @@ Vuoi creare una copia di questo ammostamento per quella ricetta, così da poterl
     </message>
 </context>
 <context>
+    <name>NewRecipeDialog</name>
+    <message>
+        <source>New Recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name (required)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No mash</source>
+        <translation type="unfinished">No mash</translation>
+    </message>
+    <message>
+        <source>New mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A new mash will be opened in the mash editor, so you can add steps to it, after the recipe is created.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New boil</source>
+        <translation type="unfinished">Nuova bollitura</translation>
+    </message>
+    <message>
+        <source>New fermentation</source>
+        <translation type="unfinished">Nuova fermentazione</translation>
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mash:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boil:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fermentation:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>ObjectStoreUtilsTranslations</name>
     <message>
         <source>Unnamed %1</source>
@@ -6407,6 +6502,38 @@ Vuoi creare una copia di questo ammostamento per quella ricetta, così da poterl
     <message>
         <source>Items</source>
         <translation type="unfinished">Elementi</translation>
+    </message>
+</context>
+<context>
+    <name>PitchDialog</name>
+    <message numerus="yes">
+        <source>With %1, that is %n packet(s) (%2).</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>With %1, that is %n pack(s) without a starter.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>The recipe pitches %1 ≈ %L2 billion cells (%L3% of what is needed).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The recipe pitches %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>(The recipe has %n yeast additions.  This uses the first one.)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -7305,11 +7432,11 @@ Il programma verrà chiuso.</translation>
     </message>
     <message>
         <source>%1 name</source>
-        <translation type="unfinished">Nome %1</translation>
+        <translation type="obsolete">Nome %1</translation>
     </message>
     <message>
         <source>%1 name:</source>
-        <translation type="unfinished">Nome %1:</translation>
+        <translation type="obsolete">Nome %1:</translation>
     </message>
     <message>
         <source>Merge Database</source>
@@ -7870,6 +7997,22 @@ Il programma verrà chiuso.</translation>
         <source>Currency-Amount</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>DotBeer format (*.beer)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock purchases were not exported, because only dotBeer (.beer) files support them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The value for &quot;%1&quot; in %2 cannot be exported as a BeerJSON integer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whole-Value-With-Units</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -8057,7 +8200,7 @@ Il Volume finale del primo è %1.</translation>
     </message>
     <message>
         <source>%1 %2 yeast, </source>
-        <translation>%1 %2 Lievito </translation>
+        <translation type="vanished">%1 %2 Lievito </translation>
     </message>
     <message>
         <source>to the primary.</source>
@@ -8543,6 +8686,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>%1 for %2</source>
         <translation type="unfinished">%1 per %2</translation>
+    </message>
+    <message>
+        <source>%1 of %2 %3 yeast, </source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11358,6 +11505,25 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Packet Size Unit</source>
         <translation type="unfinished"></translation>
     </message>
+    <message numerus="yes">
+        <source>%n packet(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>%L1 packets</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (%2 = %3)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>YeastDialog</name>
@@ -12755,7 +12921,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Principale</translation>
+        <translation type="obsolete">Principale</translation>
     </message>
     <message>
         <source>Required</source>
@@ -12964,6 +13130,10 @@ facoltativi</translation>
     <message>
         <source>Whether this needs to be mashed, rather than steeped.  For information only: whether it is actually mashed depends on the stage it is added at in the recipe.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Generale</translation>
     </message>
 </context>
 <context>
@@ -13308,7 +13478,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Principale</translation>
+        <translation type="obsolete">Principale</translation>
     </message>
     <message>
         <source>Required</source>
@@ -13541,6 +13711,10 @@ facoltativi</translation>
     <message>
         <source>α-Pinene</source>
         <translation type="unfinished">α-pinene</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Generale</translation>
     </message>
 </context>
 <context>
@@ -14299,7 +14473,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>&amp;Export to File</source>
-        <translation type="unfinished">&amp;Esporta su file</translation>
+        <translation type="obsolete">&amp;Esporta su file</translation>
     </message>
     <message>
         <source>M&amp;iscs</source>
@@ -14545,6 +14719,30 @@ facoltativi</translation>
         <source>Past Brews</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Export &amp;Current Recipe to File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export the recipe shown in the main window, and everything it uses, to a dotBeer, BeerJSON or BeerXML file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Export Selected to File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export the items selected in the tree on the left to a dotBeer, BeerJSON or BeerXML file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export E&amp;verything to File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export all recipes, ingredients, equipment, styles etc, and (to dotBeer only) all stock purchases, to a file</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -14681,7 +14879,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Principale</translation>
+        <translation type="obsolete">Principale</translation>
     </message>
     <message>
         <source>ID in database</source>
@@ -14798,6 +14996,10 @@ facoltativi</translation>
     <message>
         <source>Volume of strike water per mass of grain (not counting any water that sits below the grain bed) to aim for when adjusting the mash.  Most often around 2.5 to 3.2 L/kg (1.2 to 1.5 qt/lb).  Not used if there is no sparge, as then all the water goes in the mash, nor if the amount of strike water is pinned.  The Water:Grain column in the table of steps shows what the steps actually give.</source>
         <translation type="unfinished">Volume di acqua d&apos;ammostamento per massa di grani (senza contare l&apos;acqua che si trova sotto il letto di grani) da raggiungere quando si regola l&apos;ammostamento.  Di solito circa 2,5-3,2 L/kg (1,2-1,5 qt/lb).  Non viene usato se non c&apos;è sparge, poiché in tal caso tutta l&apos;acqua va nell&apos;ammostamento, né se la quantità di acqua d&apos;ammostamento è fissata.  La colonna Acqua:grani nella tabella dei passi mostra cosa danno effettivamente i passi.</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Generale</translation>
     </message>
 </context>
 <context>
@@ -15070,7 +15272,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Principale</translation>
+        <translation type="obsolete">Principale</translation>
     </message>
     <message>
         <source>Use for</source>
@@ -15143,6 +15345,10 @@ facoltativi</translation>
     <message>
         <source>Percent Acid</source>
         <translation type="unfinished">Percentuale di acido</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Generale</translation>
     </message>
 </context>
 <context>
@@ -16009,6 +16215,10 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
         <source>Starter size to reach pitch rate</source>
         <translation>Dimensione dello starter per raggiungere il valore desiderato</translation>
     </message>
+    <message>
+        <source>How this compares with the yeast in the current recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>primingDialog</name>
@@ -16661,7 +16871,7 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
     <name>stockPurchaseIngredientEditor</name>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Principale</translation>
+        <translation type="obsolete">Principale</translation>
     </message>
     <message>
         <source>Supplier</source>
@@ -16762,6 +16972,10 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
     <message>
         <source>Note</source>
         <translation type="unfinished">Nota</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Generale</translation>
     </message>
 </context>
 <context>
@@ -17162,7 +17376,7 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Principale</translation>
+        <translation type="obsolete">Principale</translation>
     </message>
     <message>
         <source>Required</source>
@@ -17223,6 +17437,10 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
     <message>
         <source>ABV (%)</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Generale</translation>
     </message>
 </context>
 <context>
@@ -17532,7 +17750,7 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished">Principale</translation>
+        <translation type="obsolete">Principale</translation>
     </message>
     <message>
         <source>Extras</source>
@@ -17693,6 +17911,10 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
     <message>
         <source>Whether the packet size is a weight or a volume</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished">Generale</translation>
     </message>
 </context>
 </TS>

@@ -4,6 +4,7 @@
  *   • Matt Young <mfsy@yahoo.com>
  *   • Mik Firestone <mikfire@gmail.com>
  *   • Philip Greggory Lee <rocketman768@gmail.com>
+ *   • Rodrigo F Andreoli <rodrigoandriollo@gmail.com>
  *   • Théophane Martin <theophane.m@gmail.com>
  *
  * Brewken is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License
@@ -18,6 +19,8 @@
  * <http://www.gnu.org/licenses/>.
  =====================================================================================================================*/
 #include "measurement/UnitSystem.h"
+
+#include <cmath>
 
 #include <QApplication>
 #include <QDebug>
@@ -278,6 +281,42 @@ double Measurement::UnitSystem::quantityOfDisplayAmount(
    return this->pimpl->displayableAmount(amount, forcedScale).first;
 }
 
+Measurement::Unit const & Measurement::UnitSystem::largestUnitWhereWhole(Measurement::Amount const & amount,
+                                                                         double const tolerance) const {
+   // It's a coding error to call this without a unit, or with an amount of a different physical quantity
+   Q_ASSERT(amount.unit);
+   Q_ASSERT(amount.unit->getPhysicalQuantity() == this->getPhysicalQuantity());
+
+   // If there is only one unit in this unit system, then the scale to unit mapping will be empty as there's nothing
+   // to choose from.
+   if (this->pimpl->scaleToUnit.isEmpty()) {
+      return *this->pimpl->defaultUnit;
+   }
+
+   double const canonicalQuantity = amount.unit->toCanonical(amount.quantity).quantity;
+
+   // Zero is whole in every unit, so use the default one, to give "0 min" rather than "0 weeks"
+   if (qFuzzyIsNull(canonicalQuantity)) {
+      return *this->pimpl->defaultUnit;
+   }
+
+   //
+   // scaleToUnit is ordered by RelativeScale, ie smallest unit first, so we go through it backwards to try the largest
+   // unit first.  A rounded value of 0 is only acceptable in the smallest unit -- otherwise a tiny non-zero amount
+   // would come out as "0 weeks".  If no unit is within tolerance, we fall through to the smallest unit, where the
+   // caller rounds (eg to the nearest second for time).
+   //
+   auto const & scaleToUnit = this->pimpl->scaleToUnit;
+   for (auto ii = scaleToUnit.cend(); --ii != scaleToUnit.cbegin(); ) {
+      Measurement::Unit const * const unit = ii.value();
+      double const rounded = std::round(unit->fromCanonical(canonicalQuantity));
+      if (rounded != 0.0 && std::abs(unit->toCanonical(rounded).quantity - canonicalQuantity) < tolerance) {
+         return *unit;
+      }
+   }
+   return *scaleToUnit.first();
+}
+
 QList<Measurement::UnitSystem::RelativeScale> Measurement::UnitSystem::getRelativeScales() const {
    return this->pimpl->scaleToUnit.keys();;
 }
@@ -487,7 +526,8 @@ namespace Measurement::UnitSystems {
                                                   {&Measurement::Units::seconds,
                                                    &Measurement::Units::minutes,
                                                    &Measurement::Units::hours  ,
-                                                   &Measurement::Units::days   }};
+                                                   &Measurement::Units::days   ,
+                                                   &Measurement::Units::weeks  }};
 
    UnitSystem const color_EuropeanBreweryConvention{PhysicalQuantity::Color,
                                                     &Measurement::Units::ebc,

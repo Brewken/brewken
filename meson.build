@@ -528,8 +528,12 @@ qtTestRunnerDependencies = dependency('qt6', version : minVersionOfQt, modules: 
 #    Boost.Core, part of collection of the Boost C++ Libraries, is a collection of core utilities used by other Boost
 #    libraries.  Boost JSON needs a more recent version than 1.71.
 #
-#    (We used to use Boost.Regex as an alternative to std::regex for Valijson, but we no longer use Valijson -- see
-#    "Sourcemeta Blaze" below.)
+#    *******************************
+#    *** Boost.NumericConversion ***
+#    *******************************
+#
+#    The Boost Numeric Conversion header-only library is useful, eg, for converting between floating point and integer
+#    types (where you have to handle the case that one type can hold larger numbers than the other).
 #
 # For Boost, per https://mesonbuild.com/Dependencies.html#boost, we only need to supply module names for libraries we
 # need to link against.  For the header-only Boost libraries, the 'boost' dependency suffices.
@@ -859,6 +863,7 @@ commonSourceFiles = files([
    'src/Logging.cpp',
    'src/MainWindow.cpp',
    'src/MashAutoAdjuster.cpp',
+   'src/NewRecipeDialog.cpp',
    'src/OptionDialog.cpp',
    'src/PersistentSettings.cpp',
    'src/PrintAndPreviewDialog.cpp',
@@ -1141,6 +1146,7 @@ mocHeaders = files([
    'src/IbuGuSlider.h',
    'src/LatestReleaseFinder.h',
    'src/MainWindow.h',
+   'src/NewRecipeDialog.h',
    'src/OptionDialog.h',
    'src/PrintAndPreviewDialog.h',
    'src/RangedSlider.h',
@@ -2151,6 +2157,7 @@ test('Test water alkalinity'                 , testRunner, args : ['RecipeCalcTe
 test('Test late fermentable additions'       , testRunner, args : ['RecipeCalcTests', 'testLateFermentableAdditions'         ], suite : 'recipe')
 test('Test time-weighted boil gravity'       , testRunner, args : ['RecipeCalcTests', 'testTimeWeightedBoilGravity'          ], suite : 'recipe')
 test('Test recipe snapshots'                 , testRunner, args : ['RecipeCalcTests', 'testRecipeSnapshot'                   ], suite : 'recipe')
+test('Test kettle gravity averaging interval', testRunner, args : ['RecipeCalcTests', 'testKettleGravityAveragingInterval'   ], suite : 'recipe')
 test('Test decimal taste rating'             , testRunner, args : ['RecipeExtrasWidgetTests', 'testDecimalTasteRating'       ], suite : 'recipe')
 test('Test dotBeer imported recipe calcs'    , testRunner, args : ['SerializationTests', 'testDotBeerImportedRecipeCalcs'    ], suite : 'serialization')
 test('Test dotBeer addition step correction' , testRunner, args : ['SerializationTests', 'testDotBeerAdditionStepCorrection' ], suite : 'serialization')
@@ -2163,6 +2170,8 @@ test('Test clear unused optional vessels'    , testRunner, args : ['Serializatio
 test('Test BeerXML null yield'               , testRunner, args : ['SerializationTests', 'testBeerXmlNullYield'              ], suite : 'serialization')
 test('Test NullSentinel'                     , testRunner, args : ['SerializationTests', 'testNullSentinel'                  ], suite : 'serialization')
 test('Test BeerJSON round trip'              , testRunner, args : ['SerializationTests', 'testBeerJsonRoundTrip'             ], suite : 'serialization')
+test('Test BeerJSON integer times'           , testRunner, args : ['SerializationTests', 'testBeerJsonIntegerTimes'           ], suite : 'serialization')
+test('Test BeerJSON hop addition timing'     , testRunner, args : ['SerializationTests', 'testBeerJsonHopAdditionTiming'      ], suite : 'serialization')
 test('Test omit empty optional fields'       , testRunner, args : ['SerializationTests', 'testOmitEmptyOptionalFields'       ], suite : 'serialization')
 test('Test yeast packet size'                , testRunner, args : ['SerializationTests', 'testYeastPacketSize'               ], suite : 'serialization')
 test('Test dotBeer stock purchases'          , testRunner, args : ['SerializationTests', 'testDotBeerStockPurchases'         ], suite : 'serialization')

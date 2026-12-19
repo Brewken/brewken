@@ -4,6 +4,7 @@
  *   • Matt Young <mfsy@yahoo.com>
  *   • Mik Firestone <mikfire@gmail.com>
  *   • Philip Greggory Lee <rocketman768@gmail.com>
+ *   • Rodrigo F Andreoli <rodrigoandriollo@gmail.com>
  *   • Théophane Martin <theophane.m@gmail.com>
  *
  * Brewken is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License
@@ -158,6 +159,22 @@ namespace Measurement {
        */
       double quantityOfDisplayAmount(Measurement::Amount const & amount,
                                      std::optional<Measurement::UnitSystem::RelativeScale> forcedScale = std::nullopt) const;
+
+      /**
+       * \brief Largest unit in this UnitSystem for which rounding amount to an integer changes the canonical quantity
+       *        by less than tolerance.
+       *
+       *        A rounded value of 0 is rejected except in the smallest scale, so a tiny non-zero amount is not reported
+       *        as 0 of the largest unit.  Zero itself is whole in every unit and uses the default scale.  If no scale
+       *        is within \c tolerance, the smallest scale is returned so the caller can round there.
+       *
+       *        If this UnitSystem has only one unit, that unit is returned.
+       *
+       *        This is for callers that must write an integer, such as BeerJSON time.  Display at 0 decimal places
+       *        rounds in the scale the boundaries already chose; it does not call this to switch to a finer unit.
+       */
+      Measurement::Unit const & largestUnitWhereWhole(Measurement::Amount const & amount,
+                                                      double const tolerance = 0.0001) const;
 
       /*!
        * \brief Converts 'qstr' (consisting of a decimal amount, optionally followed by a unit string) to the
