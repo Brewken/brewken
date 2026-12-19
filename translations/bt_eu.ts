@@ -6119,6 +6119,10 @@ Programatik irtengo da orain.</translation>
         <source>Whole-Value-With-Units</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Error writing &quot;%1&quot;: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
