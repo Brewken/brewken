@@ -5421,6 +5421,10 @@ Als u hulp nodig hebt, meld dan een probleem op %1</translation>
         <source>Change mash steps</source>
         <translation type="unfinished">Maischstappen wijzigen</translation>
     </message>
+    <message>
+        <source>Souring wort (ie kettle souring) steps must come after all the other steps, including any sparge steps.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MashCalculator</name>
@@ -8186,7 +8190,7 @@ Het programma wordt nu afgesloten.</translation>
     </message>
     <message>
         <source> Hold for %1.</source>
-        <translation> %1 aanhouden.</translation>
+        <translation type="vanished"> %1 aanhouden.</translation>
     </message>
     <message>
         <source>Put %1 %2 into boil for %3.</source>
@@ -8821,6 +8825,38 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>%1 of %2 %3 yeast, </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2</source>
+        <translation type="unfinished">%1 van %2</translation>
+    </message>
+    <message>
+        <source>the souring culture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> and </source>
+        <translation type="unfinished"> en </translation>
+    </message>
+    <message>
+        <source>Cool the wort to %1 (after a short boil if you are pasteurising it first) and pitch %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bring the mash to %1 and pitch %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The pH at the start should be about %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold for about %1, or until the pH reaches %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold for %1.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
