@@ -4125,6 +4125,10 @@ Yardıma ihtiyacınız varsa lütfen şu adreste bir kayıt açın: %1</translat
         <source>Change mash steps</source>
         <translation type="unfinished">Mayşe adımlarını değiştir</translation>
     </message>
+    <message>
+        <source>Souring wort (ie kettle souring) steps must come after all the other steps, including any sparge steps.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MashEditor</name>
@@ -6138,10 +6142,6 @@ Program şimdi kapanacak.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source> Hold for %1.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>First wort hopping</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6678,6 +6678,38 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>%1 of %2 %3 yeast, </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>the souring culture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> and </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cool the wort to %1 (after a short boil if you are pasteurising it first) and pitch %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bring the mash to %1 and pitch %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The pH at the start should be about %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold for about %1, or until the pH reaches %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold for %1.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
