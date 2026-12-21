@@ -1169,6 +1169,7 @@ add_test(NAME CoreTests.testLogRotation                             COMMAND ./${
 add_test(NAME DatabaseTests.testUpgradeBrewtarget231Database        COMMAND ./${fileName_unitTestRunner} DatabaseTests testUpgradeBrewtarget231Database       )
 add_test(NAME DatabaseTests.testLockingAndSharing                   COMMAND ./${fileName_unitTestRunner} DatabaseTests testLockingAndSharing                  )
 add_test(NAME DatabaseTests.testAutomaticVersioning                 COMMAND ./${fileName_unitTestRunner} DatabaseTests testAutomaticVersioning                )
+add_test(NAME DatabaseTests.testHardDeleteKeepsCacheWhenRowRemains  COMMAND ./${fileName_unitTestRunner} DatabaseTests testHardDeleteKeepsCacheWhenRowRemains )
 add_test(NAME MashAutoAdjusterTests.testStrikeWater                 COMMAND ./${fileName_unitTestRunner} MashAutoAdjusterTests testStrikeWater                )
 add_test(NAME MashAutoAdjusterTests.testFixedValues                 COMMAND ./${fileName_unitTestRunner} MashAutoAdjusterTests testFixedValues                )
 add_test(NAME MashAutoAdjusterTests.testStepInfusions               COMMAND ./${fileName_unitTestRunner} MashAutoAdjusterTests testStepInfusions              )
@@ -1215,6 +1216,8 @@ add_test(NAME RecipeCalcTests.testBoilChangesRecalculate            COMMAND ./${
 add_test(NAME RecipeCalcTests.testPostBoilIbus                      COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testPostBoilIbus                     )
 add_test(NAME RecipeCalcTests.testPostBoilRampTime                  COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testPostBoilRampTime                 )
 add_test(NAME RecipeCalcTests.testIbuFormulas                       COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testIbuFormulas                      )
+add_test(NAME RecipeCalcTests.testUtilizationTable                  COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testUtilizationTable                 )
+add_test(NAME RecipeCalcTests.testIbuInputRanges                    COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testIbuInputRanges                   )
 add_test(NAME RecipeCalcTests.testKettleSouring                     COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testKettleSouring                    )
 add_test(NAME RecipeCalcTests.testInventory                         COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testInventory                        )
 add_test(NAME RecipeCalcTests.testStockCheck                        COMMAND ./${fileName_unitTestRunner} RecipeCalcTests testStockCheck                       )
@@ -1269,6 +1272,7 @@ add_test(NAME WaterAutoAdjusterTests.testAcidAmounts                COMMAND ./${
 add_test(NAME WaterAutoAdjusterTests.testRecipeUndoAndKeepInSync    COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testRecipeUndoAndKeepInSync   )
 add_test(NAME WaterAutoAdjusterTests.testSuggestedTargetMashPh      COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testSuggestedTargetMashPh     )
 add_test(NAME WaterAutoAdjusterTests.testKettleSouringAcid          COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testKettleSouringAcid         )
+add_test(NAME WaterAutoAdjusterTests.testLaterStageWaterAgents      COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testLaterStageWaterAgents     )
 add_test(NAME WaterAutoAdjusterTests.testExampleProfiles            COMMAND ./${fileName_unitTestRunner} WaterAutoAdjusterTests testExampleProfiles           )
 
 #=================================Installs=====================================
