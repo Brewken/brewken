@@ -3404,6 +3404,17 @@ Egin klik &apos;Ados&apos; botoian %2 amaitzeko, bertsio berriago batera egunera
     </message>
 </context>
 <context>
+    <name>IbuMethods</name>
+    <message>
+        <source>post-boil pH</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>original gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>ImportRecordCount</name>
     <message>
         <source>Couldn&apos;t find any recognisable data in the file!</source>
@@ -3874,6 +3885,10 @@ Laguntza behar baduzu, ireki arazo-txosten bat hemen: %1</translation>
     </message>
     <message>
         <source>Select one or more items in one of the trees on the left to export them</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IBU range warning</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6127,6 +6142,18 @@ Programatik irtengo da orain.</translation>
         <source>Error writing &quot;%1&quot;: %2</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Source: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 doesn&apos;t take account of %2, so assumes it is in the normal range for wort (%3), but it is %4.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: %2 of %3 is outside the range of the data the formula is based on (%4), so the result is an extrapolation.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -6743,6 +6770,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Hold for %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IBU Range Warning</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
