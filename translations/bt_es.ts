@@ -3636,6 +3636,10 @@ Haz clic en &apos;Aceptar&apos; para cerrar %2 y poder actualizar a una versión
         <source>Fermentable by yeast (%)</source>
         <translation type="unfinished">Fermentable por la levadura (%)</translation>
     </message>
+    <message>
+        <source>These fermentables have no yield in the file, so it has been set to 0</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FermentableDialog</name>
@@ -3685,6 +3689,16 @@ Haz clic en &apos;Aceptar&apos; para cerrar %2 y poder actualizar a una versión
     <message>
         <source>Fermentable name:</source>
         <translation type="obsolete">Nombre del Fermentable:</translation>
+    </message>
+    <message>
+        <source>Yield Required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please set at least one of fine grind yield, coarse grind yield and potential yield before saving.  Otherwise we cannot calculate how much this fermentable contributes to gravity.
+
+If it does not contribute anything (eg rice hulls), set the fine grind yield to 0.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4509,6 +4523,13 @@ Haz clic en &apos;Aceptar&apos; para cerrar %2 y poder actualizar a una versión
         <source>↷ Skipped </source>
         <translation type="unfinished">↷ Omitidos </translation>
     </message>
+    <message numerus="yes">
+        <source>and %n more (see log file)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>InfoButton</name>
@@ -5099,7 +5120,7 @@ Si necesitas ayuda, abre una incidencia en %1</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>IBU range warning</source>
+        <source>IBU</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8847,6 +8868,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Color</source>
         <translation type="obsolete">Color</translation>
+    </message>
+    <message>
+        <source>Yield Required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The yield of %1 has not been changed, because a fermentable needs to have a yield.  If it does not contribute anything to gravity (eg rice hulls), set the yield to 0.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13113,6 +13142,10 @@ recipientes opcionales</translation>
         <source>General</source>
         <translation type="unfinished">General</translation>
     </message>
+    <message>
+        <source>At least one of fine grind yield, coarse grind yield and potential yield is required</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentationEditor</name>
@@ -14107,7 +14140,7 @@ recipientes opcionales</translation>
     </message>
     <message>
         <source>Bitterness (IBU)</source>
-        <translation>Amargor (IBU)</translation>
+        <translation type="vanished">Amargor (IBU)</translation>
     </message>
     <message>
         <source>Color</source>
@@ -14779,6 +14812,10 @@ recipientes opcionales</translation>
     </message>
     <message>
         <source>Export all recipes, ingredients, equipment, styles etc, and (to dotBeer only) all stock purchases, to a file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IBU</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
