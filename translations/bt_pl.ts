@@ -3587,6 +3587,24 @@ Kliknij &apos;OK&apos;, aby zamknąć %2 i zaktualizować program do nowszej wer
 If it does not contribute anything (eg rice hulls), set the fine grind yield to 0.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Invalid Yield</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fine grind yield needs to be between 0% and 100%.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Coarse grind yield needs to be between 0% and 100%.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Potential yield needs to be between %1 and %2.
+
+If you have a figure in points per pound per gallon (PPG), divide it by 1000 and add 1 to get the specific gravity.  For example, 37 PPG is %3 sg.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FermentableItemDelegate</name>
@@ -6745,11 +6763,11 @@ Naciśnij OK, aby zakończyć.</translation>
     </message>
     <message>
         <source>C</source>
-        <translation type="unfinished">C</translation>
+        <translation type="obsolete">C</translation>
     </message>
     <message>
         <source>F</source>
-        <translation type="unfinished">F</translation>
+        <translation type="obsolete">F</translation>
     </message>
     <message>
         <source>srm</source>
@@ -7831,6 +7849,134 @@ Program zostanie teraz zamknięty.</translation>
         <source>%1: %2 of %3 is outside the range of the data the formula is based on (%4), so the result is an extrapolation.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>cL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>hL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>g/L</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>kgs|kilo|kilos|kilogram|kilograms|kilogramme|kilogrammes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>gr|grs|gm|gms|gram|grams|gramme|grammes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>milligram|milligrams|milligramme|milligrammes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>lbs|pound|pounds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ounce|ounces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ltr|ltrs|liter|liters|litre|litres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>milliliter|milliliters|millilitre|millilitres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>centiliter|centiliters|centilitre|centilitres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>hectoliter|hectoliters|hectolitre|hectolitres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>bbls|barrel|barrels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>gals|gallon|gallons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>qts|quart|quarts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>pts|pint|pints</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>cups</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>fluid ounce|fluid ounces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>tbsps|tablespoon|tablespoons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>tsps|teaspoon|teaspoons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>centimeter|centimeters|centimetre|centimetres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>millimeter|millimeters|millimetre|millimetres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>meter|meters|metre|metres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>inch|inches|&quot;|″</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>foot|feet|&apos;|′</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m|mins|minute|minutes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>w|wk|wks|week</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>d|day</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>h|hrs|hour|hours</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>sec|secs|second|seconds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>point|pt|pts|GU</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>vols|volume|volumes</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -8657,6 +8803,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>The yield of %1 has not been changed, because a fermentable needs to have a yield.  If it does not contribute anything to gravity (eg rice hulls), set the yield to 0.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid Yield</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The yield of %1 has not been changed, because it needs to be between 0% and 100%.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
