@@ -98,6 +98,36 @@ Haz clic derecho para elegir las unidades.</translation>
     </message>
 </context>
 <context>
+    <name>BeerXmlRepairer</name>
+    <message>
+        <source>line %1, %2: %3</source>
+        <extracomment>%1 is a line number. %2 and %3 are the names of XML tags.</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>line %1, %2 “%3”: %4</source>
+        <extracomment>%1 is a line number. %2 and %4 are the names of XML tags. %3 is, eg, the name of a hop.</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some values in the file do not look right, so have been changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some values in the file are not valid, so have been ignored</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unnamed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 packet(s)</source>
+        <extracomment>Eg &quot;1 → 1 packet(s)&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Boil</name>
     <message>
         <source>Boil</source>
@@ -8202,6 +8232,21 @@ El programa se cerrará ahora.</translation>
     <message>
         <source>vols|volume|volumes</source>
         <translation type="unfinished">volumen|volúmenes</translation>
+    </message>
+    <message>
+        <source>Could not open file %1 for reading: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is not a BeerXML file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>and %n more error(s) (see log file)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
 </context>
 <context>

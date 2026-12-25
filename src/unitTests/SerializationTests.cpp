@@ -1899,11 +1899,9 @@ void SerializationTests::testOmitEmptyOptionalFields() {
    ObjectStoreWrapper::insert(rated);
    ObjectStoreWrapper::insert(noted);
 
-   // A non-empty optional list must still be written.  This recipe's hop list stays empty, so the required HOPS
-   // wrapper and the optional MISCS list are checked on the same record.
+   // This recipe's hop list stays empty, but BeerXML requires HOPS anyway
    auto coriander = std::make_shared<Misc>("Coriander");
    ObjectStoreWrapper::insert(coriander);
-   // TIME is required on a BeerXML MISC.  An unset time is omitted, and the schema then rejects the record.
    auto const corianderAddition = std::make_shared<RecipeAdditionMisc>(*unrated, *coriander);
    corianderAddition->setAddAtTime_mins(5.0);
    unrated->addAddition(corianderAddition);
@@ -2034,8 +2032,8 @@ void SerializationTests::testOmitEmptyOptionalFields() {
       if (!recipeXml.contains("<BREWER></BREWER>")) {
          return QString{"Blank brewer was not written: %1"}.arg(recipeXml);
       }
-      if (recipeXml.contains("<MISCS>") != expectMiscs) {
-         return QString{"Miscs list was %1: %2"}.arg(expectMiscs ? "omitted" : "written for an empty list", recipeXml);
+      if (!recipeXml.contains("<MISCS>") || !recipeXml.contains("<WATERS>")) {
+         return QString{"A list that BeerXML requires, even when it's empty, was omitted: %1"}.arg(recipeXml);
       }
       if (expectMiscs && !recipeXml.contains("<NAME>Coriander</NAME>")) {
          return QString{"Misc addition was not written: %1"}.arg(recipeXml);
@@ -2455,7 +2453,8 @@ void SerializationTests::testYeastPacketSize() {
    }
 
    //
-   // We deliberately don't write packet size to BeerXML, as BeerXML has no concept of packets.
+   // We deliberately don't write packet size to BeerXML, as BeerXML has no concept of packets.  (But see
+   // BeerXmlTests::testAmounts for how we write amounts that are measured in packets.)
    //
    {
       QString const beerXmlFilePath = UnitTests::TestEnvironment::tempDir().filePath("yeastPacketSize.xml");

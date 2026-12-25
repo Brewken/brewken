@@ -81,6 +81,25 @@ namespace XmlLibHelpers {
     */
    std::vector<xmlNode *> childNodes(xmlNode const * node);
 
+   /**
+    * @return The value of the named attribute, or empty string if there isn't one
+    */
+   QString attribute(xmlNode const & node, char const * const attributeName);
+
+   /**
+    * The text inside an element can be split between several child nodes, eg if part of it is in a CDATA section or if
+    * there's a comment in the middle of it.  This puts it all back together (and leaves out any comments).
+    *
+    * @return All the text inside a node
+    */
+   QString textContent(xmlNode const & node);
+
+   /**
+    * As textContent, but includes comments, eg for "<TYPE>Aroma<!--Flavor--></TYPE>" this returns
+    * "Aroma<!--Flavor-->".
+    */
+   QString textContentWithComments(xmlNode const & node);
+
 }
 
 #endif
