@@ -2815,6 +2815,12 @@ Please:
         <source>Log file may contain more details.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Connected to database &quot;%1&quot; OK, but user &quot;%2&quot; does not have permission to create tables in it.
+
+The simplest way to fix this is usually to make &quot;%2&quot; the owner of the database.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DefaultContentLoader</name>
@@ -6651,7 +6657,7 @@ Wilt u een kopie van dit maischschema maken voor dat recept, zodat u dit kunt do
     </message>
     <message>
         <source>Saving the options without testing the connection can cause %1 to not restart.  Your changes have been discarded, which is likely really, really crappy UX.  Please open a bug explaining exactly how you got to this message.</source>
-        <translation type="unfinished">Als u de opties opslaat zonder de verbinding te testen, kan het zijn dat %1 niet opnieuw opstart.  Uw wijzigingen zijn verworpen, wat waarschijnlijk erg slechte UX is.  Meld alstublieft een fout waarin u precies uitlegt hoe u bij deze melding bent gekomen.</translation>
+        <translation type="obsolete">Als u de opties opslaat zonder de verbinding te testen, kan het zijn dat %1 niet opnieuw opstart.  Uw wijzigingen zijn verworpen, wat waarschijnlijk erg slechte UX is.  Meld alstublieft een fout waarin u precies uitlegt hoe u bij deze melding bent gekomen.</translation>
     </message>
     <message>
         <source>Would you like %1 to transfer your data to the new database? NOTE: If you&apos;ve already loaded the data, say No</source>
@@ -6671,7 +6677,7 @@ Wilt u een kopie van dit maischschema maken voor dat recept, zodat u dit kunt do
     </message>
     <message>
         <source>Data transfer failed.  See log file for more details.</source>
-        <translation type="unfinished">Gegevensoverdracht mislukt.  Zie het logbestand voor meer details.</translation>
+        <translation type="obsolete">Gegevensoverdracht mislukt.  Zie het logbestand voor meer details.</translation>
     </message>
     <message>
         <source>Default</source>
@@ -6704,6 +6710,20 @@ Wilt u een kopie van dit maischschema maken voor dat recept, zodat u dit kunt do
     <message>
         <source>Sets the number of decimal places for all measurements</source>
         <translation type="unfinished">Stelt het aantal decimalen in voor alle metingen</translation>
+    </message>
+    <message>
+        <source>Please test the database connection before saving, or click Cancel to discard your changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Data transfer failed.
+
+%1
+
+%2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
+
+There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8406,6 +8426,18 @@ Het programma wordt nu afgesloten.</translation>
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <source>There is already a database in %1.
+
+If you want to use the data that is already there, try again and say No to transferring your data.  Otherwise, please move or rename that file first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Database &quot;%1&quot; already contains %2 tables (perhaps from an earlier attempt to transfer your data).
+
+If you want to use the data that is already there, try again and say No to transferring your data.  Otherwise, please use an empty database.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

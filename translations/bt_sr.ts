@@ -2688,6 +2688,12 @@ Please:
         <source>Log file may contain more details.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Connected to database &quot;%1&quot; OK, but user &quot;%2&quot; does not have permission to create tables in it.
+
+The simplest way to fix this is usually to make &quot;%2&quot; the owner of the database.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DefaultContentLoader</name>
@@ -6174,7 +6180,7 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     </message>
     <message>
         <source>Saving the options without testing the connection can cause %1 to not restart.  Your changes have been discarded, which is likely really, really crappy UX.  Please open a bug explaining exactly how you got to this message.</source>
-        <translation type="unfinished">Чување опција без тестирања везе може довести до тога да се %1 не покрене поново.  Ваше измене су одбачене, што је вероватно веома лоше корисничко искуство.  Пријавите грешку и објасните тачно како сте дошли до ове поруке.</translation>
+        <translation type="obsolete">Чување опција без тестирања везе може довести до тога да се %1 не покрене поново.  Ваше измене су одбачене, што је вероватно веома лоше корисничко искуство.  Пријавите грешку и објасните тачно како сте дошли до ове поруке.</translation>
     </message>
     <message>
         <source>Would you like %1 to transfer your data to the new database? NOTE: If you&apos;ve already loaded the data, say No</source>
@@ -6194,7 +6200,7 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     </message>
     <message>
         <source>Data transfer failed.  See log file for more details.</source>
-        <translation type="unfinished">Пренос података није успео.  Погледајте дневник за више детаља.</translation>
+        <translation type="obsolete">Пренос података није успео.  Погледајте дневник за више детаља.</translation>
     </message>
     <message>
         <source>Default</source>
@@ -6227,6 +6233,20 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     <message>
         <source>Sets the number of decimal places for all measurements</source>
         <translation type="unfinished">Поставља број децималних места за сва мерења</translation>
+    </message>
+    <message>
+        <source>Please test the database connection before saving, or click Cancel to discard your changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Data transfer failed.
+
+%1
+
+%2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
+
+There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7914,6 +7934,18 @@ Program will now exit.</source>
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <source>There is already a database in %1.
+
+If you want to use the data that is already there, try again and say No to transferring your data.  Otherwise, please move or rename that file first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Database &quot;%1&quot; already contains %2 tables (perhaps from an earlier attempt to transfer your data).
+
+If you want to use the data that is already there, try again and say No to transferring your data.  Otherwise, please use an empty database.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
