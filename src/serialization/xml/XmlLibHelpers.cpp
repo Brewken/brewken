@@ -70,7 +70,7 @@ XmlLibHelpers::XPathResult::XPathResult(xmlXPathObject * xPathObject) :
 XmlLibHelpers::XPathResult::~XPathResult() = default;
 
 std::size_t XmlLibHelpers::XPathResult::numNodes() const {
-   return this->m_xPathObject->nodesetval ? this->m_xPathObject->nodesetval->nodeNr : 0;
+   return this->m_xPathObject && this->m_xPathObject->nodesetval ? this->m_xPathObject->nodesetval->nodeNr : 0;
 }
 
 xmlNode * XmlLibHelpers::XPathResult::node(int index) const {
