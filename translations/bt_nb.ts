@@ -14390,7 +14390,7 @@ faner</translation>
     </message>
     <message>
         <source>Target batch size</source>
-        <translation>Batchvolum mål</translation>
+        <translation type="vanished">Batchvolum mål</translation>
     </message>
     <message>
         <source>Target Batch Size</source>
@@ -15006,7 +15006,7 @@ faner</translation>
     </message>
     <message>
         <source>Calculated final volume into the primary</source>
-        <translation type="unfinished">Beregnet sluttvolum til primærgjæring</translation>
+        <translation type="obsolete">Beregnet sluttvolum til primærgjæring</translation>
     </message>
     <message>
         <source>Pre-Boil Volume</source>
@@ -15046,11 +15046,11 @@ faner</translation>
     </message>
     <message>
         <source>Packaged</source>
-        <translation type="unfinished">Tappet</translation>
+        <translation type="obsolete">Tappet</translation>
     </message>
     <message>
         <source>Beer you can expect to package (bottle or keg): the target batch size, less what is left in the fermenter (including with dry hops) and in any aging or packaging vessel</source>
-        <translation type="unfinished">Øl du kan forvente å tappe (på flasker eller fat): ønsket bryggevolum minus det som blir igjen i gjæringskaret (inkludert i tørrhumle) og i et eventuelt lagringskar eller tappekar</translation>
+        <translation type="obsolete">Øl du kan forvente å tappe (på flasker eller fat): ønsket bryggevolum minus det som blir igjen i gjæringskaret (inkludert i tørrhumle) og i et eventuelt lagringskar eller tappekar</translation>
     </message>
     <message>
         <source>Target pre-boil volume (which follows the target batch size) - See Boil tab below</source>
@@ -15118,6 +15118,26 @@ faner</translation>
     </message>
     <message>
         <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Into fermenter:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The volume you want in the fermenter.  OG, IBU and color are worked out from this</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The volume the recipe would actually put in the fermenter, given its mash water, top-up water, boil-off and kettle losses.  If this is not close to the target, adjust the mash or top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The beer you can expect to package: the target volume, less what is left in the fermenter (including with dry hops) and in any aging or packaging vessel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Into bottles/kegs:</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
