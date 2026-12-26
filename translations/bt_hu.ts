@@ -2997,7 +2997,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Boiling Point</source>
-        <translation type="unfinished">Forráspont</translation>
+        <translation type="obsolete">Forráspont</translation>
     </message>
     <message>
         <source>Evaporation Rate</source>
@@ -3133,11 +3133,11 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Top Up Kettle</source>
-        <translation type="unfinished">Pótlóvíz az üstbe</translation>
+        <translation type="obsolete">Pótlóvíz az üstbe</translation>
     </message>
     <message>
         <source>Top Up Water</source>
-        <translation type="unfinished">Pótlóvíz</translation>
+        <translation type="obsolete">Pótlóvíz</translation>
     </message>
     <message>
         <source>Boil Size</source>
@@ -3678,7 +3678,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Szállító</translation>
+        <translation type="obsolete">Szállító</translation>
     </message>
     <message>
         <source>Viscosity</source>
@@ -5246,6 +5246,14 @@ Ha segítségre van szükséged, nyiss egy hibajegyet itt: %1</translation>
         <source>IBU</source>
         <translation type="unfinished">Keserűség (IBU)</translation>
     </message>
+    <message>
+        <source>Change Fermenter Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Kettle Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -5291,7 +5299,7 @@ Ha segítségre van szükséged, nyiss egy hibajegyet itt: %1</translation>
     </message>
     <message>
         <source>pH</source>
-        <translation type="unfinished">pH</translation>
+        <translation type="obsolete">pH</translation>
     </message>
     <message>
         <source>Sparge Temperature</source>
@@ -5328,6 +5336,10 @@ Ha segítségre van szükséged, nyiss egy hibajegyet itt: %1</translation>
     <message>
         <source>, so step validation highlighting is enabled</source>
         <translation type="unfinished">, ezért a lépések ellenőrzésének kiemelése be van kapcsolva</translation>
+    </message>
+    <message>
+        <source>Sparge pH</source>
+        <translation type="unfinished">Máslási pH</translation>
     </message>
 </context>
 <context>
@@ -6570,6 +6582,14 @@ Készítesz másolatot erről a cefréről ehhez a recepthez, hogy ezt anélkül
 %2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
 
 There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Víz forráspontja</translation>
+    </message>
+    <message>
+        <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8983,6 +9003,14 @@ Számolj kb. %1 veszteséggel az erjesztő és a kiszerelés között (ami az er
     <message>
         <source>IBU Range Warning</source>
         <translation type="unfinished">IBU-tartomány figyelmeztetés</translation>
+    </message>
+    <message>
+        <source>Fermenter Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle Top-Up Water</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12605,7 +12633,7 @@ Számolj kb. %1 veszteséggel az erjesztő és a kiszerelés között (ami az er
     </message>
     <message>
         <source>Boiling Point of Water</source>
-        <translation type="unfinished">Víz forráspontja</translation>
+        <translation type="obsolete">Víz forráspontja</translation>
     </message>
     <message>
         <source>Volume of mash tun</source>
@@ -12733,15 +12761,15 @@ Számolj kb. %1 veszteséggel az erjesztő és a kiszerelés között (ami az er
     </message>
     <message>
         <source>Default final top-up water</source>
-        <translation type="unfinished">Alapértelmezett pótlóvíz a végén</translation>
+        <translation type="obsolete">Alapértelmezett pótlóvíz a végén</translation>
     </message>
     <message>
         <source>Default Kettle top-up water</source>
-        <translation type="unfinished">Alapértelmezett pótlóvíz az üstbe</translation>
+        <translation type="obsolete">Alapértelmezett pótlóvíz az üstbe</translation>
     </message>
     <message>
         <source>The default value is 100°C (212°F), but the actual value will vary with altitude.</source>
-        <translation type="unfinished">Az alapértelmezett érték 100°C (212°F), de a tényleges érték a tengerszint feletti magasságtól függ.</translation>
+        <translation type="obsolete">Az alapértelmezett érték 100°C (212°F), de a tényleges érték a tengerszint feletti magasságtól függ.</translation>
     </message>
     <message>
         <source>This is equal to the vessel&apos;s Heat Capacity divided by its weight.  Typical values are • Aluminum - 0.215 c/g·C  • Copper - 0.092 c/g·C  • Iron/Steel - 0.108 c/g·C  • Plastic - 0.359 c/g·C.</source>
@@ -12781,7 +12809,7 @@ Számolj kb. %1 veszteséggel az erjesztő és a kiszerelés között (ami az er
     </message>
     <message>
         <source>Adjustment factor for large batch hop utilization.  This value should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.</source>
-        <translation type="unfinished">Korrekciós tényező a nagy főzetek komlóhasznosulásához.  20 gallonnál (kb. 75 liter) kisebb főzeteknél 100% legyen, de nagyon nagy méretű felszerelésnél ennél magasabb (200% vagy több) is lehet.</translation>
+        <translation type="obsolete">Korrekciós tényező a nagy főzetek komlóhasznosulásához.  20 gallonnál (kb. 75 liter) kisebb főzeteknél 100% legyen, de nagyon nagy méretű felszerelésnél ennél magasabb (200% vagy több) is lehet.</translation>
     </message>
     <message>
         <source>Kettle to Fermentor Loss</source>
@@ -12949,6 +12977,10 @@ edények lapjai</translation>
         <source>Aging Vessel Notes</source>
         <translation type="unfinished">Érlelőtartály megjegyzései</translation>
     </message>
+    <message>
+        <source>How much bitterness you get from hops with this equipment, as a percentage of what the IBU formula predicts.  This should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.  You can also use it to fine-tune the calculated IBUs if you know (eg from lab measurements) that they are too high or too low for your brewery.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -13018,7 +13050,7 @@ edények lapjai</translation>
     </message>
     <message>
         <source>Supplier</source>
-        <translation>Szállító</translation>
+        <translation type="vanished">Szállító</translation>
     </message>
     <message>
         <source>Coarse/Fine Diff (%)</source>
@@ -14892,6 +14924,22 @@ edények lapjai</translation>
         <source>IBU</source>
         <translation type="unfinished">Keserűség (IBU)</translation>
     </message>
+    <message>
+        <source>Fermenter top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle top-up water</source>
+        <translation type="unfinished">Vízpótlás mennyisége forraláskor</translation>
+    </message>
+    <message>
+        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -14980,15 +15028,15 @@ edények lapjai</translation>
     </message>
     <message>
         <source>Sparge temp</source>
-        <translation>Máslás hőmérséklete</translation>
+        <translation type="vanished">Máslás hőmérséklete</translation>
     </message>
     <message>
         <source>Sparge temp target</source>
-        <translation>Máslás megcélzott hőmérséklete</translation>
+        <translation type="vanished">Máslás megcélzott hőmérséklete</translation>
     </message>
     <message>
         <source>Sparge pH</source>
-        <translation>Máslási pH</translation>
+        <translation type="vanished">Máslási pH</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -15044,11 +15092,11 @@ edények lapjai</translation>
     </message>
     <message>
         <source>These are old settings that still work but might be retired in a future version of the software as there are now other ways to achieve the same same result.</source>
-        <translation type="unfinished">Ezek régi beállítások, amelyek még működnek, de a program egy későbbi verziójából kikerülhetnek, mert ugyanez az eredmény ma már más módon is elérhető.</translation>
+        <translation type="obsolete">Ezek régi beállítások, amelyek még működnek, de a program egy későbbi verziójából kikerülhetnek, mert ugyanez az eredmény ma már más módon is elérhető.</translation>
     </message>
     <message>
         <source>It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Ezt jobb magánál a máslási lépésnél beállítani.</translation>
+        <translation type="obsolete">Ezt jobb magánál a máslási lépésnél beállítani.</translation>
     </message>
     <message>
         <source>Sparge</source>
@@ -15076,7 +15124,7 @@ edények lapjai</translation>
     </message>
     <message>
         <source>Used as the target grain bed temperature for new sparge steps when adjusting the mash.  It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">A cefre igazításakor ez lesz az új máslási lépések cél gabonaágy-hőmérséklete.  Ezt jobb magánál a máslási lépésnél beállítani.</translation>
+        <translation type="obsolete">A cefre igazításakor ez lesz az új máslási lépések cél gabonaágy-hőmérséklete.  Ezt jobb magánál a máslási lépésnél beállítani.</translation>
     </message>
     <message>
         <source>How the grain will be rinsed after the mash.  Changing this and clicking Auto-Adjust replaces any existing sparge steps.</source>
@@ -15109,6 +15157,10 @@ edények lapjai</translation>
     <message>
         <source>General</source>
         <translation type="unfinished">Általános</translation>
+    </message>
+    <message>
+        <source>This is an old setting that still works, but might be retired in a future version of the software.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15931,6 +15983,18 @@ Csak az mIBU és az SMPH ad IBU-t a forralás befejezése után adagolt komlóra
     <message>
         <source>IBUs from first wort hops (hops put in the kettle as the wort is run off, before the boil starts), as a percentage of what the same hops would give if they were added at the start of the boil.  The default of 110% reflects the commonly reported finding that first wort hopping gives about 10% more bitterness than a full-length boil addition.  This applies whichever IBU formula is selected.</source>
         <translation type="unfinished">Az első sörléhez adott komló (amely a sörlé leeresztésekor, még a forralás kezdete előtt kerül az üstbe) IBU-értéke annak százalékában, amit ugyanaz a komló a forralás elején hozzáadva adna.  Az alapértelmezett 110% azt a gyakran közölt tapasztalatot tükrözi, hogy az első sörlé komlózása kb. 10%-kal több keserűséget ad, mint a teljes ideig tartó forralás.  Ez a kiválasztott IBU-képlettől függetlenül érvényes.</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Víz forráspontja</translation>
+    </message>
+    <message>
+        <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

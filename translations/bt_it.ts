@@ -2988,7 +2988,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Boiling Point</source>
-        <translation type="unfinished">Punto di ebollizione</translation>
+        <translation type="obsolete">Punto di ebollizione</translation>
     </message>
     <message>
         <source>Evaporation Rate</source>
@@ -3124,11 +3124,11 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Top Up Kettle</source>
-        <translation type="unfinished">Rabbocco bollitore</translation>
+        <translation type="obsolete">Rabbocco bollitore</translation>
     </message>
     <message>
         <source>Top Up Water</source>
-        <translation type="unfinished">Acqua di rabbocco</translation>
+        <translation type="obsolete">Acqua di rabbocco</translation>
     </message>
     <message>
         <source>Boil Size</source>
@@ -3681,7 +3681,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Fornitore</translation>
+        <translation type="obsolete">Fornitore</translation>
     </message>
     <message>
         <source>Viscosity</source>
@@ -5239,6 +5239,14 @@ Se hai bisogno di aiuto, apri una segnalazione su %1</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Change Fermenter Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Kettle Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -5284,7 +5292,7 @@ Se hai bisogno di aiuto, apri una segnalazione su %1</translation>
     </message>
     <message>
         <source>pH</source>
-        <translation type="unfinished">pH</translation>
+        <translation type="obsolete">pH</translation>
     </message>
     <message>
         <source>Sparge Temperature</source>
@@ -5321,6 +5329,10 @@ Se hai bisogno di aiuto, apri una segnalazione su %1</translation>
     <message>
         <source>, so step validation highlighting is enabled</source>
         <translation type="unfinished">, quindi l&apos;evidenziazione della validazione dei passi è attiva</translation>
+    </message>
+    <message>
+        <source>Sparge pH</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -6591,6 +6603,14 @@ Vuoi creare una copia di questo ammostamento per quella ricetta, così da poterl
 %2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
 
 There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Punto di ebollizione dell&apos;acqua</translation>
+    </message>
+    <message>
+        <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9030,6 +9050,14 @@ Considera una perdita di circa %1 tra il fermentatore e il confezionamento (ciò
     <message>
         <source>IBU Range Warning</source>
         <translation type="unfinished">Avviso intervallo IBU</translation>
+    </message>
+    <message>
+        <source>Fermenter Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle Top-Up Water</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12772,7 +12800,7 @@ Considera una perdita di circa %1 tra il fermentatore e il confezionamento (ciò
     </message>
     <message>
         <source>Boiling Point of Water</source>
-        <translation type="unfinished">Punto di ebollizione dell&apos;acqua</translation>
+        <translation type="obsolete">Punto di ebollizione dell&apos;acqua</translation>
     </message>
     <message>
         <source>Volume of mash tun</source>
@@ -12904,15 +12932,15 @@ Considera una perdita di circa %1 tra il fermentatore e il confezionamento (ciò
     </message>
     <message>
         <source>Default final top-up water</source>
-        <translation type="unfinished">Acqua di rabbocco finale predefinita</translation>
+        <translation type="obsolete">Acqua di rabbocco finale predefinita</translation>
     </message>
     <message>
         <source>Default Kettle top-up water</source>
-        <translation type="unfinished">Acqua di rabbocco bollitore predefinita</translation>
+        <translation type="obsolete">Acqua di rabbocco bollitore predefinita</translation>
     </message>
     <message>
         <source>The default value is 100°C (212°F), but the actual value will vary with altitude.</source>
-        <translation type="unfinished">Il valore predefinito è 100°C (212°F), ma il valore reale varia con l&apos;altitudine.</translation>
+        <translation type="obsolete">Il valore predefinito è 100°C (212°F), ma il valore reale varia con l&apos;altitudine.</translation>
     </message>
     <message>
         <source>This is equal to the vessel&apos;s Heat Capacity divided by its weight.  Typical values are • Aluminum - 0.215 c/g·C  • Copper - 0.092 c/g·C  • Iron/Steel - 0.108 c/g·C  • Plastic - 0.359 c/g·C.</source>
@@ -12952,7 +12980,7 @@ Considera una perdita di circa %1 tra il fermentatore e il confezionamento (ciò
     </message>
     <message>
         <source>Adjustment factor for large batch hop utilization.  This value should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.</source>
-        <translation type="unfinished">Fattore di correzione dell&apos;utilizzo del luppolo per lotti grandi.  Questo valore dovrebbe essere 100% per lotti inferiori a 20 galloni, ma può essere più alto (200% o più) per attrezzature per lotti molto grandi.</translation>
+        <translation type="obsolete">Fattore di correzione dell&apos;utilizzo del luppolo per lotti grandi.  Questo valore dovrebbe essere 100% per lotti inferiori a 20 galloni, ma può essere più alto (200% o più) per attrezzature per lotti molto grandi.</translation>
     </message>
     <message>
         <source>Kettle to Fermentor Loss</source>
@@ -13120,6 +13148,10 @@ facoltativi</translation>
         <source>Aging Vessel Notes</source>
         <translation type="unfinished">Note contenitore di maturazione</translation>
     </message>
+    <message>
+        <source>How much bitterness you get from hops with this equipment, as a percentage of what the IBU formula predicts.  This should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.  You can also use it to fine-tune the calculated IBUs if you know (eg from lab measurements) that they are too high or too low for your brewery.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -13189,7 +13221,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Supplier</source>
-        <translation>Fornitore</translation>
+        <translation type="vanished">Fornitore</translation>
     </message>
     <message>
         <source>Coarse/Fine Diff (%)</source>
@@ -15107,6 +15139,22 @@ facoltativi</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Fermenter top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle top-up water</source>
+        <translation type="unfinished">Rabbocco Acqua bollitore</translation>
+    </message>
+    <message>
+        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -15199,15 +15247,15 @@ facoltativi</translation>
     </message>
     <message>
         <source>Sparge temp</source>
-        <translation>Temperatura di Sparge</translation>
+        <translation type="vanished">Temperatura di Sparge</translation>
     </message>
     <message>
         <source>Sparge temp target</source>
-        <translation>Obiettivo Temepratuta di Saprge</translation>
+        <translation type="vanished">Obiettivo Temepratuta di Saprge</translation>
     </message>
     <message>
         <source>Sparge pH</source>
-        <translation>PH Sparge</translation>
+        <translation type="vanished">PH Sparge</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -15291,11 +15339,11 @@ facoltativi</translation>
     </message>
     <message>
         <source>These are old settings that still work but might be retired in a future version of the software as there are now other ways to achieve the same same result.</source>
-        <translation type="unfinished">Queste sono vecchie impostazioni che funzionano ancora ma potrebbero essere eliminate in una versione futura del software, dato che ora ci sono altri modi per ottenere lo stesso risultato.</translation>
+        <translation type="obsolete">Queste sono vecchie impostazioni che funzionano ancora ma potrebbero essere eliminate in una versione futura del software, dato che ora ci sono altri modi per ottenere lo stesso risultato.</translation>
     </message>
     <message>
         <source>It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">È meglio impostarlo nel passo di sparge stesso.</translation>
+        <translation type="obsolete">È meglio impostarlo nel passo di sparge stesso.</translation>
     </message>
     <message>
         <source>It is better to set this on the Equipment (Mash Tun tab).  This value is only used if the recipe&apos;s equipment has a mash tun with no weight and specific heat set.  It is ignored if the equipment has no separate mash tun (ie the mash happens in the kettle), because the strike water is then heated in the same vessel as the mash.</source>
@@ -15331,7 +15379,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Used as the target grain bed temperature for new sparge steps when adjusting the mash.  It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Usata come temperatura obiettivo del letto di grani per i nuovi passi di sparge quando si regola l&apos;ammostamento.  È meglio impostarla nel passo di sparge stesso.</translation>
+        <translation type="obsolete">Usata come temperatura obiettivo del letto di grani per i nuovi passi di sparge quando si regola l&apos;ammostamento.  È meglio impostarla nel passo di sparge stesso.</translation>
     </message>
     <message>
         <source>How the grain will be rinsed after the mash.  Changing this and clicking Auto-Adjust replaces any existing sparge steps.</source>
@@ -15364,6 +15412,10 @@ facoltativi</translation>
     <message>
         <source>General</source>
         <translation type="unfinished">Generale</translation>
+    </message>
+    <message>
+        <source>This is an old setting that still works, but might be retired in a future version of the software.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16441,6 +16493,18 @@ Solo mIBU e SMPH danno IBU per i luppoli aggiunti dopo lo spegnimento (es. whirl
     <message>
         <source>IBUs from first wort hops (hops put in the kettle as the wort is run off, before the boil starts), as a percentage of what the same hops would give if they were added at the start of the boil.  The default of 110% reflects the commonly reported finding that first wort hopping gives about 10% more bitterness than a full-length boil addition.  This applies whichever IBU formula is selected.</source>
         <translation type="unfinished">IBU dai luppoli in primo mosto (first wort hopping: luppoli messi nel bollitore mentre vi si trasferisce il mosto, prima dell&apos;inizio della bollitura), come percentuale di quelli che gli stessi luppoli darebbero se fossero aggiunti all&apos;inizio della bollitura.  Il valore predefinito di 110% riflette il risultato comunemente riportato secondo cui il first wort hopping dà circa il 10% di amaro in più di un&apos;aggiunta bollita per tutta la durata.  Si applica qualunque sia la formula IBU selezionata.</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Punto di ebollizione dell&apos;acqua</translation>
+    </message>
+    <message>
+        <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

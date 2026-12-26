@@ -2613,7 +2613,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Boiling Point</source>
-        <translation type="unfinished">Vārīšanās temperatūra</translation>
+        <translation type="obsolete">Vārīšanās temperatūra</translation>
     </message>
     <message>
         <source>Evaporation Rate</source>
@@ -2749,11 +2749,11 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Top Up Kettle</source>
-        <translation type="unfinished">Katla papildināšana</translation>
+        <translation type="obsolete">Katla papildināšana</translation>
     </message>
     <message>
         <source>Top Up Water</source>
-        <translation type="unfinished">Papildināšanas ūdens</translation>
+        <translation type="obsolete">Papildināšanas ūdens</translation>
     </message>
     <message>
         <source>Fermentor Loss</source>
@@ -3122,7 +3122,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Piegādātājs</translation>
+        <translation type="obsolete">Piegādātājs</translation>
     </message>
     <message>
         <source>Viscosity</source>
@@ -4187,6 +4187,14 @@ Ja nepieciešama palīdzība, izveidojiet pieteikumu šeit: %1</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Change Fermenter Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Kettle Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -4216,7 +4224,7 @@ Ja nepieciešama palīdzība, izveidojiet pieteikumu šeit: %1</translation>
     </message>
     <message>
         <source>pH</source>
-        <translation type="unfinished">pH</translation>
+        <translation type="obsolete">pH</translation>
     </message>
     <message>
         <source>Sparge Temperature</source>
@@ -4245,6 +4253,10 @@ Ja nepieciešama palīdzība, izveidojiet pieteikumu šeit: %1</translation>
     <message>
         <source>, so step validation highlighting is enabled</source>
         <translation type="unfinished">, tāpēc soļu pārbaudes izcelšana ir ieslēgta</translation>
+    </message>
+    <message>
+        <source>Sparge pH</source>
+        <translation type="unfinished">Skalošanas pH</translation>
     </message>
 </context>
 <context>
@@ -5100,6 +5112,14 @@ Vai vēlaties šai receptei izveidot iejavošanas kopiju, lai to varētu izdarī
 %2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
 
 There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Ūdens vārīšanās temperatūra</translation>
+    </message>
+    <message>
+        <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7213,6 +7233,14 @@ Rēķinieties, ka starp raudzēšanu un iepildīšanu tiks zaudēts aptuveni %1 
     <message>
         <source>IBU Range Warning</source>
         <translation type="unfinished">Brīdinājums par IBU diapazonu</translation>
+    </message>
+    <message>
+        <source>Fermenter Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle Top-Up Water</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10059,7 +10087,7 @@ Rēķinieties, ka starp raudzēšanu un iepildīšanu tiks zaudēts aptuveni %1 
     </message>
     <message>
         <source>Boiling Point of Water</source>
-        <translation type="unfinished">Ūdens vārīšanās temperatūra</translation>
+        <translation type="obsolete">Ūdens vārīšanās temperatūra</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -10187,15 +10215,15 @@ Rēķinieties, ka starp raudzēšanu un iepildīšanu tiks zaudēts aptuveni %1 
     </message>
     <message>
         <source>Default final top-up water</source>
-        <translation type="unfinished">Noklusējuma ūdens beigu papildināšanai</translation>
+        <translation type="obsolete">Noklusējuma ūdens beigu papildināšanai</translation>
     </message>
     <message>
         <source>Default Kettle top-up water</source>
-        <translation type="unfinished">Noklusējuma ūdens katla papildināšanai</translation>
+        <translation type="obsolete">Noklusējuma ūdens katla papildināšanai</translation>
     </message>
     <message>
         <source>The default value is 100°C (212°F), but the actual value will vary with altitude.</source>
-        <translation type="unfinished">Noklusējuma vērtība ir 100°C (212°F), bet faktiskā vērtība ir atkarīga no augstuma virs jūras līmeņa.</translation>
+        <translation type="obsolete">Noklusējuma vērtība ir 100°C (212°F), bet faktiskā vērtība ir atkarīga no augstuma virs jūras līmeņa.</translation>
     </message>
     <message>
         <source>This is equal to the vessel&apos;s Heat Capacity divided by its weight.  Typical values are • Aluminum - 0.215 c/g·C  • Copper - 0.092 c/g·C  • Iron/Steel - 0.108 c/g·C  • Plastic - 0.359 c/g·C.</source>
@@ -10235,7 +10263,7 @@ Rēķinieties, ka starp raudzēšanu un iepildīšanu tiks zaudēts aptuveni %1 
     </message>
     <message>
         <source>Adjustment factor for large batch hop utilization.  This value should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.</source>
-        <translation type="unfinished">Korekcijas koeficients apiņu izmantošanai lielās partijās. Partijām, kas mazākas par 20 galoniem, šai vērtībai jābūt 100%, bet ļoti lielu partiju iekārtām tā var būt lielāka (200% vai vairāk).</translation>
+        <translation type="obsolete">Korekcijas koeficients apiņu izmantošanai lielās partijās. Partijām, kas mazākas par 20 galoniem, šai vērtībai jābūt 100%, bet ļoti lielu partiju iekārtām tā var būt lielāka (200% vai vairāk).</translation>
     </message>
     <message>
         <source>Kettle to Fermentor Loss</source>
@@ -10403,6 +10431,10 @@ cilnes</translation>
         <source>Aging Vessel Notes</source>
         <translation type="unfinished">Nogatavināšanas trauka piezīmes</translation>
     </message>
+    <message>
+        <source>How much bitterness you get from hops with this equipment, as a percentage of what the IBU formula predicts.  This should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.  You can also use it to fine-tune the calculated IBUs if you know (eg from lab measurements) that they are too high or too low for your brewery.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -10428,7 +10460,7 @@ cilnes</translation>
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Piegādātājs</translation>
+        <translation type="obsolete">Piegādātājs</translation>
     </message>
     <message>
         <source>Coarse/Fine Diff (%)</source>
@@ -11812,6 +11844,22 @@ cilnes</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Fermenter top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -11844,15 +11892,15 @@ cilnes</translation>
     </message>
     <message>
         <source>Sparge temp</source>
-        <translation type="unfinished">Skalošanas temp.</translation>
+        <translation type="obsolete">Skalošanas temp.</translation>
     </message>
     <message>
         <source>Sparge temp target</source>
-        <translation type="unfinished">Skalošanas mērķa temp.</translation>
+        <translation type="obsolete">Skalošanas mērķa temp.</translation>
     </message>
     <message>
         <source>Sparge pH</source>
-        <translation type="unfinished">Skalošanas pH</translation>
+        <translation type="obsolete">Skalošanas pH</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -11904,11 +11952,11 @@ cilnes</translation>
     </message>
     <message>
         <source>These are old settings that still work but might be retired in a future version of the software as there are now other ways to achieve the same same result.</source>
-        <translation type="unfinished">Šie ir veci iestatījumi, kas joprojām darbojas, bet kādā no nākamajām programmas versijām var tikt noņemti, jo to pašu rezultātu tagad var panākt citādi.</translation>
+        <translation type="obsolete">Šie ir veci iestatījumi, kas joprojām darbojas, bet kādā no nākamajām programmas versijām var tikt noņemti, jo to pašu rezultātu tagad var panākt citādi.</translation>
     </message>
     <message>
         <source>It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">To labāk iestatīt pašā skalošanas solī.</translation>
+        <translation type="obsolete">To labāk iestatīt pašā skalošanas solī.</translation>
     </message>
     <message>
         <source>Sparge</source>
@@ -11936,7 +11984,7 @@ cilnes</translation>
     </message>
     <message>
         <source>Used as the target grain bed temperature for new sparge steps when adjusting the mash.  It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Pielāgojot iejavošanu, tiek izmantota kā graudu slāņa mērķa temperatūra jauniem skalošanas soļiem. To labāk iestatīt pašā skalošanas solī.</translation>
+        <translation type="obsolete">Pielāgojot iejavošanu, tiek izmantota kā graudu slāņa mērķa temperatūra jauniem skalošanas soļiem. To labāk iestatīt pašā skalošanas solī.</translation>
     </message>
     <message>
         <source>How the grain will be rinsed after the mash.  Changing this and clicking Auto-Adjust replaces any existing sparge steps.</source>
@@ -11969,6 +12017,10 @@ cilnes</translation>
     <message>
         <source>General</source>
         <translation type="unfinished">Vispārīgi</translation>
+    </message>
+    <message>
+        <source>This is an old setting that still works, but might be retired in a future version of the software.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12616,6 +12668,18 @@ Tikai mIBU un SMPH dod IBU apiņiem, kas pievienoti pēc karsēšanas izslēgša
     <message>
         <source>IBUs from first wort hops (hops put in the kettle as the wort is run off, before the boil starts), as a percentage of what the same hops would give if they were added at the start of the boil.  The default of 110% reflects the commonly reported finding that first wort hopping gives about 10% more bitterness than a full-length boil addition.  This applies whichever IBU formula is selected.</source>
         <translation type="unfinished">IBU no pirmajai misai pievienotiem apiņiem (tos ievieto katlā, kamēr misa tiek notecināta, pirms sākas vārīšana) procentos no tā, ko tie paši apiņi dotu, ja tos pievienotu vārīšanas sākumā. Noklusējuma vērtība 110% atbilst bieži minētajam novērojumam, ka apiņošana pirmajā misā dod aptuveni par 10% vairāk rūgtuma nekā apiņi, ko vāra visu laiku. Tas attiecas uz jebkuru izvēlēto IBU formulu.</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Ūdens vārīšanās temperatūra</translation>
+    </message>
+    <message>
+        <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

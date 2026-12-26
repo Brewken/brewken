@@ -2943,7 +2943,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Boiling Point</source>
-        <translation>Kogepunkt</translation>
+        <translation type="vanished">Kogepunkt</translation>
     </message>
     <message>
         <source>Evaporation Rate</source>
@@ -3087,11 +3087,11 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Top Up Kettle</source>
-        <translation>Opfyldning kogekar</translation>
+        <translation type="vanished">Opfyldning kogekar</translation>
     </message>
     <message>
         <source>Top Up Water</source>
-        <translation>Opfyldning vand</translation>
+        <translation type="vanished">Opfyldning vand</translation>
     </message>
     <message>
         <source>Fermentor Loss</source>
@@ -3524,7 +3524,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Supplier</source>
-        <translation>Forhandler</translation>
+        <translation type="vanished">Forhandler</translation>
     </message>
     <message>
         <source>Viscosity</source>
@@ -4970,6 +4970,14 @@ Hvis du har brug for hjælp, bedes du åbne en sag (issue) på %1</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Change Fermenter Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Kettle Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -5011,7 +5019,7 @@ Hvis du har brug for hjælp, bedes du åbne en sag (issue) på %1</translation>
     </message>
     <message>
         <source>pH</source>
-        <translation>pH</translation>
+        <translation type="vanished">pH</translation>
     </message>
     <message>
         <source>Sparge Temperature</source>
@@ -5044,6 +5052,10 @@ Hvis du har brug for hjælp, bedes du åbne en sag (issue) på %1</translation>
     <message>
         <source>, so step validation highlighting is enabled</source>
         <translation type="unfinished">, så fremhævning ved validering af trin er slået til</translation>
+    </message>
+    <message>
+        <source>Sparge pH</source>
+        <translation type="unfinished">pH af eftergydningsvand</translation>
     </message>
 </context>
 <context>
@@ -6408,6 +6420,14 @@ Vil du lave en kopi af denne mæskning til den opskrift, så du kan gøre dette 
 %2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
 
 There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Kogepunkt for vand</translation>
+    </message>
+    <message>
+        <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8790,6 +8810,14 @@ Regn med at tabe ca. %1 mellem gæringsbeholder og aftapning (det, der bliver ti
     <message>
         <source>IBU Range Warning</source>
         <translation type="unfinished">Advarsel om IBU-område</translation>
+    </message>
+    <message>
+        <source>Fermenter Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle Top-Up Water</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12655,11 +12683,11 @@ Regn med at tabe ca. %1 mellem gæringsbeholder og aftapning (det, der bliver ti
     </message>
     <message>
         <source>Default final top-up water</source>
-        <translation>Standardmængde sluttilsætning af vand</translation>
+        <translation type="vanished">Standardmængde sluttilsætning af vand</translation>
     </message>
     <message>
         <source>Default Kettle top-up water</source>
-        <translation>Standardmængde tilsætning til kogekar vand</translation>
+        <translation type="vanished">Standardmængde tilsætning til kogekar vand</translation>
     </message>
     <message>
         <source>Hop % Utilization</source>
@@ -12667,11 +12695,11 @@ Regn med at tabe ca. %1 mellem gæringsbeholder og aftapning (det, der bliver ti
     </message>
     <message>
         <source>Boiling Point of Water</source>
-        <translation>Kogepunkt for vand</translation>
+        <translation type="vanished">Kogepunkt for vand</translation>
     </message>
     <message>
         <source>The default value is 100°C (212°F), but the actual value will vary with altitude.</source>
-        <translation>Standardværdi er 100°C (212°F), men aktuel værdi varierer med højde over havet.</translation>
+        <translation type="vanished">Standardværdi er 100°C (212°F), men aktuel værdi varierer med højde over havet.</translation>
     </message>
     <message>
         <source>Hot Liquor Tank Type</source>
@@ -12867,7 +12895,7 @@ Regn med at tabe ca. %1 mellem gæringsbeholder og aftapning (det, der bliver ti
     </message>
     <message>
         <source>Adjustment factor for large batch hop utilization.  This value should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.</source>
-        <translation type="unfinished">Justeringsfaktor for humleudnyttelse ved store batcher.  Denne værdi bør være 100% for batcher under 20 gallons, men kan være højere (200% eller mere) for udstyr til meget store batcher.</translation>
+        <translation type="obsolete">Justeringsfaktor for humleudnyttelse ved store batcher.  Denne værdi bør være 100% for batcher under 20 gallons, men kan være højere (200% eller mere) for udstyr til meget store batcher.</translation>
     </message>
     <message>
         <source>Kettle to Fermentor Loss</source>
@@ -13035,6 +13063,10 @@ faner</translation>
         <source>Aging Vessel Notes</source>
         <translation type="unfinished">Lagringsbeholder notater</translation>
     </message>
+    <message>
+        <source>How much bitterness you get from hops with this equipment, as a percentage of what the IBU formula predicts.  This should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.  You can also use it to fine-tune the calculated IBUs if you know (eg from lab measurements) that they are too high or too low for your brewery.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -13092,7 +13124,7 @@ faner</translation>
     </message>
     <message>
         <source>Supplier</source>
-        <translation>Forhandler</translation>
+        <translation type="vanished">Forhandler</translation>
     </message>
     <message>
         <source>Coarse/Fine Diff (%)</source>
@@ -15130,6 +15162,22 @@ faner</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Fermenter top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -15226,15 +15274,15 @@ faner</translation>
     </message>
     <message>
         <source>Sparge temp</source>
-        <translation>Temperatur eftergydningsvand</translation>
+        <translation type="vanished">Temperatur eftergydningsvand</translation>
     </message>
     <message>
         <source>Sparge temp target</source>
-        <translation>Tilsigtet temp. af eftergydningsvand</translation>
+        <translation type="vanished">Tilsigtet temp. af eftergydningsvand</translation>
     </message>
     <message>
         <source>Sparge pH</source>
-        <translation>pH af eftergydningsvand</translation>
+        <translation type="vanished">pH af eftergydningsvand</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -15322,11 +15370,11 @@ faner</translation>
     </message>
     <message>
         <source>These are old settings that still work but might be retired in a future version of the software as there are now other ways to achieve the same same result.</source>
-        <translation>Dette er gamle værdier, som stadig fungerer, men som evt. fjernes i fremtidige versioner af programmet, idet der nu er andre veje til at opnå samme resultat.</translation>
+        <translation type="vanished">Dette er gamle værdier, som stadig fungerer, men som evt. fjernes i fremtidige versioner af programmet, idet der nu er andre veje til at opnå samme resultat.</translation>
     </message>
     <message>
         <source>It is better to set this on the sparge step itself.</source>
-        <translation>Det anbefales at vælge denne i eftergydningstrinet.</translation>
+        <translation type="vanished">Det anbefales at vælge denne i eftergydningstrinet.</translation>
     </message>
     <message>
         <source>It is better to set this on the Equipment (Mash Tun tab).  This value is only used if the recipe&apos;s equipment has a mash tun with no weight and specific heat set.  It is ignored if the equipment has no separate mash tun (ie the mash happens in the kettle), because the strike water is then heated in the same vessel as the mash.</source>
@@ -15362,7 +15410,7 @@ faner</translation>
     </message>
     <message>
         <source>Used as the target grain bed temperature for new sparge steps when adjusting the mash.  It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Bruges som måltemperatur for maltlejet for nye spargningstrin, når mæskningen justeres.  Det er bedre at angive dette på selve spargningstrinnet.</translation>
+        <translation type="obsolete">Bruges som måltemperatur for maltlejet for nye spargningstrin, når mæskningen justeres.  Det er bedre at angive dette på selve spargningstrinnet.</translation>
     </message>
     <message>
         <source>How the grain will be rinsed after the mash.  Changing this and clicking Auto-Adjust replaces any existing sparge steps.</source>
@@ -15395,6 +15443,10 @@ faner</translation>
     <message>
         <source>General</source>
         <translation type="unfinished">Generelt</translation>
+    </message>
+    <message>
+        <source>This is an old setting that still works, but might be retired in a future version of the software.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16340,6 +16392,18 @@ Kun mIBU og SMPH giver IBU for humle tilsat efter slukning af varmen (fx whirlpo
     <message>
         <source>IBUs from first wort hops (hops put in the kettle as the wort is run off, before the boil starts), as a percentage of what the same hops would give if they were added at the start of the boil.  The default of 110% reflects the commonly reported finding that first wort hopping gives about 10% more bitterness than a full-length boil addition.  This applies whichever IBU formula is selected.</source>
         <translation type="unfinished">IBU fra first wort-humle (humle, der kommes i kogekarret, mens urten løber fra, før kogningen starter) som procentdel af, hvad den samme humle ville give, hvis den blev tilsat ved kogningens start.  Standardværdien på 110% afspejler den ofte rapporterede erfaring, at first wort-humling giver ca. 10% mere bitterhed end en tilsætning med fuld kogetid.  Dette gælder uanset valgt IBU-formel.</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Kogepunkt for vand</translation>
+    </message>
+    <message>
+        <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

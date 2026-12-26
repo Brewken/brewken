@@ -2964,7 +2964,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Boiling Point</source>
-        <translation type="unfinished">Siedepunkt</translation>
+        <translation type="obsolete">Siedepunkt</translation>
     </message>
     <message>
         <source>Evaporation Rate</source>
@@ -3100,11 +3100,11 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Top Up Kettle</source>
-        <translation type="unfinished">Auffüllen Sudpfanne</translation>
+        <translation type="obsolete">Auffüllen Sudpfanne</translation>
     </message>
     <message>
         <source>Top Up Water</source>
-        <translation type="unfinished">Auffüllwasser</translation>
+        <translation type="obsolete">Auffüllwasser</translation>
     </message>
     <message>
         <source>Boil Size</source>
@@ -3641,7 +3641,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Lieferant</translation>
+        <translation type="obsolete">Lieferant</translation>
     </message>
     <message>
         <source>Viscosity</source>
@@ -5196,6 +5196,14 @@ Wenn Sie Hilfe benötigen, melden Sie bitte ein Issue unter %1</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Change Fermenter Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Kettle Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -5241,7 +5249,7 @@ Wenn Sie Hilfe benötigen, melden Sie bitte ein Issue unter %1</translation>
     </message>
     <message>
         <source>pH</source>
-        <translation type="unfinished">pH</translation>
+        <translation type="obsolete">pH</translation>
     </message>
     <message>
         <source>Sparge Temperature</source>
@@ -5278,6 +5286,10 @@ Wenn Sie Hilfe benötigen, melden Sie bitte ein Issue unter %1</translation>
     <message>
         <source>, so step validation highlighting is enabled</source>
         <translation type="unfinished">, daher ist die Hervorhebung bei der Schrittprüfung aktiviert</translation>
+    </message>
+    <message>
+        <source>Sparge pH</source>
+        <translation type="unfinished">Anschwänz pH</translation>
     </message>
 </context>
 <context>
@@ -6548,6 +6560,14 @@ Möchten Sie eine Kopie dieser Maische für dieses Rezept erstellen, damit Sie d
 %2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
 
 There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Siedepunkt von Wasser</translation>
+    </message>
+    <message>
+        <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9007,6 +9027,14 @@ Rechnen Sie mit einem Verlust von etwa %1 zwischen Gärbehälter und Abfüllung 
     <message>
         <source>IBU Range Warning</source>
         <translation type="unfinished">Warnung zum IBU-Bereich</translation>
+    </message>
+    <message>
+        <source>Fermenter Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle Top-Up Water</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12663,7 +12691,7 @@ Rechnen Sie mit einem Verlust von etwa %1 zwischen Gärbehälter und Abfüllung 
     </message>
     <message>
         <source>Boiling Point of Water</source>
-        <translation type="unfinished">Siedepunkt von Wasser</translation>
+        <translation type="obsolete">Siedepunkt von Wasser</translation>
     </message>
     <message>
         <source>Volume of mash tun</source>
@@ -12795,15 +12823,15 @@ Rechnen Sie mit einem Verlust von etwa %1 zwischen Gärbehälter und Abfüllung 
     </message>
     <message>
         <source>Default final top-up water</source>
-        <translation type="unfinished">Standard-Auffüllwasser Gärbehälter</translation>
+        <translation type="obsolete">Standard-Auffüllwasser Gärbehälter</translation>
     </message>
     <message>
         <source>Default Kettle top-up water</source>
-        <translation type="unfinished">Standard-Auffüllwasser Sudpfanne</translation>
+        <translation type="obsolete">Standard-Auffüllwasser Sudpfanne</translation>
     </message>
     <message>
         <source>The default value is 100°C (212°F), but the actual value will vary with altitude.</source>
-        <translation type="unfinished">Der Standardwert ist 100°C (212°F), der tatsächliche Wert hängt jedoch von der Höhenlage ab.</translation>
+        <translation type="obsolete">Der Standardwert ist 100°C (212°F), der tatsächliche Wert hängt jedoch von der Höhenlage ab.</translation>
     </message>
     <message>
         <source>This is equal to the vessel&apos;s Heat Capacity divided by its weight.  Typical values are • Aluminum - 0.215 c/g·C  • Copper - 0.092 c/g·C  • Iron/Steel - 0.108 c/g·C  • Plastic - 0.359 c/g·C.</source>
@@ -12843,7 +12871,7 @@ Rechnen Sie mit einem Verlust von etwa %1 zwischen Gärbehälter und Abfüllung 
     </message>
     <message>
         <source>Adjustment factor for large batch hop utilization.  This value should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.</source>
-        <translation type="unfinished">Korrekturfaktor für die Hopfenausnutzung bei großen Suden.  Dieser Wert sollte bei Suden unter 20 Gallonen 100% betragen, kann aber bei sehr großen Anlagen höher sein (200% oder mehr).</translation>
+        <translation type="obsolete">Korrekturfaktor für die Hopfenausnutzung bei großen Suden.  Dieser Wert sollte bei Suden unter 20 Gallonen 100% betragen, kann aber bei sehr großen Anlagen höher sein (200% oder mehr).</translation>
     </message>
     <message>
         <source>Kettle to Fermentor Loss</source>
@@ -13011,6 +13039,10 @@ Behälter</translation>
         <source>Aging Vessel Notes</source>
         <translation type="unfinished">Notizen Reifebehälter</translation>
     </message>
+    <message>
+        <source>How much bitterness you get from hops with this equipment, as a percentage of what the IBU formula predicts.  This should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.  You can also use it to fine-tune the calculated IBUs if you know (eg from lab measurements) that they are too high or too low for your brewery.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -13080,7 +13112,7 @@ Behälter</translation>
     </message>
     <message>
         <source>Supplier</source>
-        <translation>Lieferant</translation>
+        <translation type="vanished">Lieferant</translation>
     </message>
     <message>
         <source>Coarse/Fine Diff (%)</source>
@@ -15062,6 +15094,22 @@ Behälter</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Fermenter top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -15154,15 +15202,15 @@ Behälter</translation>
     </message>
     <message>
         <source>Sparge temp</source>
-        <translation>Anschwänztemp.</translation>
+        <translation type="vanished">Anschwänztemp.</translation>
     </message>
     <message>
         <source>Sparge temp target</source>
-        <translation>Geplante Anschwänztemp.</translation>
+        <translation type="vanished">Geplante Anschwänztemp.</translation>
     </message>
     <message>
         <source>Sparge pH</source>
-        <translation>Anschwänz pH</translation>
+        <translation type="vanished">Anschwänz pH</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -15246,11 +15294,11 @@ Behälter</translation>
     </message>
     <message>
         <source>These are old settings that still work but might be retired in a future version of the software as there are now other ways to achieve the same same result.</source>
-        <translation type="unfinished">Dies sind alte Einstellungen, die noch funktionieren, aber in einer zukünftigen Version der Software entfernt werden könnten, da es inzwischen andere Wege gibt, dasselbe Ergebnis zu erzielen.</translation>
+        <translation type="obsolete">Dies sind alte Einstellungen, die noch funktionieren, aber in einer zukünftigen Version der Software entfernt werden könnten, da es inzwischen andere Wege gibt, dasselbe Ergebnis zu erzielen.</translation>
     </message>
     <message>
         <source>It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Dies sollte besser im Anschwänzschritt selbst eingestellt werden.</translation>
+        <translation type="obsolete">Dies sollte besser im Anschwänzschritt selbst eingestellt werden.</translation>
     </message>
     <message>
         <source>It is better to set this on the Equipment (Mash Tun tab).  This value is only used if the recipe&apos;s equipment has a mash tun with no weight and specific heat set.  It is ignored if the equipment has no separate mash tun (ie the mash happens in the kettle), because the strike water is then heated in the same vessel as the mash.</source>
@@ -15282,7 +15330,7 @@ Behälter</translation>
     </message>
     <message>
         <source>Used as the target grain bed temperature for new sparge steps when adjusting the mash.  It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Wird beim Anpassen der Maische als Ziel-Treberbetttemperatur für neue Anschwänzschritte verwendet.  Dies sollte besser im Anschwänzschritt selbst eingestellt werden.</translation>
+        <translation type="obsolete">Wird beim Anpassen der Maische als Ziel-Treberbetttemperatur für neue Anschwänzschritte verwendet.  Dies sollte besser im Anschwänzschritt selbst eingestellt werden.</translation>
     </message>
     <message>
         <source>How the grain will be rinsed after the mash.  Changing this and clicking Auto-Adjust replaces any existing sparge steps.</source>
@@ -15315,6 +15363,10 @@ Behälter</translation>
     <message>
         <source>General</source>
         <translation type="unfinished">Allgemein</translation>
+    </message>
+    <message>
+        <source>This is an old setting that still works, but might be retired in a future version of the software.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16368,6 +16420,18 @@ Nur mIBU und SMPH ergeben IBU für Hopfen, der nach Kochende zugegeben wird (z. 
     <message>
         <source>IBUs from first wort hops (hops put in the kettle as the wort is run off, before the boil starts), as a percentage of what the same hops would give if they were added at the start of the boil.  The default of 110% reflects the commonly reported finding that first wort hopping gives about 10% more bitterness than a full-length boil addition.  This applies whichever IBU formula is selected.</source>
         <translation type="unfinished">IBU aus Vorderwürzehopfen (Hopfen, der beim Abläutern vor Kochbeginn in die Sudpfanne gegeben wird), als Prozentsatz dessen, was derselbe Hopfen bei Zugabe zu Kochbeginn ergeben würde.  Der Standard von 110% spiegelt die häufig berichtete Beobachtung wider, dass Vorderwürzehopfung etwa 10% mehr Bittere ergibt als eine Zugabe über die volle Kochdauer.  Dies gilt unabhängig von der gewählten IBU-Formel.</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Siedepunkt von Wasser</translation>
+    </message>
+    <message>
+        <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

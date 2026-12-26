@@ -2497,7 +2497,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Boiling Point</source>
-        <translation type="unfinished">Keemistemperatuur</translation>
+        <translation type="obsolete">Keemistemperatuur</translation>
     </message>
     <message>
         <source>Evaporation Rate</source>
@@ -2633,11 +2633,11 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Top Up Kettle</source>
-        <translation type="unfinished">Keedupoti lisavesi</translation>
+        <translation type="obsolete">Keedupoti lisavesi</translation>
     </message>
     <message>
         <source>Top Up Water</source>
-        <translation type="unfinished">Lisavesi</translation>
+        <translation type="obsolete">Lisavesi</translation>
     </message>
     <message>
         <source>Fermentor Loss</source>
@@ -2987,7 +2987,7 @@ The simplest way to fix this is usually to make &quot;%2&quot; the owner of the 
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Tarnija</translation>
+        <translation type="obsolete">Tarnija</translation>
     </message>
     <message>
         <source>Viscosity</source>
@@ -3991,6 +3991,14 @@ Kui vajate abi, looge palun teema aadressil %1</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Change Fermenter Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Kettle Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -4028,7 +4036,7 @@ Kui vajate abi, looge palun teema aadressil %1</translation>
     </message>
     <message>
         <source>pH</source>
-        <translation type="unfinished">pH</translation>
+        <translation type="obsolete">pH</translation>
     </message>
     <message>
         <source>Sparge Temperature</source>
@@ -4057,6 +4065,10 @@ Kui vajate abi, looge palun teema aadressil %1</translation>
     <message>
         <source>, so step validation highlighting is enabled</source>
         <translation type="unfinished">, seega on sammude valideerimise esiletõstmine lubatud</translation>
+    </message>
+    <message>
+        <source>Sparge pH</source>
+        <translation type="unfinished">Loputusvee pH</translation>
     </message>
 </context>
 <context>
@@ -4895,6 +4907,14 @@ Kas soovite teha sellest mäskist selle retsepti jaoks koopia, et saaksite seda 
 %2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
 
 There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Vee keemistemperatuur</translation>
+    </message>
+    <message>
+        <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7022,6 +7042,14 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <message>
         <source>IBU Range Warning</source>
         <translation type="unfinished">IBU vahemiku hoiatus</translation>
+    </message>
+    <message>
+        <source>Fermenter Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle Top-Up Water</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9626,7 +9654,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Boiling Point of Water</source>
-        <translation type="unfinished">Vee keemistemperatuur</translation>
+        <translation type="obsolete">Vee keemistemperatuur</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -9754,15 +9782,15 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Default final top-up water</source>
-        <translation type="unfinished">Vaikimisi lõplik lisavesi</translation>
+        <translation type="obsolete">Vaikimisi lõplik lisavesi</translation>
     </message>
     <message>
         <source>Default Kettle top-up water</source>
-        <translation type="unfinished">Vaikimisi keedupoti lisavesi</translation>
+        <translation type="obsolete">Vaikimisi keedupoti lisavesi</translation>
     </message>
     <message>
         <source>The default value is 100°C (212°F), but the actual value will vary with altitude.</source>
-        <translation type="unfinished">Vaikeväärtus on 100°C (212°F), kuid tegelik väärtus sõltub kõrgusest merepinnast.</translation>
+        <translation type="obsolete">Vaikeväärtus on 100°C (212°F), kuid tegelik väärtus sõltub kõrgusest merepinnast.</translation>
     </message>
     <message>
         <source>This is equal to the vessel&apos;s Heat Capacity divided by its weight.  Typical values are • Aluminum - 0.215 c/g·C  • Copper - 0.092 c/g·C  • Iron/Steel - 0.108 c/g·C  • Plastic - 0.359 c/g·C.</source>
@@ -9802,7 +9830,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Adjustment factor for large batch hop utilization.  This value should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.</source>
-        <translation type="unfinished">Humala kasutusastme parandustegur suurte partiide jaoks. Alla 20-gallonilistel partiidel peaks see olema 100%, kuid väga suurte partiide varustusel võib see olla suurem (200% või enam).</translation>
+        <translation type="obsolete">Humala kasutusastme parandustegur suurte partiide jaoks. Alla 20-gallonilistel partiidel peaks see olema 100%, kuid väga suurte partiide varustusel võib see olla suurem (200% või enam).</translation>
     </message>
     <message>
         <source>Kettle to Fermentor Loss</source>
@@ -9970,6 +9998,10 @@ vahekaardid</translation>
         <source>Aging Vessel Notes</source>
         <translation type="unfinished">Laagerdusanuma märkmed</translation>
     </message>
+    <message>
+        <source>How much bitterness you get from hops with this equipment, as a percentage of what the IBU formula predicts.  This should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.  You can also use it to fine-tune the calculated IBUs if you know (eg from lab measurements) that they are too high or too low for your brewery.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -9995,7 +10027,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Tarnija</translation>
+        <translation type="obsolete">Tarnija</translation>
     </message>
     <message>
         <source>Coarse/Fine Diff (%)</source>
@@ -11279,6 +11311,22 @@ vahekaardid</translation>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Fermenter top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>mashDesigner</name>
@@ -11303,15 +11351,15 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Sparge temp</source>
-        <translation type="unfinished">Loputusvee temp.</translation>
+        <translation type="obsolete">Loputusvee temp.</translation>
     </message>
     <message>
         <source>Sparge temp target</source>
-        <translation type="unfinished">Loputuse sihttemp.</translation>
+        <translation type="obsolete">Loputuse sihttemp.</translation>
     </message>
     <message>
         <source>Sparge pH</source>
-        <translation type="unfinished">Loputusvee pH</translation>
+        <translation type="obsolete">Loputusvee pH</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -11363,11 +11411,11 @@ vahekaardid</translation>
     </message>
     <message>
         <source>These are old settings that still work but might be retired in a future version of the software as there are now other ways to achieve the same same result.</source>
-        <translation type="unfinished">Need on vanad sätted, mis veel töötavad, kuid võidakse tarkvara mõnes tulevases versioonis eemaldada, sest sama tulemuse saab nüüd saavutada muul viisil.</translation>
+        <translation type="obsolete">Need on vanad sätted, mis veel töötavad, kuid võidakse tarkvara mõnes tulevases versioonis eemaldada, sest sama tulemuse saab nüüd saavutada muul viisil.</translation>
     </message>
     <message>
         <source>It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Parem on see määrata loputussammus endas.</translation>
+        <translation type="obsolete">Parem on see määrata loputussammus endas.</translation>
     </message>
     <message>
         <source>Sparge</source>
@@ -11395,7 +11443,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Used as the target grain bed temperature for new sparge steps when adjusting the mash.  It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Kasutatakse mäski korrigeerimisel uute loputussammude jaoks linnasekihi sihttemperatuurina. Parem on see määrata loputussammus endas.</translation>
+        <translation type="obsolete">Kasutatakse mäski korrigeerimisel uute loputussammude jaoks linnasekihi sihttemperatuurina. Parem on see määrata loputussammus endas.</translation>
     </message>
     <message>
         <source>How the grain will be rinsed after the mash.  Changing this and clicking Auto-Adjust replaces any existing sparge steps.</source>
@@ -11428,6 +11476,10 @@ vahekaardid</translation>
     <message>
         <source>General</source>
         <translation type="unfinished">Üldine</translation>
+    </message>
+    <message>
+        <source>This is an old setting that still works, but might be retired in a future version of the software.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12040,6 +12092,18 @@ Ainult mIBU ja SMPH annavad IBU-sid pärast kuumutuse lõppu lisatud humalatele 
     <message>
         <source>IBUs from first wort hops (hops put in the kettle as the wort is run off, before the boil starts), as a percentage of what the same hops would give if they were added at the start of the boil.  The default of 110% reflects the commonly reported finding that first wort hopping gives about 10% more bitterness than a full-length boil addition.  This applies whichever IBU formula is selected.</source>
         <translation type="unfinished">Esivirde humalate (humalad, mis pannakse keedupotti virde nõrutamise ajal, enne keetmise algust) IBU protsendina sellest, mida samad humalad annaksid keetmise alguses lisatuna. Vaikeväärtus 110% põhineb levinud tähelepanekul, et esivirde humaldamine annab umbes 10% rohkem kibedust kui kogu keeduaja keedetud humalad. See kehtib valitud IBU valemist sõltumata.</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Vee keemistemperatuur</translation>
+    </message>
+    <message>
+        <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

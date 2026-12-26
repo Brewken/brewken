@@ -53,6 +53,8 @@
 #include "serialization/xml/XmlErrorHandler.h"
 #include "serialization/xml/XmlCoding.h"
 #include "serialization/xml/XmlRecord.h"
+#include "serialization/xml/XmlEquipmentRecord.h"
+#include "serialization/xml/XmlStyleRecord.h"
 
 //
 // Variables and constant definitions that we need only in this file
@@ -247,7 +249,6 @@ namespace {
       {XmlRecordDefinition::FieldType::Double          , "COLOR"                         , PropertyNames::Fermentable::color_lovibond           },
       {XmlRecordDefinition::FieldType::Bool            , "ADD_AFTER_BOIL"                , BtString::NULL_STR                                   }, // No longer supported
       {XmlRecordDefinition::FieldType::String          , "ORIGIN"                        , PropertyNames::Fermentable::origin                   },
-      {XmlRecordDefinition::FieldType::String          , "SUPPLIER"                      , PropertyNames::Fermentable::supplier                 },
       {XmlRecordDefinition::FieldType::String          , "NOTES"                         , PropertyNames::Fermentable::notes                    },
       {XmlRecordDefinition::FieldType::Double          , "COARSE_FINE_DIFF"              , PropertyNames::Fermentable::coarseFineDiff_pct       },
       {XmlRecordDefinition::FieldType::Double          , "MOISTURE"                      , PropertyNames::Fermentable::moisture_pct             },
@@ -263,6 +264,15 @@ namespace {
       // ⮜⮜⮜ Following are new fields that BeerJSON adds to BeerXML, so all extension tags in BeerXML ⮞⮞⮞
       {XmlRecordDefinition::FieldType::Enum            , "GRAIN_GROUP"                   , PropertyNames::Fermentable::grainGroup               , &Fermentable::grainGroupStringMapping},
       {XmlRecordDefinition::FieldType::String          , "PRODUCER"                      , PropertyNames::Fermentable::producer                 },
+      //
+      // In standard BeerXML, the only place for who made a fermentable is SUPPLIER, which is
+      // what we used it for in our own default content.  So we write producer in both places, but only read SUPPLIER if
+      // there's no PRODUCER.  This relies on SUPPLIER being after PRODUCER in this list, because
+      // NamedParameterBundle::insert keeps the first value it's given.
+      //
+      // Note that who you bought something from is a different thing, which we store as StockPurchase::supplier.
+      //
+      {XmlRecordDefinition::FieldType::String          , "SUPPLIER"                      , PropertyNames::Fermentable::producer                 },
       {XmlRecordDefinition::FieldType::String          , "PRODUCT_ID"                    , PropertyNames::Fermentable::productId                },
       {XmlRecordDefinition::FieldType::Double          , "COARSE_GRIND_YIELD"            , PropertyNames::Fermentable::coarseGrindYield_pct     },
       {XmlRecordDefinition::FieldType::Double          , "POTENTIAL_YIELD"               , PropertyNames::Fermentable::potentialYield_sg        },
@@ -510,7 +520,7 @@ namespace {
    template<> XmlRecordDefinition const BEER_XML_RECORD_DEFN<Style> {
       std::in_place_type_t<Style>{},
       "STYLE",            // XML record name
-      XmlRecordDefinition::create<XmlNamedEntityRecord<Style>>,
+      XmlRecordDefinition::create<XmlStyleRecord>,
       {
          // Type                                            XPath                 Q_PROPERTY                               Value Decoder
          {XmlRecordDefinition::FieldType::String          , "NAME"              , PropertyNames::NamedEntity::name       },
@@ -529,7 +539,8 @@ namespace {
          //    write-only.
          //  - For IBU and color, we write 0.  This is not a meaningful color, and, for IBU, an unset minimum is shown
          //    the same way as 0 (see MainWindow).  Also, older versions of Brewtarget wrote 0 for both ends of these
-         //    ranges when they were not set.  So, on reading, we treat 0 as "not set".
+         //    ranges when they were not set.  So, on reading, we treat 0 as "not set" -- except for a minimum of 0 when
+         //    the maximum is set, which is dealt with in XmlStyleRecord.
          //
          {XmlRecordDefinition::FieldType::Double          , "OG_MIN"            , PropertyNames::Style::ogMin            , {}, Serialization::NullSentinel{1.0, Serialization::NullSentinel::Mode::WriteOnly}},
          {XmlRecordDefinition::FieldType::Double          , "OG_MAX"            , PropertyNames::Style::ogMax            , {}, Serialization::NullSentinel{1.0, Serialization::NullSentinel::Mode::WriteOnly}},
@@ -636,8 +647,10 @@ namespace {
          {XmlRecordDefinition::FieldType::ListOfRecords   , "MASH_STEPS/MASH_STEP", PropertyNames::StepOwnerBase::steps           , &BEER_XML_RECORD_DEFN<MashStep>, Serialization::emptyList()},
          {XmlRecordDefinition::FieldType::String          , "NOTES"               , PropertyNames::Mash::notes                    },
          {XmlRecordDefinition::FieldType::Double          , "TUN_TEMP"            , PropertyNames::Mash::initialTunTemp_c         },
-         {XmlRecordDefinition::FieldType::Double          , "SPARGE_TEMP"         , PropertyNames::Mash::spargeTemp_c             },
-         {XmlRecordDefinition::FieldType::Double          , "PH"                  , PropertyNames::Mash::ph                       },
+         // We write these next two from the first sparge step, but we ignore them on reading -- see comments in
+         // model/Mash.h and XmlMashRecord.h
+         {XmlRecordDefinition::FieldType::Double          , "SPARGE_TEMP"         , PropertyNames::Mash::firstSpargeTemp_c        },
+         {XmlRecordDefinition::FieldType::Double          , "PH"                  , PropertyNames::Mash::firstSpargePh            },
          // TUN_WEIGHT and TUN_SPECIFIC_HEAT are handled in XmlMashRecord and XmlRecipeRecord, as we hold these
          // figures on Equipment rather than Mash.  EQUIP_ADJUST is ignored (as in BeerJSON) -- see comment on
          // Recipe::mashTunHeatCapacity_kcalC.
@@ -769,7 +782,7 @@ namespace {
    template<> XmlRecordDefinition const BEER_XML_RECORD_DEFN<Equipment> {
       std::in_place_type_t<Equipment>{},
       "EQUIPMENT",            // XML record name
-      XmlRecordDefinition::create<XmlNamedEntityRecord<Equipment>>,
+      XmlRecordDefinition::create<XmlEquipmentRecord>,
       {
          // Type                                            XPath                             Q_PROPERTY                                             Value Decoder
          {XmlRecordDefinition::FieldType::String          , "NAME"                          , PropertyNames::NamedEntity::name                     },
@@ -780,11 +793,11 @@ namespace {
          {XmlRecordDefinition::FieldType::Double          , "TUN_VOLUME"                    , PropertyNames::Equipment::mashTunVolume_l            },
          {XmlRecordDefinition::FieldType::Double          , "TUN_WEIGHT"                    , PropertyNames::Equipment::mashTunWeight_kg           },
          {XmlRecordDefinition::FieldType::Double          , "TUN_SPECIFIC_HEAT"             , PropertyNames::Equipment::mashTunSpecificHeat_calGC  },
-         {XmlRecordDefinition::FieldType::Double          , "TOP_UP_WATER"                  , PropertyNames::Equipment::topUpWater_l               },
+         {XmlRecordDefinition::FieldType::Double          , "TOP_UP_WATER"                  , BtString::NULL_STR                                   }, // See Recipe below
          {XmlRecordDefinition::FieldType::Double          , "TRUB_CHILLER_LOSS"             , PropertyNames::Equipment::kettleTrubChillerLoss_l    },
          {XmlRecordDefinition::FieldType::Double          , "EVAP_RATE"                     , PropertyNames::Equipment::evapRate_pctHr             },
          {XmlRecordDefinition::FieldType::Double          , "LAUTER_DEADSPACE"              , PropertyNames::Equipment::lauterTunDeadspaceLoss_l   },
-         {XmlRecordDefinition::FieldType::Double          , "TOP_UP_KETTLE"                 , PropertyNames::Equipment::topUpKettle_l              },
+         {XmlRecordDefinition::FieldType::Double          , "TOP_UP_KETTLE"                 , BtString::NULL_STR                                   }, // See Recipe below
          {XmlRecordDefinition::FieldType::Double          , "HOP_UTILIZATION"               , PropertyNames::Equipment::hopUtilization_pct         },
          // See comment in model/Equipment.h for why NOTES maps to brewKettleNotes
          {XmlRecordDefinition::FieldType::String          , "NOTES"                         , PropertyNames::Equipment::kettleNotes                },
@@ -798,7 +811,9 @@ namespace {
          {XmlRecordDefinition::FieldType::String          , "DISPLAY_TOP_UP_KETTLE"         , BtString::NULL_STR                                   }, // Extension tag
          {XmlRecordDefinition::FieldType::Double          , "REAL_EVAP_RATE"                , PropertyNames::Equipment::kettleEvaporationPerHour_l }, // ‡
          {XmlRecordDefinition::FieldType::Double          , "ABSORPTION"                    , PropertyNames::Equipment::grainAbsorption_LKg        }, // ‡
-         {XmlRecordDefinition::FieldType::Double          , "BOILING_POINT"                 , PropertyNames::Equipment::boilingPoint_c             }, // ‡
+         // Older versions of Brewken/Brewtarget wrote BOILING_POINT.  Now that this is a setting (see
+         // PhysicalConstants::boilingPointOfWater_c), we no longer write it, and we ignore it on reading.
+         {XmlRecordDefinition::FieldType::Double          , "BOILING_POINT"                 , BtString::NULL_STR                                   }, // ‡
          {XmlRecordDefinition::FieldType::Double          , "KETTLEINTERNALDIAMETER_CM"     , PropertyNames::Equipment::kettleInternalDiameter_cm  }, // ‡
          {XmlRecordDefinition::FieldType::Double          , "KETTLEOPENINGDIAMETER_CM"      , PropertyNames::Equipment::kettleOpeningDiameter_cm   }, // ‡
          // ⮜⮜⮜ Following are new fields that BeerJSON adds to BeerXML, so all extension tags in BeerXML ⮞⮞⮞
@@ -1126,6 +1141,9 @@ namespace {
          {XmlRecordDefinition::FieldType::Enum            , "TYPE"                    , PropertyNames::Recipe::type              , &BEER_XML_RECIPE_STEP_TYPE_MAPPER},
          {XmlRecordDefinition::FieldType::Record          , "STYLE"                   , PropertyNames::Recipe::style             , &BEER_XML_RECORD_DEFN<Style>},
          {XmlRecordDefinition::FieldType::Record          , "EQUIPMENT"               , PropertyNames::Recipe::equipment         , &BEER_XML_RECORD_DEFN<Equipment>},
+         // We store the next two on Recipe rather than Equipment -- see comments in model/Recipe.h
+         {XmlRecordDefinition::FieldType::Double          , "EQUIPMENT/TOP_UP_KETTLE" , PropertyNames::Recipe::topUpKettle_l     },
+         {XmlRecordDefinition::FieldType::Double          , "EQUIPMENT/TOP_UP_WATER"  , PropertyNames::Recipe::topUpFv_l         },
          {XmlRecordDefinition::FieldType::String          , "BREWER"                  , PropertyNames::Recipe::brewer            , {}, Serialization::emptyString()},
          {XmlRecordDefinition::FieldType::String          , "ASST_BREWER"             , PropertyNames::Recipe::assistantBrewer        },
          {XmlRecordDefinition::FieldType::Double          , "BATCH_SIZE"              , PropertyNames::Recipe::batchSize_l       },
