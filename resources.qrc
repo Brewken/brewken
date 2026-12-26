@@ -38,6 +38,9 @@
       <file alias="images/backup.png"                >images/backup.png</file>
       <file alias="images/BrewkenLogo.png"           >images/BrewkenLogo.png</file>
       <file alias="images/BrewkenLogo.svg"           >images/BrewkenLogo.svg</file>
+      <!-- images/title.svg is the logo on brew day printouts.  The code is shared with Brewtarget, so we use the same alias as
+           there, but for our own logo. -->
+      <file alias="images/title.svg"                 >images/BrewkenLogo.svg</file>
       <file alias="images/brewken.svg"               >images/brewken.svg</file>
       <file alias="images/bubbles.svg"               >images/bubbles.svg</file>
       <file alias="images/cancel.svg"                >images/cancel.svg</file>

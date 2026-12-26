@@ -94,6 +94,36 @@ Right-click to choose units.</source>
     </message>
 </context>
 <context>
+    <name>BeerXmlRepairer</name>
+    <message>
+        <source>line %1, %2: %3</source>
+        <extracomment>%1 is a line number. %2 and %3 are the names of XML tags.</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>line %1, %2 “%3”: %4</source>
+        <extracomment>%1 is a line number. %2 and %4 are the names of XML tags. %3 is, eg, the name of a hop.</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some values in the file do not look right, so have been changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some values in the file are not valid, so have been ignored</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unnamed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 packet(s)</source>
+        <extracomment>Eg &quot;1 → 1 packet(s)&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Boil</name>
     <message>
         <source>Boil</source>
@@ -2713,6 +2743,29 @@ Click &apos;OK&apos; to terminate %2 so you can upgrade to a newer version.
         <source>PostgreSQL</source>
         <translation type="unfinished">PostgreSQL</translation>
     </message>
+    <message>
+        <source>%1 was unable to save something to its database.  This means that what you see on the screen might not match what is stored in the database, and any further changes you make might not be saved.
+
+Please:
+   1. Close %1
+   2. Fix the problem with the database (eg the disk might be full, or the database server might not be reachable)
+   3. Restart %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Database Failure</source>
+        <translation type="unfinished">Сбой базы данных</translation>
+    </message>
+    <message>
+        <source>Log file may contain more details.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Connected to database &quot;%1&quot; OK, but user &quot;%2&quot; does not have permission to create tables in it.
+
+The simplest way to fix this is usually to make &quot;%2&quot; the owner of the database.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DefaultContentLoader</name>
@@ -2896,7 +2949,7 @@ Click &apos;OK&apos; to terminate %2 so you can upgrade to a newer version.
     </message>
     <message>
         <source>Boiling Point</source>
-        <translation type="unfinished">Температура кипения</translation>
+        <translation type="obsolete">Температура кипения</translation>
     </message>
     <message>
         <source>Evaporation Rate</source>
@@ -3032,11 +3085,11 @@ Click &apos;OK&apos; to terminate %2 so you can upgrade to a newer version.
     </message>
     <message>
         <source>Top Up Kettle</source>
-        <translation type="unfinished">Доливка в котёл</translation>
+        <translation type="obsolete">Доливка в котёл</translation>
     </message>
     <message>
         <source>Top Up Water</source>
-        <translation type="unfinished">Доливка воды</translation>
+        <translation type="obsolete">Доливка воды</translation>
     </message>
     <message>
         <source>Boil Size</source>
@@ -3566,7 +3619,7 @@ Click &apos;OK&apos; to terminate %2 so you can upgrade to a newer version.
     </message>
     <message>
         <source>Supplier</source>
-        <translation type="unfinished">Поставщик</translation>
+        <translation type="obsolete">Поставщик</translation>
     </message>
     <message>
         <source>Viscosity</source>
@@ -5079,6 +5132,14 @@ If you need help, please open an issue at %1</source>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
     </message>
+    <message>
+        <source>Change Fermenter Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Kettle Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -5116,7 +5177,7 @@ If you need help, please open an issue at %1</source>
     </message>
     <message>
         <source>pH</source>
-        <translation type="unfinished">pH</translation>
+        <translation type="obsolete">pH</translation>
     </message>
     <message>
         <source>Sparge Temperature</source>
@@ -5153,6 +5214,10 @@ If you need help, please open an issue at %1</source>
     <message>
         <source>, so step validation highlighting is enabled</source>
         <translation type="unfinished">, поэтому подсветка проверки этапов включена</translation>
+    </message>
+    <message>
+        <source>Sparge pH</source>
+        <translation type="unfinished">pH промывки</translation>
     </message>
 </context>
 <context>
@@ -6339,7 +6404,7 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     </message>
     <message>
         <source>Saving the options without testing the connection can cause %1 to not restart.  Your changes have been discarded, which is likely really, really crappy UX.  Please open a bug explaining exactly how you got to this message.</source>
-        <translation type="unfinished">Сохранение параметров без проверки подключения может помешать перезапуску %1.  Ваши изменения отменены, что, вероятно, очень и очень неудобно.  Пожалуйста, сообщите об ошибке и опишите, как именно вы получили это сообщение.</translation>
+        <translation type="obsolete">Сохранение параметров без проверки подключения может помешать перезапуску %1.  Ваши изменения отменены, что, вероятно, очень и очень неудобно.  Пожалуйста, сообщите об ошибке и опишите, как именно вы получили это сообщение.</translation>
     </message>
     <message>
         <source>Would you like %1 to transfer your data to the new database? NOTE: If you&apos;ve already loaded the data, say No</source>
@@ -6359,7 +6424,7 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     </message>
     <message>
         <source>Data transfer failed.  See log file for more details.</source>
-        <translation type="unfinished">Не удалось перенести данные.  Подробности смотрите в файле журнала.</translation>
+        <translation type="obsolete">Не удалось перенести данные.  Подробности смотрите в файле журнала.</translation>
     </message>
     <message>
         <source>Default</source>
@@ -6392,6 +6457,28 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     <message>
         <source>Sets the number of decimal places for all measurements</source>
         <translation type="unfinished">Задаёт число знаков после запятой для всех измерений</translation>
+    </message>
+    <message>
+        <source>Please test the database connection before saving, or click Cancel to discard your changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Data transfer failed.
+
+%1
+
+%2 will carry on using your current database, and your settings have not been changed.  You can either fix the problem and try again, or click Cancel.
+
+There may be more details in the log file, in %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Точка кипения воды</translation>
+    </message>
+    <message>
+        <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8116,6 +8203,34 @@ Program will now exit.</source>
         <source>vols|volume|volumes</source>
         <translation type="unfinished">объём|объёма|объёмов|объем|объема|объемов</translation>
     </message>
+    <message>
+        <source>Could not open file %1 for reading: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is not a BeerXML file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>and %n more error(s) (see log file)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>There is already a database in %1.
+
+If you want to use the data that is already there, try again and say No to transferring your data.  Otherwise, please move or rename that file first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Database &quot;%1&quot; already contains %2 tables (perhaps from an earlier attempt to transfer your data).
+
+If you want to use the data that is already there, try again and say No to transferring your data.  Otherwise, please use an empty database.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -8828,6 +8943,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>IBU Range Warning</source>
         <translation type="unfinished">Предупреждение о диапазоне IBU</translation>
+    </message>
+    <message>
+        <source>Fermenter Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle Top-Up Water</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12494,7 +12617,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Boiling Point of Water</source>
-        <translation type="unfinished">Точка кипения воды</translation>
+        <translation type="obsolete">Точка кипения воды</translation>
     </message>
     <message>
         <source>Volume of mash tun</source>
@@ -12626,15 +12749,15 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Default final top-up water</source>
-        <translation type="unfinished">Доливка воды в конце по умолчанию</translation>
+        <translation type="obsolete">Доливка воды в конце по умолчанию</translation>
     </message>
     <message>
         <source>Default Kettle top-up water</source>
-        <translation type="unfinished">Доливка воды в котёл по умолчанию</translation>
+        <translation type="obsolete">Доливка воды в котёл по умолчанию</translation>
     </message>
     <message>
         <source>The default value is 100°C (212°F), but the actual value will vary with altitude.</source>
-        <translation type="unfinished">Значение по умолчанию — 100°C (212°F), но фактическое значение зависит от высоты над уровнем моря.</translation>
+        <translation type="obsolete">Значение по умолчанию — 100°C (212°F), но фактическое значение зависит от высоты над уровнем моря.</translation>
     </message>
     <message>
         <source>This is equal to the vessel&apos;s Heat Capacity divided by its weight.  Typical values are • Aluminum - 0.215 c/g·C  • Copper - 0.092 c/g·C  • Iron/Steel - 0.108 c/g·C  • Plastic - 0.359 c/g·C.</source>
@@ -12674,7 +12797,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Adjustment factor for large batch hop utilization.  This value should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.</source>
-        <translation type="unfinished">Поправочный коэффициент использования хмеля для больших партий.  Для партий менее 20 галлонов должен быть 100%, но для оборудования для очень больших партий может быть выше (200% и более).</translation>
+        <translation type="obsolete">Поправочный коэффициент использования хмеля для больших партий.  Для партий менее 20 галлонов должен быть 100%, но для оборудования для очень больших партий может быть выше (200% и более).</translation>
     </message>
     <message>
         <source>Kettle to Fermentor Loss</source>
@@ -12842,6 +12965,10 @@ Tabs</source>
         <source>Aging Vessel Notes</source>
         <translation type="unfinished">Примечания к ёмкости для созревания</translation>
     </message>
+    <message>
+        <source>How much bitterness you get from hops with this equipment, as a percentage of what the IBU formula predicts.  This should be 100% for batches less than 20 gallons, but may be higher (200% or more) for very large batch equipment.  You can also use it to fine-tune the calculated IBUs if you know (eg from lab measurements) that they are too high or too low for your brewery.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentableEditor</name>
@@ -12911,7 +13038,7 @@ Tabs</source>
     </message>
     <message>
         <source>Supplier</source>
-        <translation>Поставщик</translation>
+        <translation type="vanished">Поставщик</translation>
     </message>
     <message>
         <source>Coarse/Fine Diff (%)</source>
@@ -14119,7 +14246,7 @@ Tabs</source>
     </message>
     <message>
         <source>Target batch size</source>
-        <translation>Планируемый объем готовой партии</translation>
+        <translation type="vanished">Планируемый объем готовой партии</translation>
     </message>
     <message>
         <source>Target Batch Size</source>
@@ -14727,7 +14854,7 @@ Tabs</source>
     </message>
     <message>
         <source>Calculated final volume into the primary</source>
-        <translation type="unfinished">Расчётный конечный объём на первичном брожении</translation>
+        <translation type="obsolete">Расчётный конечный объём на первичном брожении</translation>
     </message>
     <message>
         <source>Pre-Boil Volume</source>
@@ -14767,11 +14894,11 @@ Tabs</source>
     </message>
     <message>
         <source>Packaged</source>
-        <translation type="unfinished">После розлива</translation>
+        <translation type="obsolete">После розлива</translation>
     </message>
     <message>
         <source>Beer you can expect to package (bottle or keg): the target batch size, less what is left in the fermenter (including with dry hops) and in any aging or packaging vessel</source>
-        <translation type="unfinished">Сколько пива можно ожидать при розливе (в бутылки или кеги): целевой размер партии за вычетом остатка в ферментере (в том числе с сухим хмелем) и в ёмкостях для созревания и розлива</translation>
+        <translation type="obsolete">Сколько пива можно ожидать при розливе (в бутылки или кеги): целевой размер партии за вычетом остатка в ферментере (в том числе с сухим хмелем) и в ёмкостях для созревания и розлива</translation>
     </message>
     <message>
         <source>Target pre-boil volume (which follows the target batch size) - See Boil tab below</source>
@@ -14824,6 +14951,42 @@ Tabs</source>
     <message>
         <source>IBU</source>
         <translation type="unfinished">IBU</translation>
+    </message>
+    <message>
+        <source>Fermenter top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Kettle top-up water</source>
+        <translation type="unfinished">Доливка воды в котёл</translation>
+    </message>
+    <message>
+        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Into fermenter:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The volume you want in the fermenter.  OG, IBU and color are worked out from this</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The volume the recipe would actually put in the fermenter, given its mash water, top-up water, boil-off and kettle losses.  If this is not close to the target, adjust the mash or top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The beer you can expect to package: the target volume, less what is left in the fermenter (including with dry hops) and in any aging or packaging vessel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Into bottles/kegs:</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14917,15 +15080,15 @@ Tabs</source>
     </message>
     <message>
         <source>Sparge temp</source>
-        <translation>Температура промывки</translation>
+        <translation type="vanished">Температура промывки</translation>
     </message>
     <message>
         <source>Sparge temp target</source>
-        <translation>Нужная температура промывки</translation>
+        <translation type="vanished">Нужная температура промывки</translation>
     </message>
     <message>
         <source>Sparge pH</source>
-        <translation>pH промывки</translation>
+        <translation type="vanished">pH промывки</translation>
     </message>
     <message>
         <source>Notes</source>
@@ -15009,11 +15172,11 @@ Tabs</source>
     </message>
     <message>
         <source>These are old settings that still work but might be retired in a future version of the software as there are now other ways to achieve the same same result.</source>
-        <translation type="unfinished">Это старые настройки, которые всё ещё работают, но могут быть удалены в будущей версии программы, так как теперь есть другие способы добиться того же результата.</translation>
+        <translation type="obsolete">Это старые настройки, которые всё ещё работают, но могут быть удалены в будущей версии программы, так как теперь есть другие способы добиться того же результата.</translation>
     </message>
     <message>
         <source>It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Лучше задать это на самом этапе промывки.</translation>
+        <translation type="obsolete">Лучше задать это на самом этапе промывки.</translation>
     </message>
     <message>
         <source>It is better to set this on the Equipment (Mash Tun tab).  This value is only used if the recipe&apos;s equipment has a mash tun with no weight and specific heat set.  It is ignored if the equipment has no separate mash tun (ie the mash happens in the kettle), because the strike water is then heated in the same vessel as the mash.</source>
@@ -15045,7 +15208,7 @@ Tabs</source>
     </message>
     <message>
         <source>Used as the target grain bed temperature for new sparge steps when adjusting the mash.  It is better to set this on the sparge step itself.</source>
-        <translation type="unfinished">Используется как целевая температура зернового слоя для новых этапов промывки при подборе затирания.  Лучше задать это на самом этапе промывки.</translation>
+        <translation type="obsolete">Используется как целевая температура зернового слоя для новых этапов промывки при подборе затирания.  Лучше задать это на самом этапе промывки.</translation>
     </message>
     <message>
         <source>How the grain will be rinsed after the mash.  Changing this and clicking Auto-Adjust replaces any existing sparge steps.</source>
@@ -15078,6 +15241,10 @@ Tabs</source>
     <message>
         <source>General</source>
         <translation type="unfinished">Общее</translation>
+    </message>
+    <message>
+        <source>This is an old setting that still works, but might be retired in a future version of the software.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16131,6 +16298,18 @@ Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using
     <message>
         <source>IBUs from first wort hops (hops put in the kettle as the wort is run off, before the boil starts), as a percentage of what the same hops would give if they were added at the start of the boil.  The default of 110% reflects the commonly reported finding that first wort hopping gives about 10% more bitterness than a full-length boil addition.  This applies whichever IBU formula is selected.</source>
         <translation type="unfinished">IBU от хмеля в первое сусло (хмель, добавляемый в котёл во время слива сусла, до начала кипячения) в процентах от того, что дал бы тот же хмель, добавленный в начале кипячения.  Значение по умолчанию 110% отражает распространённое наблюдение, что охмеление первого сусла даёт примерно на 10% больше горечи, чем добавление на всё время кипячения.  Применяется при любой выбранной формуле IBU.</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boiling Point of Water</source>
+        <translation type="unfinished">Точка кипения воды</translation>
+    </message>
+    <message>
+        <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
