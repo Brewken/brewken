@@ -2768,11 +2768,11 @@ Feu clic a «D&apos;acord» per tancar %2 i poder actualitzar a una versió més
     </message>
     <message>
         <source>No Database</source>
-        <translation type="unfinished">Sense base de dades</translation>
+        <translation type="obsolete">Sense base de dades</translation>
     </message>
     <message>
         <source>SQLite</source>
-        <translation type="unfinished">SQLite</translation>
+        <translation type="obsolete">SQLite</translation>
     </message>
     <message>
         <source>Cannot create new DB schema in file &apos;%1&apos;.  File already exists!</source>
@@ -2780,7 +2780,7 @@ Feu clic a «D&apos;acord» per tancar %2 i poder actualitzar a una versió més
     </message>
     <message>
         <source>PostgreSQL</source>
-        <translation type="unfinished">PostgreSQL</translation>
+        <translation type="obsolete">PostgreSQL</translation>
     </message>
     <message>
         <source>%1 was unable to save something to its database.  This means that what you see on the screen might not match what is stored in the database, and any further changes you make might not be saved.
@@ -6668,6 +6668,10 @@ There may be more details in the log file, in %3</source>
     <message>
         <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Database</source>
+        <translation type="unfinished">Sense base de dades</translation>
     </message>
 </context>
 <context>
@@ -11780,7 +11784,7 @@ Compteu que es perdran aproximadament %1 entre el fermentador i l&apos;envasamen
     </message>
     <message>
         <source>Wheat</source>
-        <translation type="obsolete">Blat</translation>
+        <translation type="unfinished">Blat</translation>
     </message>
     <message>
         <source>Wine</source>
@@ -16562,15 +16566,15 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Deleting a recipe</source>
-        <translation type="unfinished">En suprimir una recepta</translation>
+        <translation type="obsolete">En suprimir una recepta</translation>
     </message>
     <message>
         <source>Deletes all the snapshots too</source>
-        <translation type="unfinished">Suprimeix també totes les instantànies</translation>
+        <translation type="obsolete">Suprimeix també totes les instantànies</translation>
     </message>
     <message>
         <source>Deletes only the recipe</source>
-        <translation type="unfinished">Suprimeix només la recepta</translation>
+        <translation type="obsolete">Suprimeix només la recepta</translation>
     </message>
     <message>
         <source>&lt;qt&gt;

@@ -2714,11 +2714,11 @@ Klik &apos;OK&apos;for at afslutte %2 så du kan opgradere til en nyere version.
     </message>
     <message>
         <source>No Database</source>
-        <translation type="unfinished">Ingen database</translation>
+        <translation type="obsolete">Ingen database</translation>
     </message>
     <message>
         <source>SQLite</source>
-        <translation type="unfinished">SQLite</translation>
+        <translation type="obsolete">SQLite</translation>
     </message>
     <message>
         <source>Cannot create new DB schema in file &apos;%1&apos;.  File already exists!</source>
@@ -2726,7 +2726,7 @@ Klik &apos;OK&apos;for at afslutte %2 så du kan opgradere til en nyere version.
     </message>
     <message>
         <source>PostgreSQL</source>
-        <translation type="unfinished">PostgreSQL</translation>
+        <translation type="obsolete">PostgreSQL</translation>
     </message>
     <message>
         <source>%1 was unable to save something to its database.  This means that what you see on the screen might not match what is stored in the database, and any further changes you make might not be saved.
@@ -6453,6 +6453,10 @@ There may be more details in the log file, in %3</source>
     <message>
         <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Database</source>
+        <translation type="unfinished">Ingen database</translation>
     </message>
 </context>
 <context>
@@ -11973,6 +11977,10 @@ Regn med at tabe ca. %1 mellem gæringsbeholder og aftapning (det, der bliver ti
         <source>%1 (%2 = %3)</source>
         <translation type="unfinished">%1 (%2 = %3)</translation>
     </message>
+    <message>
+        <source>Wheat</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>YeastEditor</name>
@@ -16324,15 +16332,15 @@ faner</translation>
     </message>
     <message>
         <source>Deleting a recipe</source>
-        <translation>Slette en opskrift</translation>
+        <translation type="vanished">Slette en opskrift</translation>
     </message>
     <message>
         <source>Deletes all the snapshots too</source>
-        <translation>Sletter også alle snapshots</translation>
+        <translation type="vanished">Sletter også alle snapshots</translation>
     </message>
     <message>
         <source>Deletes only the recipe</source>
-        <translation>Sletter kun opskriften</translation>
+        <translation type="vanished">Sletter kun opskriften</translation>
     </message>
     <message>
         <source>Always show snapshots</source>

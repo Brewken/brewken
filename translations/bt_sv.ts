@@ -2796,11 +2796,11 @@ Klicka på OK för att avsluta %2 så att du kan uppgradera till en nyare versio
     </message>
     <message>
         <source>No Database</source>
-        <translation>Ingen databas</translation>
+        <translation type="vanished">Ingen databas</translation>
     </message>
     <message>
         <source>SQLite</source>
-        <translation>SQLite</translation>
+        <translation type="vanished">SQLite</translation>
     </message>
     <message>
         <source>Cannot create new DB schema in file &apos;%1&apos;.  File already exists!</source>
@@ -2808,7 +2808,7 @@ Klicka på OK för att avsluta %2 så att du kan uppgradera till en nyare versio
     </message>
     <message>
         <source>PostgreSQL</source>
-        <translation>PostgreSQL</translation>
+        <translation type="vanished">PostgreSQL</translation>
     </message>
     <message>
         <source>%1 was unable to save something to its database.  This means that what you see on the screen might not match what is stored in the database, and any further changes you make might not be saved.
@@ -6752,6 +6752,10 @@ There may be more details in the log file, in %3</source>
     <message>
         <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Database</source>
+        <translation type="unfinished">Ingen databas</translation>
     </message>
 </context>
 <context>
@@ -11741,7 +11745,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Wheat</source>
-        <translation type="obsolete">Vete</translation>
+        <translation type="unfinished">Vete</translation>
     </message>
     <message>
         <source>Wine</source>
@@ -16471,15 +16475,15 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Deleting a recipe</source>
-        <translation>När du tar bort ett recept</translation>
+        <translation type="vanished">När du tar bort ett recept</translation>
     </message>
     <message>
         <source>Deletes all the snapshots too</source>
-        <translation>Ta även bort alla ögonblicksbilder</translation>
+        <translation type="vanished">Ta även bort alla ögonblicksbilder</translation>
     </message>
     <message>
         <source>Deletes only the recipe</source>
-        <translation>Ta bara bort receptet</translation>
+        <translation type="vanished">Ta bara bort receptet</translation>
     </message>
     <message>
         <source>&lt;qt&gt;
