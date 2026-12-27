@@ -5141,28 +5141,28 @@ If you need help, please open an issue at %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>The volume the recipe would actually put in the fermenter, given its mash water, top-up water, boil-off and kettle losses.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The calculated volume is less than the target, so you would get less wort than the recipe expects.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The calculated volume is more than the target, so you would get more wort than the recipe expects.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>To fix this, check the pre-boil volume, the top-up water and the mash water.  (Auto-Adjust in the mash editor sets the mash water to give the pre-boil volume.)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>To fix this, check the pre-boil volume and the top-up water.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Calculated</source>
         <translation type="unfinished">Расчётное</translation>
+    </message>
+    <message>
+        <source>Calculated volume into fermenter: from mash water, top-up water, boil-off and kettle losses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>⚠ Less than the stated target for the recipe.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>⚠ More than the stated target for the recipe.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Check pre-boil volume, top-up water and mash water.  (Auto-Adjust in Mash Editor sets mash water to give pre-boil volume.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Check pre-boil volume and top-up water.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8253,6 +8253,10 @@ If you want to use the data that is already there, try again and say No to trans
         <source>Database &quot;%1&quot; already contains %2 tables (perhaps from an earlier attempt to transfer your data).
 
 If you want to use the data that is already there, try again and say No to transferring your data.  Otherwise, please use an empty database.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The value %1 for &quot;%2&quot; in %3 cannot be read in.  It should be a whole number between %4 and %5.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14997,15 +15001,20 @@ Tabs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>The volume you want in the fermenter.  OG, IBU and color are worked out from this</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>The beer you can expect to package: the target volume, less what is left in the fermenter (including with dry hops) and in any aging or packaging vessel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Into bottles/kegs:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume you want in the fermenter.  OG, IBU and color are worked out from this</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much beer you can expect to package.
+(Target volume minus what&apos;s left in the fermenter and in any aging/packaging vessels.)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
