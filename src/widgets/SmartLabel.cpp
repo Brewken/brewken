@@ -25,10 +25,10 @@
 #include <QVector>
 
 #include "Logging.h"
+#include "config/PersistentSettings.h"
 #include "measurement/Measurement.h"
 #include "model/Style.h"
 #include "model/Recipe.h"
-#include "PersistentSettings.h"
 #include "utils/OptionalHelpers.h"
 #include "widgets/SmartField.h"
 #include "widgets/UnitAndScalePopUpMenu.h"
