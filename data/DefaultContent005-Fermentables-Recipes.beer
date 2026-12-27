@@ -19866,7 +19866,7 @@
       },
       {
         "name": "Blanche",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Brewferm",
         "folder_path": "Brewferm",
         "product_id": "Y015",
@@ -19985,7 +19985,7 @@
       },
       {
         "name": "Andechs Weizen",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "BSI",
         "folder_path": "BSI",
         "form": "liquid",
@@ -21209,7 +21209,7 @@
       },
       {
         "name": "Witty Pretty",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Crescat Labs",
         "folder_path": "Crescat Labs",
         "product_id": "CL012",
@@ -21679,7 +21679,7 @@
       },
       {
         "name": "Belgian White",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "East Coast Yeast",
         "folder_path": "East Coast Yeast",
         "product_id": "ECY11",
@@ -22330,7 +22330,7 @@
       },
       {
         "name": "Classic Witbier",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Escarpment Labs",
         "folder_path": "Escarpment Labs",
         "form": "liquid",
@@ -22541,7 +22541,7 @@
       },
       {
         "name": "Fruity Witbier",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Escarpment Labs",
         "folder_path": "Escarpment Labs",
         "form": "liquid",
@@ -23040,7 +23040,7 @@
       },
       {
         "name": "Uberweizen",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Escarpment Labs",
         "folder_path": "Escarpment Labs",
         "form": "liquid",
@@ -23127,7 +23127,7 @@
       },
       {
         "name": "Weizen I",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Escarpment Labs",
         "folder_path": "Escarpment Labs",
         "form": "liquid",
@@ -23156,7 +23156,7 @@
       },
       {
         "name": "Weizen II",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Escarpment Labs",
         "folder_path": "Escarpment Labs",
         "form": "liquid",
@@ -23628,7 +23628,7 @@
       },
       {
         "name": "Bavarian Hefe",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "GigaYeast",
         "folder_path": "GigaYeast",
         "product_id": "GY017",
@@ -23688,7 +23688,7 @@
       },
       {
         "name": "Belgian Wit",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "GigaYeast",
         "folder_path": "GigaYeast",
         "product_id": "GY028",
@@ -23958,7 +23958,7 @@
       },
       {
         "name": "Portland Hefe",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "GigaYeast",
         "folder_path": "GigaYeast",
         "product_id": "GY020",
@@ -24888,7 +24888,7 @@
       },
       {
         "name": "Stefon",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Imperial Yeast",
         "folder_path": "Imperial Yeast",
         "product_id": "G01",
@@ -25008,7 +25008,7 @@
       },
       {
         "name": "Whiteout",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Imperial Yeast",
         "folder_path": "Imperial Yeast",
         "product_id": "B44",
@@ -25098,7 +25098,7 @@
       },
       {
         "name": "American Weizen",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Inland Island Yeast",
         "folder_path": "Inland Island Yeast",
         "product_id": "INIS-055",
@@ -25158,7 +25158,7 @@
       },
       {
         "name": "Belgian Wit Ale",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Inland Island Yeast",
         "folder_path": "Inland Island Yeast",
         "product_id": "INIS-241",
@@ -25694,7 +25694,7 @@
       },
       {
         "name": "LalBrew Munich Classic Wheat Beer",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Lallemand",
         "folder_path": "Lallemand",
         "form": "dry",
@@ -26159,7 +26159,7 @@
       },
       {
         "name": "Bavarian Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Mangrove Jack's",
         "folder_path": "Mangrove Jack's",
         "product_id": "M20",
@@ -26279,7 +26279,7 @@
       },
       {
         "name": "Belgian Wit",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Mangrove Jack's",
         "folder_path": "Mangrove Jack's",
         "product_id": "M21",
@@ -26309,7 +26309,7 @@
       },
       {
         "name": "Belgian Wit",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Mangrove Jack's",
         "folder_path": "Mangrove Jack's",
         "product_id": "M27",
@@ -26800,7 +26800,7 @@
       },
       {
         "name": "American Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Omega Yeast Labs",
         "folder_path": "Omega Yeast Labs",
         "product_id": "OYL-002",
@@ -26834,7 +26834,7 @@
       },
       {
         "name": "Bavarian Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Omega Yeast Labs",
         "folder_path": "Omega Yeast Labs",
         "product_id": "OYL-025",
@@ -27170,7 +27170,7 @@
       },
       {
         "name": "Belgian Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Omega Yeast Labs",
         "folder_path": "Omega Yeast Labs",
         "product_id": "OYL-029",
@@ -27736,7 +27736,7 @@
       },
       {
         "name": "Grand Cru",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Omega Yeast Labs",
         "folder_path": "Omega Yeast Labs",
         "product_id": "OYL-023",
@@ -27800,7 +27800,7 @@
       },
       {
         "name": "Hefeweizen Ale I",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Omega Yeast Labs",
         "folder_path": "Omega Yeast Labs",
         "product_id": "OYL-021",
@@ -27834,7 +27834,7 @@
       },
       {
         "name": "Hefeweizen Ale II",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Omega Yeast Labs",
         "folder_path": "Omega Yeast Labs",
         "product_id": "OYL-022",
@@ -28498,7 +28498,7 @@
       },
       {
         "name": "Wit",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Omega Yeast Labs",
         "folder_path": "Omega Yeast Labs",
         "product_id": "OYL-030",
@@ -29225,7 +29225,7 @@
       },
       {
         "name": "Verboten Ale RVA",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "RVA Yeast Labs",
         "folder_path": "RVA Yeast Labs",
         "product_id": "241",
@@ -29315,7 +29315,7 @@
       },
       {
         "name": "Bavarian Weizen Ale BRY",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Siebel Institute",
         "folder_path": "Siebel Institute",
         "product_id": "235",
@@ -30419,7 +30419,7 @@
       },
       {
         "name": "American Hefeweizen Ale",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "White Labs",
         "folder_path": "White Labs",
         "product_id": "WLP320",
@@ -30869,7 +30869,7 @@
       },
       {
         "name": "Belgian Wit Ale",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "White Labs",
         "folder_path": "White Labs",
         "product_id": "WLP400",
@@ -30899,7 +30899,7 @@
       },
       {
         "name": "Belgian Wit II Ale",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "White Labs",
         "folder_path": "White Labs",
         "product_id": "WLP410",
@@ -32923,7 +32923,7 @@
       },
       {
         "name": "Belgian Witbier",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "3944",
@@ -33296,7 +33296,7 @@
       },
       {
         "name": "Forbidden Fruit",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "3463",
@@ -39627,7 +39627,7 @@
       },
       {
         "name": "Weiss Arome+",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "AEB",
         "folder_path": "AEB",
         "form": "dry",
@@ -39660,7 +39660,7 @@
       },
       {
         "name": "Heffeweizen Ale",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Bio4",
         "folder_path": "Bio4",
         "product_id": "SY055",
@@ -39690,7 +39690,7 @@
       },
       {
         "name": "Bavarian Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Bulldog",
         "folder_path": "Bulldog",
         "product_id": "B49",
@@ -39720,7 +39720,7 @@
       },
       {
         "name": "Kristallweizen",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Crossmyloof Brew",
         "folder_path": "Crossmyloof Brew",
         "form": "dry",
@@ -39749,7 +39749,7 @@
       },
       {
         "name": "Safale Wheat Beer",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Fermentis",
         "folder_path": "Fermentis",
         "product_id": "WB-06",
@@ -39783,7 +39783,7 @@
       },
       {
         "name": "Bavarian Weizen",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "White Labs",
         "folder_path": "White Labs",
         "product_id": "WLP351",
@@ -39813,7 +39813,7 @@
       },
       {
         "name": "Hefeweizen Ale",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "White Labs",
         "folder_path": "White Labs",
         "product_id": "WLP300",
@@ -39843,7 +39843,7 @@
       },
       {
         "name": "Hefeweizen IV Ale",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "White Labs",
         "folder_path": "White Labs",
         "product_id": "WLP380",
@@ -39873,7 +39873,7 @@
       },
       {
         "name": "American Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "1010",
@@ -39907,7 +39907,7 @@
       },
       {
         "name": "Bavarian Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "3056",
@@ -39941,7 +39941,7 @@
       },
       {
         "name": "Bavarian Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "3638",
@@ -39975,7 +39975,7 @@
       },
       {
         "name": "Belgian Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "3942",
@@ -40009,7 +40009,7 @@
       },
       {
         "name": "German Wheat",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "3333",
@@ -40043,7 +40043,7 @@
       },
       {
         "name": "Weihenstephan Weizen",
-        "culture_type": "ale",
+        "culture_type": "wheat",
         "producer": "Wyeast",
         "folder_path": "Wyeast",
         "product_id": "3068",

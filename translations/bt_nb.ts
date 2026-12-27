@@ -2725,11 +2725,11 @@ Klikk «OK» for å avslutte %2 slik at du kan oppgradere til en nyere versjon.
     </message>
     <message>
         <source>No Database</source>
-        <translation type="unfinished">Ingen database</translation>
+        <translation type="obsolete">Ingen database</translation>
     </message>
     <message>
         <source>SQLite</source>
-        <translation type="unfinished">SQLite</translation>
+        <translation type="obsolete">SQLite</translation>
     </message>
     <message>
         <source>Cannot create new DB schema in file &apos;%1&apos;.  File already exists!</source>
@@ -2737,7 +2737,7 @@ Klikk «OK» for å avslutte %2 slik at du kan oppgradere til en nyere versjon.
     </message>
     <message>
         <source>PostgreSQL</source>
-        <translation type="unfinished">PostgreSQL</translation>
+        <translation type="obsolete">PostgreSQL</translation>
     </message>
     <message>
         <source>%1 was unable to save something to its database.  This means that what you see on the screen might not match what is stored in the database, and any further changes you make might not be saved.
@@ -6570,6 +6570,10 @@ There may be more details in the log file, in %3</source>
     <message>
         <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Database</source>
+        <translation type="unfinished">Ingen database</translation>
     </message>
 </context>
 <context>
@@ -11612,7 +11616,7 @@ Regn med å tape ca. %1 mellom gjæringskaret og tappingen (det som blir igjen i
     </message>
     <message>
         <source>Wheat</source>
-        <translation type="obsolete">Hvete</translation>
+        <translation type="unfinished">Hvete</translation>
     </message>
     <message>
         <source>Wine</source>
@@ -16385,15 +16389,15 @@ faner</translation>
     </message>
     <message>
         <source>Deleting a recipe</source>
-        <translation type="unfinished">Sletting av en oppskrift</translation>
+        <translation type="obsolete">Sletting av en oppskrift</translation>
     </message>
     <message>
         <source>Deletes all the snapshots too</source>
-        <translation type="unfinished">Sletter også alle øyeblikksbildene</translation>
+        <translation type="obsolete">Sletter også alle øyeblikksbildene</translation>
     </message>
     <message>
         <source>Deletes only the recipe</source>
-        <translation type="unfinished">Sletter bare oppskriften</translation>
+        <translation type="obsolete">Sletter bare oppskriften</translation>
     </message>
     <message>
         <source>&lt;qt&gt;

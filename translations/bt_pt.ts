@@ -2736,11 +2736,11 @@ Clique em &apos;OK&apos; para encerrar o %2 e poder atualizar para uma versão m
     </message>
     <message>
         <source>No Database</source>
-        <translation type="unfinished">Sem Banco de Dados</translation>
+        <translation type="obsolete">Sem Banco de Dados</translation>
     </message>
     <message>
         <source>SQLite</source>
-        <translation type="unfinished">SQLite</translation>
+        <translation type="obsolete">SQLite</translation>
     </message>
     <message>
         <source>Cannot create new DB schema in file &apos;%1&apos;.  File already exists!</source>
@@ -2748,7 +2748,7 @@ Clique em &apos;OK&apos; para encerrar o %2 e poder atualizar para uma versão m
     </message>
     <message>
         <source>PostgreSQL</source>
-        <translation type="unfinished">PostgreSQL</translation>
+        <translation type="obsolete">PostgreSQL</translation>
     </message>
     <message>
         <source>%1 was unable to save something to its database.  This means that what you see on the screen might not match what is stored in the database, and any further changes you make might not be saved.
@@ -6553,6 +6553,10 @@ There may be more details in the log file, in %3</source>
     <message>
         <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Database</source>
+        <translation type="unfinished">Sem Banco de Dados</translation>
     </message>
 </context>
 <context>
@@ -11617,7 +11621,7 @@ Considere uma perda de cerca de %1 entre o fermentador e o envase (o que fica no
     </message>
     <message>
         <source>Wheat</source>
-        <translation type="obsolete">Trigo</translation>
+        <translation type="unfinished">Trigo</translation>
     </message>
     <message>
         <source>Wine</source>
@@ -16407,15 +16411,15 @@ Opcionais</translation>
     </message>
     <message>
         <source>Deleting a recipe</source>
-        <translation type="unfinished">Ao excluir uma receita</translation>
+        <translation type="obsolete">Ao excluir uma receita</translation>
     </message>
     <message>
         <source>Deletes all the snapshots too</source>
-        <translation type="unfinished">Exclui também todos os instantâneos</translation>
+        <translation type="obsolete">Exclui também todos os instantâneos</translation>
     </message>
     <message>
         <source>Deletes only the recipe</source>
-        <translation type="unfinished">Exclui apenas a receita</translation>
+        <translation type="obsolete">Exclui apenas a receita</translation>
     </message>
     <message>
         <source>&lt;qt&gt;

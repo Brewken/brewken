@@ -2304,11 +2304,11 @@ Daha yeni bir sürüme yükseltebilmeniz için %2 programını kapatmak üzere &
     </message>
     <message>
         <source>No Database</source>
-        <translation type="unfinished">Veritabanı Yok</translation>
+        <translation type="obsolete">Veritabanı Yok</translation>
     </message>
     <message>
         <source>SQLite</source>
-        <translation type="unfinished">SQLite</translation>
+        <translation type="obsolete">SQLite</translation>
     </message>
     <message>
         <source>Cannot create new DB schema in file &apos;%1&apos;.  File already exists!</source>
@@ -2316,7 +2316,7 @@ Daha yeni bir sürüme yükseltebilmeniz için %2 programını kapatmak üzere &
     </message>
     <message>
         <source>PostgreSQL</source>
-        <translation type="unfinished">PostgreSQL</translation>
+        <translation type="obsolete">PostgreSQL</translation>
     </message>
     <message>
         <source>%1 was unable to save something to its database.  This means that what you see on the screen might not match what is stored in the database, and any further changes you make might not be saved.
@@ -4939,6 +4939,10 @@ There may be more details in the log file, in %3</source>
     <message>
         <source>The boiling point of water should be between %1 and %2, so has not been changed.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Database</source>
+        <translation type="unfinished">Veritabanı Yok</translation>
     </message>
 </context>
 <context>
@@ -9209,6 +9213,10 @@ Diğer acılık bileşiklerinden (çoğunlukla okside alfa asitler) %L1 IBU</tra
         <source>%1 (%2 = %3)</source>
         <translation type="unfinished">%1 (%2 = %3)</translation>
     </message>
+    <message>
+        <source>Wheat</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>YeastEditor</name>
@@ -12008,15 +12016,15 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Deleting a recipe</source>
-        <translation type="unfinished">Bir reçeteyi silmek</translation>
+        <translation type="obsolete">Bir reçeteyi silmek</translation>
     </message>
     <message>
         <source>Deletes all the snapshots too</source>
-        <translation>Tüm anlık görüntüleri de siler</translation>
+        <translation type="vanished">Tüm anlık görüntüleri de siler</translation>
     </message>
     <message>
         <source>Deletes only the recipe</source>
-        <translation type="unfinished">Yalnızca reçeteyi siler</translation>
+        <translation type="obsolete">Yalnızca reçeteyi siler</translation>
     </message>
     <message>
         <source>&lt;qt&gt;
