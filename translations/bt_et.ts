@@ -629,6 +629,10 @@ Paremklõps võimaldab valida ühikud.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Virde selgus</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -9854,7 +9858,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Eeldatav ABV retsepti OG põhjal</translation>
+        <translation type="obsolete">Eeldatav ABV retsepti OG põhjal</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -9923,6 +9927,18 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Kui selge oli virre silma järgi hinnates käärimisanumasse viimisel</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

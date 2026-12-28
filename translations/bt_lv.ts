@@ -631,6 +631,10 @@ Ar labo peles pogu varat izvēlēties mērvienības.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Misas dzidrums</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -10280,7 +10284,7 @@ Rēķinieties, ka starp raudzēšanu un iepildīšanu tiks zaudēts aptuveni %1 
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Sagaidāmais ABV, pamatojoties uz receptes OG</translation>
+        <translation type="obsolete">Sagaidāmais ABV, pamatojoties uz receptes OG</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -10349,6 +10353,18 @@ Rēķinieties, ka starp raudzēšanu un iepildīšanu tiks zaudēts aptuveni %1 
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Cik dzidra, vērtējot ar aci, bija misa, kad tā nonāca raudzēšanas traukā</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

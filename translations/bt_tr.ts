@@ -633,6 +633,10 @@ Birimleri seçmek için sağ tıklayın.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Şıra Berraklığı</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -9830,7 +9834,7 @@ Diğer acılık bileşiklerinden (çoğunlukla okside alfa asitler) %L1 IBU</tra
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Reçetenin OG değerine göre beklenen ABV</translation>
+        <translation type="obsolete">Reçetenin OG değerine göre beklenen ABV</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -9899,6 +9903,18 @@ Diğer acılık bileşiklerinden (çoğunlukla okside alfa asitler) %L1 IBU</tra
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Şıranın fermantöre aktarıldığında gözle değerlendirilen berraklığı</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

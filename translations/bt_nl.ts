@@ -722,6 +722,10 @@ Klik met de rechtermuisknop om eenheden te kiezen.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Helderheid wort</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12939,7 +12943,7 @@ Houd rekening met een verlies van ongeveer %1 tussen het gistvat en het afvullen
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Verwachte ABV op basis van het begin-SG van het recept</translation>
+        <translation type="obsolete">Verwachte ABV op basis van het begin-SG van het recept</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -13008,6 +13012,18 @@ Houd rekening met een verlies van ongeveer %1 tussen het gistvat en het afvullen
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Hoe helder de wort was, op het oog beoordeeld, toen deze het gistvat in ging</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

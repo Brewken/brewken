@@ -726,6 +726,10 @@ Høyreklikk for å velge enheter.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Vørterens klarhet</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12715,7 +12719,7 @@ Regn med å tape ca. %1 mellom gjæringskaret og tappingen (det som blir igjen i
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Forventet ABV basert på oppskriftens OG</translation>
+        <translation type="obsolete">Forventet ABV basert på oppskriftens OG</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12784,6 +12788,18 @@ Regn med å tape ca. %1 mellom gjæringskaret og tappingen (det som blir igjen i
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Hvor klar vørteren var, vurdert med øyet, da den gikk til gjæringskaret</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

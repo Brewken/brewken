@@ -722,6 +722,10 @@ Kliknutím pravým tlačítkem zvolíte jednotky.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Čirost mladiny</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12658,7 +12662,7 @@ Mezi kvasnou nádobou a stočením počítejte se ztrátou přibližně %1 (co z
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Očekávaný obsah alkoholu podle počáteční hustoty receptu</translation>
+        <translation type="obsolete">Očekávaný obsah alkoholu podle počáteční hustoty receptu</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12727,6 +12731,18 @@ Mezi kvasnou nádobou a stočením počítejte se ztrátou přibližně %1 (co z
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Jak čirá byla mladina při převodu do kvasné nádoby (odhadem od oka)</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

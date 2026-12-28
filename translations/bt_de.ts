@@ -726,6 +726,10 @@ Rechtsklick zum Auswählen der Einheiten.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Würzeklarheit</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12733,7 +12737,7 @@ Rechnen Sie mit einem Verlust von etwa %1 zwischen Gärbehälter und Abfüllung 
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Erwarteter Alkoholgehalt auf Basis der Rezept-Stammwürze</translation>
+        <translation type="obsolete">Erwarteter Alkoholgehalt auf Basis der Rezept-Stammwürze</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12802,6 +12806,18 @@ Rechnen Sie mit einem Verlust von etwa %1 zwischen Gärbehälter und Abfüllung 
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Wie klar die Würze nach Augenmaß beim Überführen in den Gärbehälter war</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

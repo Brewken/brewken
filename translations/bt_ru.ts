@@ -700,6 +700,10 @@ Right-click to choose units.</source>
         <source>Wort Clarity</source>
         <translation type="unfinished">Прозрачность сусла</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12635,7 +12639,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Ожидаемый ABV по OG рецепта</translation>
+        <translation type="obsolete">Ожидаемый ABV по OG рецепта</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12704,6 +12708,18 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Насколько прозрачным на глаз было сусло при переливе в ферментер</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

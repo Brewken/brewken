@@ -730,6 +730,10 @@ Jobb kattintás: mértékegység kiválasztása.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Sörlé tisztasága</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12639,7 +12643,7 @@ Számolj kb. %1 veszteséggel az erjesztő és a kiszerelés között (ami az er
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Várható ABV a recept OG értéke alapján</translation>
+        <translation type="obsolete">Várható ABV a recept OG értéke alapján</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12708,6 +12712,18 @@ Számolj kb. %1 veszteséggel az erjesztő és a kiszerelés között (ami az er
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Mennyire volt tiszta a sörlé szemre megítélve, amikor az erjesztőbe került</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

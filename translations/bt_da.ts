@@ -743,6 +743,10 @@ Højreklik for at vælge enheder.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Urtens klarhed</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12685,7 +12689,7 @@ Regn med at tabe ca. %1 mellem gæringsbeholder og aftapning (det, der bliver ti
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Forventet valkoholvolumen (ABV) baseret på opskriftens startmassefylde (OG)</translation>
+        <translation type="obsolete">Forventet valkoholvolumen (ABV) baseret på opskriftens startmassefylde (OG)</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12758,6 +12762,18 @@ Regn med at tabe ca. %1 mellem gæringsbeholder og aftapning (det, der bliver ti
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Hvor klar urten var, bedømt med øjet, da den kom i gæringsbeholderen</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

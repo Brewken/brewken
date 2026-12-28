@@ -712,6 +712,10 @@ Right-click to choose units.</source>
         <source>Wort Clarity</source>
         <translation type="unfinished">Διαύγεια γλεύκους</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12548,7 +12552,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Αναμενόμενο ABV με βάση την OG της συνταγής</translation>
+        <translation type="obsolete">Αναμενόμενο ABV με βάση την OG της συνταγής</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12617,6 +12621,18 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Πόσο διαυγές ήταν το γλεύκος, κρίνοντας με το μάτι, όταν μπήκε στον κάδο ζύμωσης</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

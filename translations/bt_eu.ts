@@ -637,6 +637,10 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Mostoaren gardentasuna</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewReadyBeersTableModel</name>
@@ -9918,7 +9922,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Errezetaren OGan oinarritutako ABV aurreikusia</translation>
+        <translation type="obsolete">Errezetaren OGan oinarritutako ABV aurreikusia</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -9987,6 +9991,18 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Mostoa zein garbi zegoen, begiz neurtuta, hartzitzailera sartu zenean</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

@@ -572,6 +572,10 @@ Right-click to choose units.</source>
         <source>Wort Clarity</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewReadyBeersTableModel</name>
@@ -9434,10 +9438,6 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Projected ABV</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9503,6 +9503,18 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

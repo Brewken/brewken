@@ -722,6 +722,10 @@ Haz clic derecho para elegir las unidades.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Claridad del mosto</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12721,7 +12725,7 @@ Cuenta con perder alrededor de %1 entre el fermentador y el envasado (lo que que
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">APV previsto según la DI de la receta</translation>
+        <translation type="obsolete">APV previsto según la DI de la receta</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12790,6 +12794,18 @@ Cuenta con perder alrededor de %1 entre el fermentador y el envasado (lo que que
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Lo claro que estaba el mosto, a simple vista, al pasar al fermentador</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

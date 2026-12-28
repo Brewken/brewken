@@ -730,6 +730,10 @@ Feu clic amb el botó dret per triar les unitats.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Claredat del most</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12883,7 +12887,7 @@ Compteu que es perdran aproximadament %1 entre el fermentador i l&apos;envasamen
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">ABV previst segons la DI de la recepta</translation>
+        <translation type="obsolete">ABV previst segons la DI de la recepta</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12952,6 +12956,18 @@ Compteu que es perdran aproximadament %1 entre el fermentador i l&apos;envasamen
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Com de clar era el most, a ull, en passar al fermentador</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

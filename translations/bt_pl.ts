@@ -700,6 +700,10 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Klarowność brzeczki</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -12390,7 +12394,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Oczekiwany ABV na podstawie OG receptury</translation>
+        <translation type="obsolete">Oczekiwany ABV na podstawie OG receptury</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -12459,6 +12463,18 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Jak klarowna była brzeczka, oceniana wzrokowo, przy przelewaniu do fermentora</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
