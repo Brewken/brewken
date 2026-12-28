@@ -300,6 +300,22 @@ Paremklõps võimaldab valida ühikud.</translation>
         <source>Volume into fermentor</source>
         <translation type="unfinished">Kogus käärimisanumasse</translation>
     </message>
+    <message>
+        <source>Total Grain Bill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain in Mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total Hops</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total Mash Water</source>
+        <translation type="unfinished">Mäskivesi kokku</translation>
+    </message>
 </context>
 <context>
     <name>BrewDayScrollWidget</name>
@@ -624,14 +640,6 @@ Paremklõps võimaldab valida ühikud.</translation>
 <context>
     <name>BrewReadyBeersTableModel</name>
     <message>
-        <source>Can brew</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Can brew once orders arrive</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Can&apos;t tell</source>
         <translation type="unfinished"></translation>
     </message>
@@ -668,20 +676,65 @@ Paremklõps võimaldab valida ühikud.</translation>
         <translation type="unfinished">Õlletüüp</translation>
     </message>
     <message>
-        <source>Status</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Number Missing</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Missing Ingredients</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Notes</source>
         <translation type="unfinished">Märkmed</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when there is enough of everything in stock</extracomment>
+        <translation type="unfinished">Jah</translation>
+    </message>
+    <message>
+        <source>When orders arrive</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when there will be enough of everything in stock once orders arrive</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>?</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when we can&apos;t tell if there&apos;s enough because stock is measured differently</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when some ingredients are missing</extracomment>
+        <translation type="unfinished">Ei</translation>
+    </message>
+    <message>
+        <source>Brew-ready</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brew-ready once orders arrive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is enough of every ingredient in stock.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There will be enough of every ingredient in stock once the orders you have placed arrive.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Can&apos;t tell, because stock of some ingredients is measured differently from the recipe (eg by volume rather than by weight).  See Notes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some ingredients need to be bought.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brew-Ready?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source># Missing</source>
+        <extracomment>Column heading for the number of ingredients missing. &quot;#&quot; is short for &quot;Number&quot;</extracomment>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4097,6 +4150,34 @@ Kui vajate abi, looge palun teema aadressil %1</translation>
         <source>Check pre-boil volume and top-up water.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>%1 at %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Strike water: %1 (suggested: %2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Strike water: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Suggested strike water: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The water for the first step of the mash.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The suggestion is based on the grain, equipment and mash thickness.  To use it, click Auto-Adjust in the Mash Editor.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Mash</name>
@@ -7165,6 +7246,10 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
         <source>Kettle Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -7522,7 +7607,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Total grain:</source>
-        <translation type="unfinished">Linnaseid kokku:</translation>
+        <translation type="obsolete">Linnaseid kokku:</translation>
     </message>
     <message>
         <source>Name</source>
@@ -7696,6 +7781,26 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
         <source>Pre-Boil Size</source>
         <translation type="unfinished">Keedueelne kogus</translation>
     </message>
+    <message>
+        <source>Grain in mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain in mash:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total water:</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeNotesWidget</name>
@@ -7797,6 +7902,10 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Deleting this folder also deletes %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (%2 dry hop)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9831,11 +9940,15 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Double-click a recipe to open it on its Stock Check tab</source>
+        <source>Double-click a recipe to open it on its Stock Check tab.  To have an ingredient always treated as in stock, tick &quot;Assume always on hand&quot; in its editor.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Double-click a recipe to open it on its Stock Check tab.  To have an ingredient always treated as in stock, tick &quot;Assume always on hand&quot; in its editor.</source>
+        <source>Brew-Ready = recipes that can be brewed with stock on hand.  Other recipes show how many ingredients are missing.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Double-click a recipe to open it on its Stock Check tab.  Click a column heading to sort by that column.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -11587,6 +11700,22 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Brew-Ready Beers: recipes for the ingredients you have on hand</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total Grain Bill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total weight of everything on the Fermentables tab below, including any sugars and extracts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain in Mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Weight of grain in the mash, including flaked cereals, rice hulls, etc, but not sugars and extracts.  This is what the mash water is worked out from</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
