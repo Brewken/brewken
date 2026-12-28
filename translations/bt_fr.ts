@@ -8509,6 +8509,14 @@ If you want to use the data that is already there, try again and say No to trans
         <source>The value %1 for &quot;%2&quot; in %3 cannot be read in.  It should be a whole number between %4 and %5.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Burch&apos;s approximation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Flag</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -15525,7 +15533,7 @@ optionnelles</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>See which recipes you can brew with the ingredients you have in stock</source>
+        <source>Brew-Ready Beers: recipes for the ingredients you have on hand</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16865,7 +16873,7 @@ optionnelles</translation>
  • mIBU: John-Paul Hosom&apos;s extension of Tinseth, adding bitterness from hops in hot wort after flameout.
  • SMPH: Hosom&apos;s detailed model, which also allows for oxidized alpha acids, polyphenols, hopping rate, wort pH and yeast flocculation.
 Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels and SMPH, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
-        <translation type="unfinished">Manière dont l&apos;amertume (IBU) est estimée à partir des ajouts de houblon de la recette.
+        <translation type="obsolete">Manière dont l&apos;amertume (IBU) est estimée à partir des ajouts de houblon de la recette.
  • Tinseth : la formule la plus utilisée.  Tient compte de la durée d&apos;ébullition et de la densité du moût.
  • Rager : plus ancienne ; donne généralement plus d&apos;IBU que Tinseth.
  • Noonan : tirée de « New Brewing Lager Beer » de Greg Noonan.
@@ -16893,6 +16901,20 @@ Seuls mIBU et SMPH donnent des IBU pour les houblons ajoutés après l&apos;exti
     </message>
     <message>
         <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How bitterness (IBUs) is estimated from the recipe&apos;s hop additions.
+ • Tinseth: the most widely used formula.  Allows for boil time and wort gravity.
+ • Rager: older; generally gives higher IBUs than Tinseth.
+ • Noonan: from Greg Noonan&apos;s &quot;New Brewing Lager Beer&quot;.
+ • Garetz: from Mark Garetz&apos;s &quot;Using Hops&quot;.  Generally lower IBUs, none for 10 minutes&apos; boil or less, and allows for high hopping rates.
+ • Daniels: from Ray Daniels&apos; &quot;Designing Great Beers&quot;.  Separate figures for pellets and whole hops.
+ • mIBU: John-Paul Hosom&apos;s extension of Tinseth, adding bitterness from hops in hot wort after flameout.
+ • SMPH: Hosom&apos;s detailed model, which also allows for oxidized alpha acids, polyphenols, hopping rate, wort pH and yeast flocculation.
+ • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
+ • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
+Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
