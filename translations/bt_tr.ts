@@ -11696,7 +11696,7 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&amp;Fermantasyon Profilleri</translation>
     </message>
 </context>
 <context>

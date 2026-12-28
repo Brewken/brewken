@@ -14914,7 +14914,7 @@ Behälter</translation>
     </message>
     <message>
         <source>&amp;View</source>
-        <translation>&amp;Betrachten</translation>
+        <translation>Be&amp;trachten</translation>
     </message>
     <message>
         <source>&amp;Tools</source>
@@ -14962,7 +14962,7 @@ Behälter</translation>
     </message>
     <message>
         <source>&amp;Yeasts</source>
-        <translation>&amp;Hefen</translation>
+        <translation>He&amp;fen</translation>
     </message>
     <message>
         <source>Ctrl+Y</source>
@@ -15170,11 +15170,11 @@ Behälter</translation>
     </message>
     <message>
         <source>M&amp;iscs</source>
-        <translation type="unfinished">&amp;Sonstiges</translation>
+        <translation type="unfinished">S&amp;onstiges</translation>
     </message>
     <message>
         <source>&amp;Print and preview</source>
-        <translation type="unfinished">&amp;Drucken und Vorschau</translation>
+        <translation type="unfinished">D&amp;rucken und Vorschau</translation>
     </message>
     <message>
         <source>Ctrl+P</source>
@@ -15198,11 +15198,11 @@ Behälter</translation>
     </message>
     <message>
         <source>Strike &amp;Water Calculator</source>
-        <translation type="unfinished">&amp;Einmaischwasser-Rechner</translation>
+        <translation type="unfinished">Einmaisch&amp;wasser-Rechner</translation>
     </message>
     <message>
         <source>&amp;Hydrometer Temp Adjustment</source>
-        <translation type="unfinished">&amp;Spindel-Temperaturkorrektur</translation>
+        <translation type="unfinished">S&amp;pindel-Temperaturkorrektur</translation>
     </message>
     <message>
         <source>Alcohol Percentage Tool</source>
@@ -15503,7 +15503,7 @@ Behälter</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Gär&amp;profile</translation>
     </message>
 </context>
 <context>

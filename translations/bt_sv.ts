@@ -15662,7 +15662,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">J&amp;äsningsprofiler</translation>
     </message>
 </context>
 <context>

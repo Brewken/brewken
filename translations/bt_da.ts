@@ -14954,7 +14954,7 @@ faner</translation>
     </message>
     <message>
         <source>&amp;Fermentables</source>
-        <translation>&amp;Gærbare ingredienser</translation>
+        <translation>Gær&amp;bare ingredienser</translation>
     </message>
     <message>
         <source>Ctrl+F</source>
@@ -15571,7 +15571,7 @@ faner</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">G&amp;æringsprofiler</translation>
     </message>
 </context>
 <context>

@@ -14808,7 +14808,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;Fermentables</source>
-        <translation>&amp;Сбраживаемое</translation>
+        <translation>Сбр&amp;аживаемое</translation>
     </message>
     <message>
         <source>Ctrl+F</source>
@@ -14880,7 +14880,7 @@ Tabs</source>
     </message>
     <message>
         <source>Recipe to Clipboard as &amp;Text</source>
-        <translation>&amp;Копировать рецепт в буфер в виде текста</translation>
+        <translation>Копировать &amp;рецепт в буфер в виде текста</translation>
     </message>
     <message>
         <source>&amp;OG Correction Help</source>
@@ -15056,7 +15056,7 @@ Tabs</source>
     </message>
     <message>
         <source>Ti&amp;mers</source>
-        <translation type="unfinished">Тай&amp;меры</translation>
+        <translation type="unfinished">&amp;Таймеры</translation>
     </message>
     <message>
         <source>Strike &amp;Water Calculator</source>
@@ -15365,7 +15365,7 @@ Tabs</source>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Профили &amp;брожения</translation>
     </message>
 </context>
 <context>

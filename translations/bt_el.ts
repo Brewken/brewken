@@ -14669,7 +14669,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;About</source>
-        <translation>&amp;Σχετικά</translation>
+        <translation>Σ&amp;χετικά</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -14693,7 +14693,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;Tools</source>
-        <translation>&amp;Εργαλεία</translation>
+        <translation>Ερ&amp;γαλεία</translation>
     </message>
     <message>
         <source>toolBar</source>
@@ -14781,7 +14781,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;Scale Recipe</source>
-        <translation>&amp;Μετατροπή συνταγής</translation>
+        <translation>Μετατροπή &amp;συνταγής</translation>
     </message>
     <message>
         <source>Recipe to Clipboard as &amp;Text</source>
@@ -15041,7 +15041,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;Mash Profiles</source>
-        <translation type="unfinished">Προφίλ &amp;σακχαροποίησης</translation>
+        <translation type="unfinished">Προφίλ σα&amp;κχαροποίησης</translation>
     </message>
     <message>
         <source>&amp;Boil Profiles</source>
@@ -15278,7 +15278,7 @@ Tabs</source>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Προφίλ ζύμ&amp;ωσης</translation>
     </message>
 </context>
 <context>

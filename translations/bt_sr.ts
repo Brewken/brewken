@@ -13905,7 +13905,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;Fermentables</source>
-        <translation type="unfinished">&amp;Слад</translation>
+        <translation type="unfinished">С&amp;лад</translation>
     </message>
     <message>
         <source>Ctrl+F</source>
@@ -13973,7 +13973,7 @@ Tabs</source>
     </message>
     <message>
         <source>Pr&amp;iming Calculator</source>
-        <translation type="unfinished">Калкулатор шећера за &amp;пуњење</translation>
+        <translation type="unfinished">Калкулатор &amp;шећера за пуњење</translation>
     </message>
     <message>
         <source>&amp;Refractometer Tools</source>
@@ -14081,7 +14081,7 @@ Tabs</source>
     </message>
     <message>
         <source>Ti&amp;mers</source>
-        <translation type="unfinished">&amp;Тајмери</translation>
+        <translation type="unfinished">Тај&amp;мери</translation>
     </message>
     <message>
         <source>Strike &amp;Water Calculator</source>
@@ -14089,7 +14089,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;Hydrometer Temp Adjustment</source>
-        <translation type="unfinished">&amp;Корекција хидрометра за температуру</translation>
+        <translation type="unfinished">Корекција &amp;хидрометра за температуру</translation>
     </message>
     <message>
         <source>Alcohol Percentage Tool</source>
@@ -14153,7 +14153,7 @@ Tabs</source>
     </message>
     <message>
         <source>&amp;Mash Profiles</source>
-        <translation type="unfinished">Профили &amp;комљења</translation>
+        <translation type="unfinished">Профили ко&amp;мљења</translation>
     </message>
     <message>
         <source>&amp;Boil Profiles</source>
@@ -14386,7 +14386,7 @@ Tabs</source>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Профили &amp;ферментације</translation>
     </message>
 </context>
 <context>

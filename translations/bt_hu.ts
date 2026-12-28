@@ -15325,7 +15325,7 @@ edények lapjai</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Er&amp;jesztési profilok</translation>
     </message>
 </context>
 <context>

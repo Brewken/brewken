@@ -11720,7 +11720,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kää&amp;ritamisprofiilid</translation>
     </message>
 </context>
 <context>

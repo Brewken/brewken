@@ -15243,7 +15243,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>&amp;Hydrometer Temp Adjustment</source>
-        <translation type="unfinished">Correzione temperatura &amp;densimetro</translation>
+        <translation type="unfinished">Correzione temperatura densi&amp;metro</translation>
     </message>
     <message>
         <source>Alcohol Percentage Tool</source>
@@ -15544,7 +15544,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Profili di fe&amp;rmentazione</translation>
     </message>
 </context>
 <context>

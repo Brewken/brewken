@@ -14733,7 +14733,7 @@ Tabs</source>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">发酵方案(&amp;N)</translation>
     </message>
 </context>
 <context>

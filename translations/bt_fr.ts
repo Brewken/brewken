@@ -15362,11 +15362,11 @@ optionnelles</translation>
     </message>
     <message>
         <source>Strike &amp;Water Calculator</source>
-        <translation type="unfinished">Calculateur d&apos;&amp;eau d&apos;empâtage</translation>
+        <translation type="unfinished">Calculateur d&apos;eau d&apos;em&amp;pâtage</translation>
     </message>
     <message>
         <source>&amp;Hydrometer Temp Adjustment</source>
-        <translation type="unfinished">Correction de température du &amp;densimètre</translation>
+        <translation type="unfinished">Correction de &amp;température du densimètre</translation>
     </message>
     <message>
         <source>Alcohol Percentage Tool</source>
@@ -15667,7 +15667,7 @@ optionnelles</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Profils de fer&amp;mentation</translation>
     </message>
 </context>
 <context>

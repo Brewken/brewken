@@ -12548,7 +12548,7 @@ opcionais</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Perfís de fermen&amp;tación</translation>
     </message>
 </context>
 <context>

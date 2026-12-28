@@ -12257,7 +12257,7 @@ cilnes</translation>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Raudzēšanas &amp;profili</translation>
     </message>
 </context>
 <context>
