@@ -15050,11 +15050,11 @@ Behälter</translation>
     </message>
     <message>
         <source>Pr&amp;iming Calculator</source>
-        <translation>Speiserechner</translation>
+        <translation>Spe&amp;iserechner</translation>
     </message>
     <message>
         <source>&amp;Refractometer Tools</source>
-        <translation>Refraktiometer-Werkzeuge</translation>
+        <translation>&amp;Refraktiometer-Werkzeuge</translation>
     </message>
     <message>
         <source>&amp;Pitch Rate Calculator</source>

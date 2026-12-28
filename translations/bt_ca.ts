@@ -15260,7 +15260,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>&amp;Backup</source>
-        <translation>Còpia de seguretat</translation>
+        <translation>&amp;Còpia de seguretat</translation>
     </message>
     <message>
         <source>Save all recipes, ingredients, etc. to a backup folder</source>
@@ -15284,7 +15284,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>&amp;New Recipe</source>
-        <translation>Recepta nova</translation>
+        <translation>Recepta &amp;nova</translation>
     </message>
     <message>
         <source>Timers</source>

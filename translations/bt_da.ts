@@ -14946,7 +14946,7 @@ faner</translation>
     </message>
     <message>
         <source>&amp;About</source>
-        <translation>Om</translation>
+        <translation>O&amp;m</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -15270,7 +15270,7 @@ faner</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
-        <translation>Afbryd</translation>
+        <translation>&amp;Afbryd</translation>
     </message>
     <message>
         <source>&amp;Import from File</source>

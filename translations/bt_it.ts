@@ -15095,7 +15095,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>&amp;Pitch Rate Calculator</source>
-        <translation>Calcolatore pitch</translation>
+        <translation>Calcolatore &amp;pitch</translation>
     </message>
     <message>
         <source>Merge Databases</source>
