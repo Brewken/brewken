@@ -11227,7 +11227,7 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Ctrl+F</source>
-        <translation type="unfinished">Ctrl+F</translation>
+        <translation type="obsolete">Ctrl+F</translation>
     </message>
     <message>
         <source>&amp;Hops</source>
@@ -11235,11 +11235,11 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Ctrl+H</source>
-        <translation type="unfinished">Ctrl+H</translation>
+        <translation type="obsolete">Ctrl+H</translation>
     </message>
     <message>
         <source>Ctrl+M</source>
-        <translation type="unfinished">Ctrl+M</translation>
+        <translation type="obsolete">Ctrl+M</translation>
     </message>
     <message>
         <source>&amp;Yeasts</source>
@@ -11247,7 +11247,7 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Ctrl+Y</source>
-        <translation type="unfinished">Ctrl+Y</translation>
+        <translation type="obsolete">Ctrl+Y</translation>
     </message>
     <message>
         <source>&amp;Equipments</source>
@@ -11255,7 +11255,7 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Ctrl+E</source>
-        <translation type="unfinished">Ctrl+E</translation>
+        <translation type="obsolete">Ctrl+E</translation>
     </message>
     <message>
         <source>&amp;Styles</source>
@@ -11263,11 +11263,11 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Ctrl+T</source>
-        <translation type="unfinished">Ctrl+T</translation>
+        <translation type="obsolete">Ctrl+T</translation>
     </message>
     <message>
         <source>Ctrl+Q</source>
-        <translation type="unfinished">Ctrl+Q</translation>
+        <translation type="obsolete">Ctrl+Q</translation>
     </message>
     <message>
         <source>&amp;Manual</source>
@@ -11379,7 +11379,7 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Ctrl+P</source>
-        <translation type="unfinished">Ctrl+P</translation>
+        <translation type="obsolete">Ctrl+P</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
@@ -11475,7 +11475,7 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>&amp;Fermentation Profiles</source>
-        <translation type="unfinished">&amp;Fermantasyon Profilleri</translation>
+        <translation type="obsolete">&amp;Fermantasyon Profilleri</translation>
     </message>
     <message>
         <source>Inventory</source>
@@ -11692,6 +11692,10 @@ Sekmeleri</translation>
     </message>
     <message>
         <source>Weight of grain in the mash, including flaked cereals, rice hulls, etc, but not sugars and extracts.  This is what the mash water is worked out from</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

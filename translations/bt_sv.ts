@@ -15093,7 +15093,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+F</source>
-        <translation>Ctrl+F</translation>
+        <translation type="vanished">Ctrl+F</translation>
     </message>
     <message>
         <source>&amp;Hops</source>
@@ -15101,7 +15101,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+H</source>
-        <translation>Ctrl+H</translation>
+        <translation type="vanished">Ctrl+H</translation>
     </message>
     <message>
         <source>&amp;Miscs</source>
@@ -15109,7 +15109,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+M</source>
-        <translation>Ctrl+M</translation>
+        <translation type="vanished">Ctrl+M</translation>
     </message>
     <message>
         <source>&amp;Yeasts</source>
@@ -15117,7 +15117,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+Y</source>
-        <translation>Ctrl+Y</translation>
+        <translation type="vanished">Ctrl+Y</translation>
     </message>
     <message>
         <source>&amp;Equipments</source>
@@ -15125,7 +15125,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+E</source>
-        <translation>Ctrl+E</translation>
+        <translation type="vanished">Ctrl+E</translation>
     </message>
     <message>
         <source>&amp;Styles</source>
@@ -15133,7 +15133,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+T</source>
-        <translation>Ctrl+T</translation>
+        <translation type="vanished">Ctrl+T</translation>
     </message>
     <message>
         <source>&amp;Exit</source>
@@ -15141,7 +15141,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+Q</source>
-        <translation>Ctrl+Q</translation>
+        <translation type="vanished">Ctrl+Q</translation>
     </message>
     <message>
         <source>&amp;Import Recipes</source>
@@ -15337,7 +15337,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Ctrl+P</source>
-        <translation>Ctrl+P</translation>
+        <translation type="vanished">Ctrl+P</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
@@ -15433,7 +15433,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>&amp;Fermentation Profiles</source>
-        <translation>J&amp;äsningsprofiler</translation>
+        <translation type="vanished">J&amp;äsningsprofiler</translation>
     </message>
     <message>
         <source>Mash Designer</source>
@@ -15658,6 +15658,10 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Weight of grain in the mash, including flaked cereals, rice hulls, etc, but not sugars and extracts.  This is what the mash water is worked out from</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

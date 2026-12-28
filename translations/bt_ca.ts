@@ -15116,7 +15116,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+F</source>
-        <translation>Ctrl+F</translation>
+        <translation type="vanished">Ctrl+F</translation>
     </message>
     <message>
         <source>&amp;Hops</source>
@@ -15124,7 +15124,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+H</source>
-        <translation>Ctrl+U</translation>
+        <translation type="vanished">Ctrl+U</translation>
     </message>
     <message>
         <source>&amp;Miscs</source>
@@ -15132,7 +15132,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+M</source>
-        <translation>Ctrl+X</translation>
+        <translation type="vanished">Ctrl+X</translation>
     </message>
     <message>
         <source>&amp;Yeasts</source>
@@ -15140,7 +15140,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+Y</source>
-        <translation>Ctrl+L</translation>
+        <translation type="vanished">Ctrl+L</translation>
     </message>
     <message>
         <source>&amp;Equipments</source>
@@ -15148,7 +15148,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+E</source>
-        <translation>Ctrl+E</translation>
+        <translation type="vanished">Ctrl+E</translation>
     </message>
     <message>
         <source>&amp;Styles</source>
@@ -15156,7 +15156,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+T</source>
-        <translation>Ctrl+T</translation>
+        <translation type="vanished">Ctrl+T</translation>
     </message>
     <message>
         <source>&amp;Exit</source>
@@ -15164,7 +15164,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+Q</source>
-        <translation>Ctrl+S</translation>
+        <translation type="vanished">Ctrl+S</translation>
     </message>
     <message>
         <source>&amp;Import Recipes</source>
@@ -15352,7 +15352,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Ctrl+P</source>
-        <translation type="unfinished">Ctrl+P</translation>
+        <translation type="obsolete">Ctrl+P</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
@@ -15448,7 +15448,7 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>&amp;Fermentation Profiles</source>
-        <translation type="unfinished">Perfils de &amp;fermentació</translation>
+        <translation type="obsolete">Perfils de &amp;fermentació</translation>
     </message>
     <message>
         <source>Mash Designer</source>
@@ -15673,6 +15673,10 @@ recipients opcionals</translation>
     </message>
     <message>
         <source>Weight of grain in the mash, including flaked cereals, rice hulls, etc, but not sugars and extracts.  This is what the mash water is worked out from</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
