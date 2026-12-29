@@ -4768,6 +4768,13 @@ Se hai un valore in punti per libbra per gallone (PPG), dividilo per 1000 e aggi
     </message>
 </context>
 <context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assume always on hand: this ingredient is always treated as being in stock</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InfoButton</name>
     <message>
         <source>i</source>

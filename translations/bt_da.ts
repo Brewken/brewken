@@ -4471,6 +4471,13 @@ Hvis du har et tal i point pr. pund pr. gallon (PPG), skal du dividere det med 1
     </message>
 </context>
 <context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assume always on hand: this ingredient is always treated as being in stock</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InfoButton</name>
     <message>
         <source>i</source>

@@ -4696,6 +4696,13 @@ Se você tem um valor em pontos por libra por galão (PPG), divida-o por 1000 e 
     </message>
 </context>
 <context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assume always on hand: this ingredient is always treated as being in stock</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InfoButton</name>
     <message>
         <source>i</source>

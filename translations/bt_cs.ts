@@ -4661,6 +4661,13 @@ Pokud máte údaj v bodech na libru na galon (PPG), vydělte ho 1000 a přičtě
     </message>
 </context>
 <context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assume always on hand: this ingredient is always treated as being in stock</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InfoButton</name>
     <message>
         <source>i</source>

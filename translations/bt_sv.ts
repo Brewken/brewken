@@ -4804,6 +4804,13 @@ Om du har ett värde i poäng per pound per gallon (PPG) delar du det med 1000 o
     </message>
 </context>
 <context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assume always on hand: this ingredient is always treated as being in stock</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InfoButton</name>
     <message>
         <source>i</source>
