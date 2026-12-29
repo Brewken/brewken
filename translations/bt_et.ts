@@ -300,6 +300,22 @@ Paremklõps võimaldab valida ühikud.</translation>
         <source>Volume into fermentor</source>
         <translation type="unfinished">Kogus käärimisanumasse</translation>
     </message>
+    <message>
+        <source>Total Grain Bill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain in Mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total Hops</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total Mash Water</source>
+        <translation type="unfinished">Mäskivesi kokku</translation>
+    </message>
 </context>
 <context>
     <name>BrewDayScrollWidget</name>
@@ -613,12 +629,123 @@ Paremklõps võimaldab valida ühikud.</translation>
         <source>Wort Clarity</source>
         <translation type="unfinished">Virde selgus</translation>
     </message>
+    <message>
+        <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
     <message>
         <source>Final Volume</source>
         <translation type="obsolete">Lõplik kogus</translation>
+    </message>
+</context>
+<context>
+    <name>BrewReadyBeersTableModel</name>
+    <message>
+        <source>Can&apos;t tell</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Missing ingredients</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Uses stock past best before date: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waiting for orders: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stock measured differently from recipe: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: buy %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some of the stock needed is past its best before date.  If you don&apos;t want to use it, you can mark it as disposed of in the inventory.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe</source>
+        <translation type="unfinished">Retsept</translation>
+    </message>
+    <message>
+        <source>Style</source>
+        <translation type="unfinished">Õlletüüp</translation>
+    </message>
+    <message>
+        <source>Missing Ingredients</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Notes</source>
+        <translation type="unfinished">Märkmed</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when there is enough of everything in stock</extracomment>
+        <translation type="unfinished">Jah</translation>
+    </message>
+    <message>
+        <source>When orders arrive</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when there will be enough of everything in stock once orders arrive</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>?</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when we can&apos;t tell if there&apos;s enough because stock is measured differently</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No</source>
+        <extracomment>Answer to &quot;Brew-Ready?&quot; when some ingredients are missing</extracomment>
+        <translation type="unfinished">Ei</translation>
+    </message>
+    <message>
+        <source>Brew-ready</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brew-ready once orders arrive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is enough of every ingredient in stock.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There will be enough of every ingredient in stock once the orders you have placed arrive.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Can&apos;t tell, because stock of some ingredients is measured differently from the recipe (eg by volume rather than by weight).  See Notes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some ingredients need to be bought.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brew-Ready?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source># Missing</source>
+        <extracomment>Column heading for the number of ingredients missing. &quot;#&quot; is short for &quot;Number&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>BrewReadyBeersWindow</name>
+    <message>
+        <source>%1: %2</source>
+        <translation type="unfinished">%1: %2</translation>
     </message>
 </context>
 <context>
@@ -3566,6 +3693,10 @@ Kui teil on väärtus tihedusühikutes naela ja galloni kohta (PPG), jagage see 
         <source>Amount Type</source>
         <translation type="unfinished">Koguse tüüp</translation>
     </message>
+    <message>
+        <source>Assume Always On Hand</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>IngredientAmountTranslations</name>
@@ -4021,6 +4152,34 @@ Kui vajate abi, looge palun teema aadressil %1</translation>
     </message>
     <message>
         <source>Check pre-boil volume and top-up water.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 at %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Strike water: %1 (suggested: %2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Strike water: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Suggested strike water: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The water for the first step of the mash.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The suggestion is based on the grain, equipment and mash thickness.  To use it, click Auto-Adjust in the Mash Editor.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total: %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6467,6 +6626,14 @@ If you want to use the data that is already there, try again and say No to trans
         <source>The value %1 for &quot;%2&quot; in %3 cannot be read in.  It should be a whole number between %4 and %5.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Burch&apos;s approximation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Flag</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Recipe</name>
@@ -7083,6 +7250,10 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
         <source>Kettle Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -7440,7 +7611,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Total grain:</source>
-        <translation type="unfinished">Linnaseid kokku:</translation>
+        <translation type="obsolete">Linnaseid kokku:</translation>
     </message>
     <message>
         <source>Name</source>
@@ -7614,6 +7785,26 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
         <source>Pre-Boil Size</source>
         <translation type="unfinished">Keedueelne kogus</translation>
     </message>
+    <message>
+        <source>Grain in mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain in mash:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total water:</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeNotesWidget</name>
@@ -7679,6 +7870,47 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
             <numerusform>Pange tähele, et see hõlmab %n lukustatud retsepti: %1.</numerusform>
             <numerusform>Pange tähele, et see hõlmab %n lukustatud retsepti: %1.</numerusform>
         </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n snapshot(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n brew log(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>%1 and %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1, %2 and %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Deleting this recipe also deletes %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Deleting this folder also deletes %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (%2 dry hop)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8001,6 +8233,22 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <message>
         <source>%1 on order</source>
         <translation type="unfinished">%1 tellitud</translation>
+    </message>
+    <message>
+        <source>Includes stock of %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Always on hand</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This ingredient is set to &quot;Assume always on hand&quot;, so we don&apos;t track stock of it and assume you always have enough.  You can change this in the ingredient editor.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Matching ingredients by name</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8633,6 +8881,29 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <message>
         <source>Folder name cannot be blank (and cannot contain &apos;/&apos;)</source>
         <translation type="unfinished">Kausta nimi ei tohi olla tühi (ega sisaldada märki &apos;/&apos;)</translation>
+    </message>
+    <message>
+        <source>Locked: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Used in recipes: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot delete this folder, as the following cannot be deleted:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%1 and %n other(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Cannot delete folder</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9587,7 +9858,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Expected ABV based on recipe OG</source>
-        <translation type="unfinished">Eeldatav ABV retsepti OG põhjal</translation>
+        <translation type="obsolete">Eeldatav ABV retsepti OG põhjal</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -9656,6 +9927,45 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <message>
         <source>How clear the wort was, judged by eye, when it went into the fermenter</source>
         <translation type="unfinished">Kui selge oli virre silma järgi hinnates käärimisanumasse viimisel</translation>
+    </message>
+    <message>
+        <source>Expected ABV, based on recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recipe ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>brewReadyBeersWindow</name>
+    <message>
+        <source>Brew-Ready Beers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Count stock of other ingredients with the same name (eg stock of &quot;Cascade (2)&quot; counts towards &quot;Cascade&quot;).  This is useful when recipes imported from files use their own copies of ingredients.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Match ingredients by name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Double-click a recipe to open it on its Stock Check tab.  To have an ingredient always treated as in stock, tick &quot;Assume always on hand&quot; in its editor.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brew-Ready = recipes that can be brewed with stock on hand.  Other recipes show how many ingredients are missing.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Double-click a recipe to open it on its Stock Check tab.  Click a column heading to sort by that column.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10297,6 +10607,14 @@ vahekaardid</translation>
         <source>At least one of fine grind yield, coarse grind yield and potential yield is required</source>
         <translation type="unfinished">Vaja on vähemalt ühte järgmistest: peene jahvatuse saagis, jämeda jahvatuse saagis või potentsiaalne saagis</translation>
     </message>
+    <message>
+        <source>Assume always on hand</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tick if you always have enough of this ingredient on hand, so there is no need to track stock of it (eg tap water salts you always have plenty of).  The Stock Check tab and the &quot;Brew-Ready Beers&quot; window will then never say you need to buy it.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>fermentationEditor</name>
@@ -10722,6 +11040,14 @@ vahekaardid</translation>
         <source>General</source>
         <translation type="unfinished">Üldine</translation>
     </message>
+    <message>
+        <source>Assume always on hand</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tick if you always have enough of this ingredient on hand, so there is no need to track stock of it (eg tap water salts you always have plenty of).  The Stock Check tab and the &quot;Brew-Ready Beers&quot; window will then never say you need to buy it.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>inventoryChangeFermentableEditor</name>
@@ -10941,7 +11267,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Ctrl+F</source>
-        <translation type="unfinished">Ctrl+F</translation>
+        <translation type="obsolete">Ctrl+F</translation>
     </message>
     <message>
         <source>&amp;Hops</source>
@@ -10949,11 +11275,11 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Ctrl+H</source>
-        <translation type="unfinished">Ctrl+H</translation>
+        <translation type="obsolete">Ctrl+H</translation>
     </message>
     <message>
         <source>Ctrl+M</source>
-        <translation type="unfinished">Ctrl+M</translation>
+        <translation type="obsolete">Ctrl+M</translation>
     </message>
     <message>
         <source>&amp;Yeasts</source>
@@ -10961,7 +11287,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Ctrl+Y</source>
-        <translation type="unfinished">Ctrl+Y</translation>
+        <translation type="obsolete">Ctrl+Y</translation>
     </message>
     <message>
         <source>&amp;Equipments</source>
@@ -10969,7 +11295,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Ctrl+E</source>
-        <translation type="unfinished">Ctrl+E</translation>
+        <translation type="obsolete">Ctrl+E</translation>
     </message>
     <message>
         <source>&amp;Styles</source>
@@ -10977,11 +11303,11 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Ctrl+T</source>
-        <translation type="unfinished">Ctrl+T</translation>
+        <translation type="obsolete">Ctrl+T</translation>
     </message>
     <message>
         <source>Ctrl+Q</source>
-        <translation type="unfinished">Ctrl+Q</translation>
+        <translation type="obsolete">Ctrl+Q</translation>
     </message>
     <message>
         <source>&amp;Manual</source>
@@ -11069,11 +11395,11 @@ vahekaardid</translation>
     </message>
     <message>
         <source>E&amp;quipment</source>
-        <translation type="unfinished">V&amp;arustus</translation>
+        <translation type="unfinished">Var&amp;ustus</translation>
     </message>
     <message>
         <source>&amp;Style</source>
-        <translation type="unfinished">Õlle&amp;tüüp</translation>
+        <translation type="unfinished">Õ&amp;lletüüp</translation>
     </message>
     <message>
         <source>Recipe Locked</source>
@@ -11093,7 +11419,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Ctrl+P</source>
-        <translation type="unfinished">Ctrl+P</translation>
+        <translation type="obsolete">Ctrl+P</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
@@ -11189,7 +11515,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>&amp;Fermentation Profiles</source>
-        <translation type="unfinished">Kää&amp;ritamisprofiilid</translation>
+        <translation type="obsolete">Kää&amp;ritamisprofiilid</translation>
     </message>
     <message>
         <source>Inventory</source>
@@ -11383,6 +11709,34 @@ vahekaardid</translation>
         <source>How much beer you can expect to package.
 (Target volume minus what&apos;s left in the fermenter and in any aging/packaging vessels.)</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brew-Ready Beers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brew-Ready Beers: recipes for the ingredients you have on hand</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total Grain Bill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total weight of everything on the Fermentables tab below, including any sugars and extracts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain in Mash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Weight of grain in the mash, including flaked cereals, rice hulls, etc, but not sugars and extracts.  This is what the mash water is worked out from</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fermentatio&amp;n Profiles</source>
+        <translation type="unfinished">Kää&amp;ritamisprofiilid</translation>
     </message>
 </context>
 <context>
@@ -11751,6 +12105,14 @@ vahekaardid</translation>
     <message>
         <source>General</source>
         <translation type="unfinished">Üldine</translation>
+    </message>
+    <message>
+        <source>Assume always on hand</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tick if you always have enough of this ingredient on hand, so there is no need to track stock of it (eg tap water salts you always have plenty of).  The Stock Check tab and the &quot;Brew-Ready Beers&quot; window will then never say you need to buy it.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12132,7 +12494,7 @@ vahekaardid</translation>
  • mIBU: John-Paul Hosom&apos;s extension of Tinseth, adding bitterness from hops in hot wort after flameout.
  • SMPH: Hosom&apos;s detailed model, which also allows for oxidized alpha acids, polyphenols, hopping rate, wort pH and yeast flocculation.
 Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels and SMPH, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
-        <translation type="unfinished">Kuidas retsepti humala lisamiste põhjal hinnatakse kibedust (IBU).
+        <translation type="obsolete">Kuidas retsepti humala lisamiste põhjal hinnatakse kibedust (IBU).
  • Tinseth: kõige levinum valem. Arvestab keeduaega ja virde tihedust.
  • Rager: vanem; annab üldiselt suurema IBU kui Tinseth.
  • Noonan: Greg Noonani raamatust &quot;New Brewing Lager Beer&quot;.
@@ -12160,6 +12522,20 @@ Ainult mIBU ja SMPH annavad IBU-sid pärast kuumutuse lõppu lisatud humalatele 
     </message>
     <message>
         <source>The temperature at which water boils where you brew.  This is 100°C (212°F) at sea level, but is about 1°C (1.8°F) lower for every 300 m (1,000 ft) above that.  It limits how hot your mash water can be, and, in the SMPH formula, affects how much bitterness you get from hops in the boil.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How bitterness (IBUs) is estimated from the recipe&apos;s hop additions.
+ • Tinseth: the most widely used formula.  Allows for boil time and wort gravity.
+ • Rager: older; generally gives higher IBUs than Tinseth.
+ • Noonan: from Greg Noonan&apos;s &quot;New Brewing Lager Beer&quot;.
+ • Garetz: from Mark Garetz&apos;s &quot;Using Hops&quot;.  Generally lower IBUs, none for 10 minutes&apos; boil or less, and allows for high hopping rates.
+ • Daniels: from Ray Daniels&apos; &quot;Designing Great Beers&quot;.  Separate figures for pellets and whole hops.
+ • mIBU: John-Paul Hosom&apos;s extension of Tinseth, adding bitterness from hops in hot wort after flameout.
+ • SMPH: Hosom&apos;s detailed model, which also allows for oxidized alpha acids, polyphenols, hopping rate, wort pH and yeast flocculation.
+ • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
+ • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
+Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -12778,6 +13154,14 @@ Ainult mIBU ja SMPH annavad IBU-sid pärast kuumutuse lõppu lisatud humalatele 
     <message>
         <source>Only show what I need to buy</source>
         <translation type="unfinished">Näita ainult seda, mida on vaja osta</translation>
+    </message>
+    <message>
+        <source>Count stock of other ingredients with the same name (eg stock of &quot;Cascade (2)&quot; counts towards &quot;Cascade&quot;).  This is useful when recipes imported from files use their own copies of ingredients.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Match ingredients by name</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13497,6 +13881,14 @@ Ainult mIBU ja SMPH annavad IBU-sid pärast kuumutuse lõppu lisatud humalatele 
     <message>
         <source>General</source>
         <translation type="unfinished">Üldine</translation>
+    </message>
+    <message>
+        <source>Assume always on hand</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tick if you always have enough of this ingredient on hand, so there is no need to track stock of it (eg tap water salts you always have plenty of).  The Stock Check tab and the &quot;Brew-Ready Beers&quot; window will then never say you need to buy it.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

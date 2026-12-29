@@ -100,8 +100,8 @@ private slots:
    void testPostBoilRampTime();
 
    /**
-    * \brief Verify the Garetz, Daniels and SMPH IBU formulae, including against John-Paul Hosom's published SMPH
-    *        worked examples.
+    * \brief Verify the Garetz, Daniels, Mosher, Burch and SMPH IBU formulae, including against John-Paul Hosom's
+    *        published SMPH worked examples.
     */
    void testIbuFormulas();
 
@@ -110,6 +110,31 @@ private slots:
     *        that depend on gravity as well as time), plus the flags from IbuMethods' table of formulae
     */
    void testUtilizationTable();
+
+   /**
+    * \brief Provides the test cases for \c testMosherBurchInterpolation()
+    *
+    *        Qt Test calls this function automatically before running \c testMosherBurchInterpolation(), because its
+    *        name is the test name followed by \c _data.  The test then runs once for each row defined here.
+    *
+    *        The cases cover Mosher interpolation for whole hops and pellets, including off-center points, the first
+    *        five minutes of the boil and values outside the tables, as well as the boundaries between Burch's time
+    *        bands.  They also include one random sample from every cell of each Mosher grid, generated with a fixed
+    *        seed so that the results are reproducible.
+    *
+    *        Each row contains the IBU formula, whether the hops are pellets, the boil time in minutes, the wort
+    *        specific gravity and the expected utilization percentage.
+    */
+   void testMosherBurchInterpolation_data();
+
+   /**
+    * \brief Verify Mosher interpolation and clamping, and Burch band boundaries
+    *
+    *        Runs once for each row provided by \c testMosherBurchInterpolation_data() and compares the calculated
+    *        utilization with the expected value.  For Mosher, also checks that values outside the table are clamped
+    *        to its edges, and that utilization does not decrease with a longer boil or increase with a higher gravity.
+    */
+   void testMosherBurchInterpolation();
 
    //! \brief \c IbuMethods::checkInputRanges, ie which IBU inputs are outside the range the formula was designed for
    void testIbuInputRanges();
@@ -123,6 +148,13 @@ private slots:
     *        differently from the recipe (eg by mass rather than volume).
     */
    void testStockCheck();
+
+   /**
+    * \brief Check the "Brew-Ready Beers" calculations (see \c RecipeStockStatus and \c StockOverview): matching stock to
+    *        ingredients by name, ingredients that are assumed always to be on hand, stock past its best before date,
+    *        stock on order, which recipes are included, and the order of the results.
+    */
+   void testBrewReadyBeers();
 
    /**
     * \brief Check that, for a yeast with a packet size, we convert between packets and mass when checking and using
@@ -152,6 +184,12 @@ private slots:
     *        what's in the wort at the start of the boil (and not, eg, of what the recipe expects)
     */
    void testPreBoilEfficiency();
+
+   /**
+    * \brief Check that the ABV a brew log takes from the recipe isn't changed by measuring the OG (which should instead
+    *        change the forecast ABV)
+    */
+   void testBrewLogAbv();
 
    /**
     * \brief Check that wort lost with kettle hops (Equipment hop absorption rates) is counted as a kettle loss, that
@@ -296,6 +334,17 @@ private slots:
     *        ABV, nor the efficiency calculated from the OG measured on brew day
     */
    void testPrimingSugar();
+
+   /**
+    * \brief Check that flaked cereals, rice hulls, etc count towards the amount of grain in the mash, and therefore the
+    *        mash water, even if their type is "Other Adjunct" rather than "Grain", but that sugars and extracts don't
+    */
+   void testGrainInMash();
+
+   /**
+    * \brief Check the total amounts of fermentables and hops we show for a recipe
+    */
+   void testIngredientTotals();
 };
 
 #endif
