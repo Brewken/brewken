@@ -4607,7 +4607,11 @@ Pokud máte údaj v bodech na libru na galon (PPG), vydělte ho 1000 a přičtě
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">počáteční hustota</translation>
+        <translation type="obsolete">počáteční hustota</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8579,7 +8583,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation>Měli byste získat %1 převařené mladiny.</translation>
+        <translation type="vanished">Měli byste získat %1 převařené mladiny.</translation>
     </message>
     <message>
         <source>
@@ -9177,6 +9181,22 @@ Mezi kvasnou nádobou a stočením počítejte se ztrátou přibližně %1 (co z
     </message>
     <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14713,7 +14733,7 @@ nádob</translation>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation>Hustota před chmelovarem</translation>
+        <translation type="vanished">Hustota před chmelovarem</translation>
     </message>
     <message>
         <source>FG</source>
@@ -15471,6 +15491,18 @@ nádob</translation>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">Profily kv&amp;ašení</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

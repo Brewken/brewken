@@ -4687,7 +4687,11 @@ Si tienes un valor en puntos por libra por galón (PPG), divídelo entre 1000 y 
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">la densidad inicial</translation>
+        <translation type="obsolete">la densidad inicial</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8632,7 +8636,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation>Deberías tener %1 de mosto después de hervir.</translation>
+        <translation type="vanished">Deberías tener %1 de mosto después de hervir.</translation>
     </message>
     <message>
         <source>
@@ -9229,6 +9233,22 @@ Cuenta con perder alrededor de %1 entre el fermentador y el envasado (lo que que
     </message>
     <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14774,7 +14794,7 @@ recipientes opcionales</translation>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation>Densidad del hervor</translation>
+        <translation type="vanished">Densidad del hervor</translation>
     </message>
     <message>
         <source>FG</source>
@@ -15528,6 +15548,18 @@ recipientes opcionales</translation>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">Perfiles de fermen&amp;tación</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

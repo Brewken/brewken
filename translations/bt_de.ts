@@ -4679,7 +4679,11 @@ Wenn Sie einen Wert in Punkten pro Pfund pro Gallone (PPG) haben, teilen Sie ihn
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">Stammwürze</translation>
+        <translation type="obsolete">Stammwürze</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8644,7 +8648,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation>Sie sollten %1 Würze nach dem Kochen erhalten.</translation>
+        <translation type="vanished">Sie sollten %1 Würze nach dem Kochen erhalten.</translation>
     </message>
     <message>
         <source>
@@ -9237,6 +9241,22 @@ Rechnen Sie mit einem Verlust von etwa %1 zwischen Gärbehälter und Abfüllung 
     </message>
     <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14762,7 +14782,7 @@ Behälter</translation>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation>Pfannevollwürzekonz.</translation>
+        <translation type="vanished">Pfannevollwürzekonz.</translation>
     </message>
     <message>
         <source>FG</source>
@@ -15520,6 +15540,18 @@ Behälter</translation>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">Gär&amp;profile</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

@@ -3631,7 +3631,11 @@ Kui teil on väärtus tihedusühikutes naela ja galloni kohta (PPG), jagage see 
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">algtihedus</translation>
+        <translation type="obsolete">algtihedus</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -6695,7 +6699,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation type="unfinished">Keedujärgselt peaks virret olema %1.</translation>
+        <translation type="obsolete">Keedujärgselt peaks virret olema %1.</translation>
     </message>
     <message>
         <source>
@@ -7252,6 +7256,22 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -11151,7 +11171,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation type="unfinished">Keedu SG</translation>
+        <translation type="obsolete">Keedu SG</translation>
     </message>
     <message>
         <source>FG</source>
@@ -11737,6 +11757,18 @@ vahekaardid</translation>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">Kää&amp;ritamisprofiilid</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

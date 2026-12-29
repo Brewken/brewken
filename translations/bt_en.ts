@@ -3464,7 +3464,7 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>original gravity</source>
+        <source>original gravity (before any top-up water)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6350,10 +6350,6 @@ If you want to use the data that is already there, try again and say No to trans
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>You should have %1 wort post-boil.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>
 You anticipate losing %1 to trub and chiller loss.</source>
         <translation type="unfinished"></translation>
@@ -6899,6 +6895,22 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10640,10 +10652,6 @@ Tabs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Boil SG</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>FG</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11182,6 +11190,18 @@ Tabs</source>
     </message>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

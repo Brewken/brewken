@@ -4739,7 +4739,11 @@ Als u een waarde hebt in punten per pond per gallon (PPG), deel deze dan door 10
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">begin-SG</translation>
+        <translation type="obsolete">begin-SG</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8791,7 +8795,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation>U zou %1 wort moeten hebben na het koken.</translation>
+        <translation type="vanished">U zou %1 wort moeten hebben na het koken.</translation>
     </message>
     <message>
         <source>
@@ -9388,6 +9392,22 @@ Houd rekening met een verlies van ongeveer %1 tussen het gistvat en het afvullen
     </message>
     <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14972,7 +14992,7 @@ vaten</translation>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation>Kook SG</translation>
+        <translation type="vanished">Kook SG</translation>
     </message>
     <message>
         <source>FG</source>
@@ -15734,6 +15754,18 @@ vaten</translation>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">Vergistings&amp;profielen</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

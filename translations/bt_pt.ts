@@ -4643,7 +4643,11 @@ Se você tem um valor em pontos por libra por galão (PPG), divida-o por 1000 e 
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">densidade original</translation>
+        <translation type="obsolete">densidade original</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8612,7 +8616,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation>Você deve ter %1 de mosto após a fervura.</translation>
+        <translation type="vanished">Você deve ter %1 de mosto após a fervura.</translation>
     </message>
     <message>
         <source>
@@ -9205,6 +9209,22 @@ Considere uma perda de cerca de %1 entre o fermentador e o envase (o que fica no
     </message>
     <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14777,7 +14797,7 @@ Opcionais</translation>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation>SG de Fervura</translation>
+        <translation type="vanished">SG de Fervura</translation>
     </message>
     <message>
         <source>FG</source>
@@ -15535,6 +15555,18 @@ Opcionais</translation>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">Perfis de Fe&amp;rmentação</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
