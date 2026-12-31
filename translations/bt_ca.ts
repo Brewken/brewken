@@ -9392,6 +9392,10 @@ Compteu que es perdran aproximadament %1 entre el fermentador i l&apos;envasamen
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -11929,7 +11933,7 @@ Compteu que es perdran aproximadament %1 entre el fermentador i l&apos;envasamen
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">La maceració de la recepta no té aigua, de manera que no hi ha on afegir sals. Configureu primer la maceració (p. ex. amb l&apos;ajust automàtic de l&apos;editor de maceració).</translation>
+        <translation type="obsolete">La maceració de la recepta no té aigua, de manera que no hi ha on afegir sals. Configureu primer la maceració (p. ex. amb l&apos;ajust automàtic de l&apos;editor de maceració).</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -12014,6 +12018,14 @@ Compteu que es perdran aproximadament %1 entre el fermentador i l&apos;envasamen
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">Afegeix agents per a l&apos;aigua</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17803,7 +17815,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">Com afegiu les sals i l&apos;àcid a l&apos;aigua d&apos;elaboració. Si tracteu tota l&apos;aigua (de maceració i de rentat) junta al començament de l&apos;elaboració, cada agent per a l&apos;aigua s&apos;afegeix a tota. Si tracteu per separat l&apos;aigua de maceració i la de rentat, cada agent per a l&apos;aigua va on indica la seva addició: Maceració sense cap pas (o amb un pas que no és de rentat) és l&apos;aigua de maceració, Maceració amb un pas de rentat és l&apos;aigua de rentat, i Ebullició és l&apos;olla. El perfil final de l&apos;aigua és el mateix en tots dos casos, però només el que hi ha a l&apos;aigua de maceració afecta el pH de la maceració. Quan es tracta l&apos;aigua per separat, Ajust automàtic reparteix cada sal entre l&apos;aigua de maceració i la de rentat segons la quantitat que hi ha de cadascuna.</translation>
+        <translation type="obsolete">Com afegiu les sals i l&apos;àcid a l&apos;aigua d&apos;elaboració. Si tracteu tota l&apos;aigua (de maceració i de rentat) junta al començament de l&apos;elaboració, cada agent per a l&apos;aigua s&apos;afegeix a tota. Si tracteu per separat l&apos;aigua de maceració i la de rentat, cada agent per a l&apos;aigua va on indica la seva addició: Maceració sense cap pas (o amb un pas que no és de rentat) és l&apos;aigua de maceració, Maceració amb un pas de rentat és l&apos;aigua de rentat, i Ebullició és l&apos;olla. El perfil final de l&apos;aigua és el mateix en tots dos casos, però només el que hi ha a l&apos;aigua de maceració afecta el pH de la maceració. Quan es tracta l&apos;aigua per separat, Ajust automàtic reparteix cada sal entre l&apos;aigua de maceració i la de rentat segons la quantitat que hi ha de cadascuna.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -17812,6 +17824,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">Tracta per separat l&apos;aigua de maceració i la de rentat</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

@@ -9428,6 +9428,10 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -11890,7 +11894,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation>Mäsken i receptet saknar vatten att tillsätta salter i. Ställ först in mäsken, till exempel med Autojustera i mäskredigeraren.</translation>
+        <translation type="vanished">Mäsken i receptet saknar vatten att tillsätta salter i. Ställ först in mäsken, till exempel med Autojustera i mäskredigeraren.</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -11975,6 +11979,14 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     <message>
         <source>Add water agents</source>
         <translation>Lägg till vattenbehandlingsmedel</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17712,7 +17724,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation>Så här tillsätter du salter och syra i bryggvattnet. Om du behandlar allt vatten (mäskvatten och lakvatten) tillsammans vid bryggstart tillsätts varje medel i hela vattenmängden. Om du behandlar mäskvatten och lakvatten separat avgör inställningen för varje giva var medlet tillsätts. ”Mäskning” utan angivet steg eller med ett annat steg än ett laksteg avser mäskvattnet. ”Mäskning” med ett laksteg avser lakvattnet och ”Kok” avser kokkärlet. Vattnets slutprofil blir densamma i båda fallen, men bara det som tillsätts i mäskvattnet påverkar mäskens pH. Vid separat behandling fördelar Autojustera varje salt mellan mäskvattnet och lakvattnet i proportion till vattenmängderna.</translation>
+        <translation type="vanished">Så här tillsätter du salter och syra i bryggvattnet. Om du behandlar allt vatten (mäskvatten och lakvatten) tillsammans vid bryggstart tillsätts varje medel i hela vattenmängden. Om du behandlar mäskvatten och lakvatten separat avgör inställningen för varje giva var medlet tillsätts. ”Mäskning” utan angivet steg eller med ett annat steg än ett laksteg avser mäskvattnet. ”Mäskning” med ett laksteg avser lakvattnet och ”Kok” avser kokkärlet. Vattnets slutprofil blir densamma i båda fallen, men bara det som tillsätts i mäskvattnet påverkar mäskens pH. Vid separat behandling fördelar Autojustera varje salt mellan mäskvattnet och lakvattnet i proportion till vattenmängderna.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -17721,6 +17733,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation>Mäsk- och lakvatten separat</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

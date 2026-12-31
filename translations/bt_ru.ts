@@ -9217,6 +9217,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -11687,7 +11691,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">В затирании рецепта нет воды, поэтому некуда добавлять соли.  Сначала настройте затирание (например, с помощью автоподбора в редакторе затирания).</translation>
+        <translation type="obsolete">В затирании рецепта нет воды, поэтому некуда добавлять соли.  Сначала настройте затирание (например, с помощью автоподбора в редакторе затирания).</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -11772,6 +11776,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">Добавить добавки для воды</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17463,7 +17475,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">Как вы добавляете соли и кислоту в воду для варки. Если вся вода (для затирания и промывки) обрабатывается вместе в начале варки, каждая добавка распределяется по всей воде. Если вода для затирания и промывки обрабатывается отдельно, каждая добавка попадает туда, куда указано: «Затирание» без этапа (или с этапом, который не является промывкой) — вода для затирания, «Затирание» с этапом промывки — вода для промывки, а «Кипячение» — котёл. Итоговый профиль воды в обоих случаях одинаков, но на pH затора влияет только то, что есть в воде для затирания. При раздельной обработке автоподбор делит каждую соль между водой для затирания и промывки пропорционально их объёмам.</translation>
+        <translation type="obsolete">Как вы добавляете соли и кислоту в воду для варки. Если вся вода (для затирания и промывки) обрабатывается вместе в начале варки, каждая добавка распределяется по всей воде. Если вода для затирания и промывки обрабатывается отдельно, каждая добавка попадает туда, куда указано: «Затирание» без этапа (или с этапом, который не является промывкой) — вода для затирания, «Затирание» с этапом промывки — вода для промывки, а «Кипячение» — котёл. Итоговый профиль воды в обоих случаях одинаков, но на pH затора влияет только то, что есть в воде для затирания. При раздельной обработке автоподбор делит каждую соль между водой для затирания и промывки пропорционально их объёмам.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -17472,6 +17484,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">Обрабатывать воду для затирания и промывки отдельно</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

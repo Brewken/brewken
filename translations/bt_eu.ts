@@ -7341,6 +7341,10 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -9244,7 +9248,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">Errezetaren maserazioak ez du urik; beraz, ez dago gatzik gehitzeko lekurik.  Konfiguratu maserazioa lehenik (adib. maserazio-editoreko Doikuntza automatikoarekin).</translation>
+        <translation type="obsolete">Errezetaren maserazioak ez du urik; beraz, ez dago gatzik gehitzeko lekurik.  Konfiguratu maserazioa lehenik (adib. maserazio-editoreko Doikuntza automatikoarekin).</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -9329,6 +9333,14 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">Gehitu ur-gehigarriak</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13377,7 +13389,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">Gatzak eta azidoa garagardogintzako urari gehitzeko modua. Prestaketaren hasieran ur guztia (maseraziokoa eta ikuzketakoa) batera tratatzen baduzu, ur-gehigarri bakoitza ur guztiari gehitzen zaio. Maserazio- eta ikuzketa-ura bereizita tratatzen badituzu, ur-gehigarri bakoitza bere gehiketak dioen tokira doa: Maserazioa urratsik gabe (edo ikuzketa-urratsa ez den urrats batekin) maserazio-ura da, Maserazioa ikuzketa-urrats batekin ikuzketa-ura da, eta Irakitea galdara da. Amaierako ur-profila bera da bi kasuetan, baina maserazio-urean dagoenak soilik eragiten dio maserazioaren pH-ari. Ura bereizita tratatzean, Doikuntza automatikoak maserazio- eta ikuzketa-uraren artean banatzen du gatz bakoitza, bakoitzetik dagoen kantitatearen arabera.</translation>
+        <translation type="obsolete">Gatzak eta azidoa garagardogintzako urari gehitzeko modua. Prestaketaren hasieran ur guztia (maseraziokoa eta ikuzketakoa) batera tratatzen baduzu, ur-gehigarri bakoitza ur guztiari gehitzen zaio. Maserazio- eta ikuzketa-ura bereizita tratatzen badituzu, ur-gehigarri bakoitza bere gehiketak dioen tokira doa: Maserazioa urratsik gabe (edo ikuzketa-urratsa ez den urrats batekin) maserazio-ura da, Maserazioa ikuzketa-urrats batekin ikuzketa-ura da, eta Irakitea galdara da. Amaierako ur-profila bera da bi kasuetan, baina maserazio-urean dagoenak soilik eragiten dio maserazioaren pH-ari. Ura bereizita tratatzean, Doikuntza automatikoak maserazio- eta ikuzketa-uraren artean banatzen du gatz bakoitza, bakoitzetik dagoen kantitatearen arabera.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -13386,6 +13398,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">Tratatu maserazio- eta ikuzketa-ura bereizita</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

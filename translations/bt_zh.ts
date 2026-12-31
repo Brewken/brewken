@@ -8871,6 +8871,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -11071,7 +11075,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">配方的糖化中没有水，因此无处添加矿物盐。请先设置糖化（例如在糖化编辑器中使用“自动调整”）。</translation>
+        <translation type="obsolete">配方的糖化中没有水，因此无处添加矿物盐。请先设置糖化（例如在糖化编辑器中使用“自动调整”）。</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -11156,6 +11160,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">添加水处理剂</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16839,7 +16851,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">向酿造用水中添加盐和酸的方式。如果在酿造开始时将所有水（糖化和洗糟）一起处理，则每种水处理剂都会加入全部水中。如果分别处理糖化用水和洗糟水，则每种水处理剂按其添加设置加入：“糖化”且未指定步骤（或指定的不是洗糟步骤）表示糖化用水，“糖化”且指定洗糟步骤表示洗糟水，“煮沸”表示煮沸锅。两种方式的最终水质相同，但只有糖化用水中的成分会影响糖化 pH。分别处理时，“自动调整”会按糖化用水和洗糟水的水量比例分配每种盐。</translation>
+        <translation type="obsolete">向酿造用水中添加盐和酸的方式。如果在酿造开始时将所有水（糖化和洗糟）一起处理，则每种水处理剂都会加入全部水中。如果分别处理糖化用水和洗糟水，则每种水处理剂按其添加设置加入：“糖化”且未指定步骤（或指定的不是洗糟步骤）表示糖化用水，“糖化”且指定洗糟步骤表示洗糟水，“煮沸”表示煮沸锅。两种方式的最终水质相同，但只有糖化用水中的成分会影响糖化 pH。分别处理时，“自动调整”会按糖化用水和洗糟水的水量比例分配每种盐。</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -16848,6 +16860,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">分别处理糖化用水和洗糟水</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

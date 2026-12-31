@@ -7309,6 +7309,10 @@ Fermantör ile paketleme arasında yaklaşık %1 kayıp öngörün (kuru şerbet
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -9169,7 +9173,7 @@ Diğer acılık bileşiklerinden (çoğunlukla okside alfa asitler) %L1 IBU</tra
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">Reçetenin mayşesinde su yok, bu nedenle tuz eklenecek bir şey de yok.  Önce mayşeyi ayarlayın (ör. mayşe düzenleyicisindeki Otomatik Ayarla ile).</translation>
+        <translation type="obsolete">Reçetenin mayşesinde su yok, bu nedenle tuz eklenecek bir şey de yok.  Önce mayşeyi ayarlayın (ör. mayşe düzenleyicisindeki Otomatik Ayarla ile).</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -9254,6 +9258,14 @@ Diğer acılık bileşiklerinden (çoğunlukla okside alfa asitler) %L1 IBU</tra
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">Su katkıları ekle</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13181,7 +13193,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">Demleme suyunuza tuz ve asidi nasıl eklediğiniz.  Demlemenin başında tüm suyu (mayşe ve yıkama) birlikte işlerseniz her su katkısı suyun tamamına eklenir.  Mayşe ve yıkama suyunu ayrı ayrı işlerseniz her su katkısı, eklemesinde belirtilen yere gider: adımsız Mayşe (veya yıkama adımı olmayan bir adım) mayşe suyunu, yıkama adımlı Mayşe yıkama suyunu, Kaynatma ise kazanı belirtir.  Son su profili her iki durumda da aynıdır, ancak mayşe pH&apos;ını yalnızca mayşe suyundakiler etkiler.  Su ayrı ayrı işlenirken Otomatik Ayarla, her tuzu mayşe ve yıkama suyunun miktarlarına göre ikisi arasında paylaştırır.</translation>
+        <translation type="obsolete">Demleme suyunuza tuz ve asidi nasıl eklediğiniz.  Demlemenin başında tüm suyu (mayşe ve yıkama) birlikte işlerseniz her su katkısı suyun tamamına eklenir.  Mayşe ve yıkama suyunu ayrı ayrı işlerseniz her su katkısı, eklemesinde belirtilen yere gider: adımsız Mayşe (veya yıkama adımı olmayan bir adım) mayşe suyunu, yıkama adımlı Mayşe yıkama suyunu, Kaynatma ise kazanı belirtir.  Son su profili her iki durumda da aynıdır, ancak mayşe pH&apos;ını yalnızca mayşe suyundakiler etkiler.  Su ayrı ayrı işlenirken Otomatik Ayarla, her tuzu mayşe ve yıkama suyunun miktarlarına göre ikisi arasında paylaştırır.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -13190,6 +13202,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">Mayşe ve yıkama suyunu ayrı ayrı işle</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

@@ -9269,6 +9269,10 @@ Considere uma perda de cerca de %1 entre o fermentador e o envase (o que fica no
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -11766,7 +11770,7 @@ Considere uma perda de cerca de %1 entre o fermentador e o envase (o que fica no
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">A mostura da receita não tem água, por isso não há onde adicionar sais.  Configure primeiro a mostura (por exemplo, com o Ajuste Automático no editor de mostura).</translation>
+        <translation type="obsolete">A mostura da receita não tem água, por isso não há onde adicionar sais.  Configure primeiro a mostura (por exemplo, com o Ajuste Automático no editor de mostura).</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -11851,6 +11855,14 @@ Considere uma perda de cerca de %1 entre o fermentador e o envase (o que fica no
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">Adicionar corretores de água</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17648,7 +17660,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">Como você adiciona sais e ácido à água cervejeira. Se você trata toda a água (de mostura e de aspersão) junta no início da brassagem, cada corretor de água vai para a água toda. Se você trata a água de mostura e a de aspersão separadamente, cada corretor de água vai para onde a adição indica: Mostura sem etapa (ou com uma etapa que não seja de aspersão) é a água de mostura, Mostura com uma etapa de aspersão é a água de aspersão, e Fervura é a panela. O perfil final da água é o mesmo nos dois casos, mas só o que está na água de mostura afeta o pH da mostura. Ao tratar a água separadamente, o Ajuste Automático divide cada sal entre a água de mostura e a de aspersão conforme a quantidade de cada uma.</translation>
+        <translation type="obsolete">Como você adiciona sais e ácido à água cervejeira. Se você trata toda a água (de mostura e de aspersão) junta no início da brassagem, cada corretor de água vai para a água toda. Se você trata a água de mostura e a de aspersão separadamente, cada corretor de água vai para onde a adição indica: Mostura sem etapa (ou com uma etapa que não seja de aspersão) é a água de mostura, Mostura com uma etapa de aspersão é a água de aspersão, e Fervura é a panela. O perfil final da água é o mesmo nos dois casos, mas só o que está na água de mostura afeta o pH da mostura. Ao tratar a água separadamente, o Ajuste Automático divide cada sal entre a água de mostura e a de aspersão conforme a quantidade de cada uma.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -17657,6 +17669,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">Tratar separadamente a água de mostura e a de aspersão</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

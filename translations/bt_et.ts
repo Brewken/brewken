@@ -7316,6 +7316,10 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
         <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -9184,7 +9188,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">Retsepti mäskis pole vett, seega pole soolasid millelegi lisada. Seadistage esmalt mäsk (nt automaatse korrigeerimisega mäskiredaktoris).</translation>
+        <translation type="obsolete">Retsepti mäskis pole vett, seega pole soolasid millelegi lisada. Seadistage esmalt mäsk (nt automaatse korrigeerimisega mäskiredaktoris).</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -9269,6 +9273,14 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">Lisa veetöötlusained</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13205,7 +13217,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">Kuidas te soolasid ja hapet pruulimisveele lisate. Kui töötlete kogu vett (mäski- ja loputusvett) pruulimise alguses koos, läheb iga veetöötlusaine kogu vette. Kui töötlete mäski- ja loputusvett eraldi, läheb iga veetöötlusaine sinna, mida näitab selle lisamine: mäsk ilma sammuta (või sammuga, mis pole loputussamm) on mäskivesi, mäsk loputussammuga on loputusvesi ja keetmine on keedupott. Lõplik veeprofiil on mõlemal juhul sama, kuid mäski pH-d mõjutab ainult see, mis on mäskivees. Vee eraldi töötlemisel jagab automaatne korrigeerimine iga soola mäski- ja loputusvee vahel nende koguste järgi.</translation>
+        <translation type="obsolete">Kuidas te soolasid ja hapet pruulimisveele lisate. Kui töötlete kogu vett (mäski- ja loputusvett) pruulimise alguses koos, läheb iga veetöötlusaine kogu vette. Kui töötlete mäski- ja loputusvett eraldi, läheb iga veetöötlusaine sinna, mida näitab selle lisamine: mäsk ilma sammuta (või sammuga, mis pole loputussamm) on mäskivesi, mäsk loputussammuga on loputusvesi ja keetmine on keedupott. Lõplik veeprofiil on mõlemal juhul sama, kuid mäski pH-d mõjutab ainult see, mis on mäskivees. Vee eraldi töötlemisel jagab automaatne korrigeerimine iga soola mäski- ja loputusvee vahel nende koguste järgi.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -13214,6 +13226,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">Töötle mäski- ja loputusvett eraldi</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
