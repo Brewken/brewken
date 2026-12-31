@@ -659,6 +659,21 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
     </message>
 </context>
 <context>
+    <name>BrewLogWidget</name>
+    <message>
+        <source>Lower than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Higher than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>BrewReadyBeersTableModel</name>
     <message>
         <source>Can&apos;t tell</source>
@@ -4994,6 +5009,10 @@ Maserazio honen kopia bat egin nahi duzu errezeta horrentzat, beste ezeri eragin
     <message>
         <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
         <translation type="unfinished">&quot;%1&quot; errezetak ez du hartzigarririk; beraz, ez dago zuzenketarako helburuko OGrik.</translation>
+    </message>
+    <message>
+        <source>With this volume, there would not be any wort left to go into the fermenter after the boil.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11942,15 +11961,15 @@ fitxak</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Water added after the boil and before fermentation, to make up the batch size.  Leave blank if there is none</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Pre-boil top-up water</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Water added after the mash (if any) and before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
+        <source>Water added between boil and fermentation to make up the batch size.  Blank means none.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -12394,7 +12413,7 @@ fitxak</translation>
     </message>
     <message>
         <source>Measured pre-boil volume</source>
-        <translation type="unfinished">Neurtutako irakite aurreko bolumena</translation>
+        <translation type="obsolete">Neurtutako irakite aurreko bolumena</translation>
     </message>
     <message>
         <source>Final Batch Size</source>
@@ -12402,7 +12421,7 @@ fitxak</translation>
     </message>
     <message>
         <source>Estimated batch size after correction</source>
-        <translation type="unfinished">Zuzenketaren ondoren estimatutako sortaren tamaina</translation>
+        <translation type="obsolete">Zuzenketaren ondoren estimatutako sortaren tamaina</translation>
     </message>
     <message>
         <source>Calculate</source>
@@ -12410,11 +12429,11 @@ fitxak</translation>
     </message>
     <message>
         <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG in the boil.</source>
-        <translation type="unfinished">Aurreikusitako eraginkortasuna gainditzen edo lortzen ez baduzu, tresna honek irakiteko OG zuzentzen lagunduko dizu.</translation>
+        <translation type="obsolete">Aurreikusitako eraginkortasuna gainditzen edo lortzen ez baduzu, tresna honek irakiteko OG zuzentzen lagunduko dizu.</translation>
     </message>
     <message>
         <source>NB: this tool makes the assumption that you are not going to add any water post boil.</source>
-        <translation type="unfinished">OHARRA: tresna honek irakin ondoren urik gehituko ez duzula suposatzen du.</translation>
+        <translation type="obsolete">OHARRA: tresna honek irakin ondoren urik gehituko ez duzula suposatzen du.</translation>
     </message>
     <message>
         <source>From current recipe</source>
@@ -12458,11 +12477,71 @@ fitxak</translation>
     </message>
     <message>
         <source>Amount To Add</source>
-        <translation type="unfinished">Gehitu beharreko kantitatea</translation>
+        <translation type="obsolete">Gehitu beharreko kantitatea</translation>
     </message>
     <message>
         <source>Amount of Sugar or DME to add to the boil</source>
-        <translation type="unfinished">Irakiteari gehitu beharreko azukre edo DME kantitatea</translation>
+        <translation type="obsolete">Irakiteari gehitu beharreko azukre edo DME kantitatea</translation>
+    </message>
+    <message>
+        <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Take the gravity and volume after adding any pre-boil top-up water, and after stirring it in well.  The tool allows for what the boil evaporates, for wort left behind in the kettle, and for any extract or sugar in the recipe that you have not added yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Measured pre-boil volume (including any pre-boil top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water you are planning to add after the boil and before fermentation.  From current recipe, but you can change it here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>What the gravity in the kettle should be at the end of the boil, before adding the pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Estimated amount of wort in the fermenter after correction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remedy: Change Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total to Add</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of water to add before fermentation, instead of what you had planned</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of Sugar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of table sugar (sucrose) to add to the boil, if not using DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OR Amount of DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of dry malt extract to add to the boil, if not using sugar</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
