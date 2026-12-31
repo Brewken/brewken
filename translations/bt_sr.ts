@@ -1444,6 +1444,17 @@ Right-click to choose units.</source>
         <source>Export (to dotBeer)</source>
         <translation type="unfinished">Извези (у dotBeer)</translation>
     </message>
+    <message>
+        <source>Cannot merge locked records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merging deletes all but one of the selected records, and locked records cannot be deleted.  So, no more than one of the records can be locked.
+
+The following are locked:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>CurrencyInfo</name>
