@@ -255,7 +255,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -378,7 +378,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -612,7 +612,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation>Utbyte till kokkärlet</translation>
+        <translation type="vanished">Utbyte till kokkärlet</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -652,7 +652,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation>Beräknat utbyte</translation>
+        <translation type="vanished">Beräknat utbyte</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -754,6 +754,18 @@ Högerklicka för att välja enhet.</translation>
         <source>Top-Up Water (Pre-Boil)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewLogWidget</name>
@@ -768,6 +780,10 @@ Högerklicka för att välja enhet.</translation>
     <message>
         <source>Higher than expected.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">Ej tillämpligt</translation>
     </message>
 </context>
 <context>
@@ -5202,7 +5218,7 @@ Om du har ett värde i poäng per pound per gallon (PPG) delar du det med 1000 o
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation>Ändra receptets utbyte</translation>
+        <translation type="vanished">Ändra receptets utbyte</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -5509,6 +5525,10 @@ Skapa ett ärende på %1 om du behöver hjälp.</translation>
     </message>
     <message>
         <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9094,7 +9114,7 @@ Slutvolymen i kärlet för primärjäsning är %1.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -9441,6 +9461,14 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Brygghusutbyte</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9955,7 +9983,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>OG</source>
@@ -10103,7 +10131,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation>Utbyte till kokkärlet</translation>
+        <translation type="vanished">Utbyte till kokkärlet</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -10123,7 +10151,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation>Brygghusutbyte</translation>
+        <translation type="vanished">Brygghusutbyte</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -10561,7 +10589,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation>Receptet anpassas till den valda utrustningens satsstorlek och utbyte</translation>
+        <translation type="vanished">Receptet anpassas till den valda utrustningens satsstorlek och utbyte</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -10569,7 +10597,15 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation>Nytt utbyte (%)</translation>
+        <translation type="vanished">Nytt utbyte (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10584,7 +10620,11 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation>Guiden hjälper dig att anpassa receptet till en annan satsstorlek eller ett annat utbyte. Välj en utrustningsprofil med önskad satsstorlek och önskat utbyte så räknar guiden automatiskt om ingrediensmängderna.</translation>
+        <translation type="vanished">Guiden hjälper dig att anpassa receptet till en annan satsstorlek eller ett annat utbyte. Välj en utrustningsprofil med önskad satsstorlek och önskat utbyte så räknar guiden automatiskt om ingrediensmängderna.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10608,6 +10648,14 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation>Vattenmängderna i mäsken är oförändrade. Du behöver troligen använda Autojustera i mäskredigeraren för att räkna om dem.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Skala recept</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12917,11 +12965,11 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation>Utbyte till kokkärlet i procent</translation>
+        <translation type="vanished">Utbyte till kokkärlet i procent</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation>Utbyte till kokkärlet</translation>
+        <translation type="vanished">Utbyte till kokkärlet</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -15002,7 +15050,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation>Det utbyte du räknar med</translation>
+        <translation type="vanished">Det utbyte du räknar med</translation>
     </message>
     <message>
         <source>Style</source>
@@ -15626,7 +15674,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation>Utb&amp;yte</translation>
+        <translation type="vanished">Utb&amp;yte</translation>
     </message>
     <message>
         <source>Target</source>
@@ -15815,6 +15863,10 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -17086,11 +17138,11 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation>Förvalt utbyte för nya recept</translation>
+        <translation type="vanished">Förvalt utbyte för nya recept</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -17172,6 +17224,14 @@ Endast mIBU och SMPH beräknar beska från humle som tillsätts efter koket (t.e
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Brygghusutbyte</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

@@ -251,7 +251,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Ефикасност</translation>
+        <translation type="obsolete">Ефикасност</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -374,7 +374,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Ефикасност</translation>
+        <translation type="vanished">Ефикасност</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -604,7 +604,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation type="unfinished">Ефикасност до котла за кључање</translation>
+        <translation type="obsolete">Ефикасност до котла за кључање</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -640,7 +640,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation type="unfinished">Предвиђена ефикасност</translation>
+        <translation type="obsolete">Предвиђена ефикасност</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -738,6 +738,18 @@ Right-click to choose units.</source>
         <source>Top-Up Water (Pre-Boil)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewLogWidget</name>
@@ -752,6 +764,10 @@ Right-click to choose units.</source>
     <message>
         <source>Higher than expected.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">Н/П</translation>
     </message>
 </context>
 <context>
@@ -4880,7 +4896,7 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation type="unfinished">Промени ефикасност рецепта</translation>
+        <translation type="obsolete">Промени ефикасност рецепта</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -5188,6 +5204,10 @@ If you need help, please open an issue at %1</source>
     </message>
     <message>
         <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8610,7 +8630,7 @@ The final volume in the primary is %1.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Ефикасност</translation>
+        <translation type="obsolete">Ефикасност</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -8958,6 +8978,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Ефикасност пивнице</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9506,7 +9534,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Ефикасност</translation>
+        <translation type="vanished">Ефикасност</translation>
     </message>
     <message>
         <source>OG</source>
@@ -9638,7 +9666,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation type="unfinished">Ефик. до котла</translation>
+        <translation type="obsolete">Ефик. до котла</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -9650,7 +9678,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation type="unfinished">Ефик. пивнице</translation>
+        <translation type="obsolete">Ефик. пивнице</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -10067,7 +10095,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation type="unfinished">Рецепт ће бити скалиран према величини шарже и ефикасности изабране опреме</translation>
+        <translation type="obsolete">Рецепт ће бити скалиран према величини шарже и ефикасности изабране опреме</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -10075,7 +10103,15 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation type="unfinished">Нова ефикасност (%)</translation>
+        <translation type="obsolete">Нова ефикасност (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10086,7 +10122,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation type="unfinished">Овај чаробњак ће вам помоћи да скалирате рецепт на другу величину или ефикасност.  Изаберите другу опрему са новом величином шарже и/или ефикасношћу и чаробњак ће аутоматски скалирати састојке рецепта.</translation>
+        <translation type="obsolete">Овај чаробњак ће вам помоћи да скалирате рецепт на другу величину или ефикасност.  Изаберите другу опрему са новом величином шарже и/или ефикасношћу и чаробњак ће аутоматски скалирати састојке рецепта.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10110,6 +10150,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation type="unfinished">Количине воде за комљење нису промењене, па ћете вероватно морати да употребите Аутоматски прилагоди у уређивачу комљења да бисте израчунали нове.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Скалирај рецепт</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12241,11 +12289,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation type="unfinished">Проценат ефикасности до котла за кључање</translation>
+        <translation type="obsolete">Проценат ефикасности до котла за кључање</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation type="unfinished">Ефикасност до котла за кључање</translation>
+        <translation type="obsolete">Ефикасност до котла за кључање</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -13902,7 +13950,7 @@ Tabs</source>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation type="unfinished">Очекивана ефикасност екстракције</translation>
+        <translation type="obsolete">Очекивана ефикасност екстракције</translation>
     </message>
     <message>
         <source>Style</source>
@@ -14350,7 +14398,7 @@ Tabs</source>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation type="unfinished">&amp;Ефикасност</translation>
+        <translation type="obsolete">&amp;Ефикасност</translation>
     </message>
     <message>
         <source>Target</source>
@@ -14535,6 +14583,10 @@ Tabs</source>
     </message>
     <message>
         <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15475,11 +15527,11 @@ Tabs</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Ефикасност</translation>
+        <translation type="obsolete">Ефикасност</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation type="unfinished">Подразумевана ефикасност за нове рецепте</translation>
+        <translation type="obsolete">Подразумевана ефикасност за нове рецепте</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -15561,6 +15613,14 @@ Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Ефикасност пивнице</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

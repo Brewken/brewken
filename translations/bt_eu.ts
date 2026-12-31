@@ -214,7 +214,7 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eraginkortasuna</translation>
+        <translation type="obsolete">Eraginkortasuna</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -333,7 +333,7 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Eraginkortasuna</translation>
+        <translation type="vanished">Eraginkortasuna</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -523,7 +523,7 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation type="unfinished">Irakite-galdarara arteko eraginkortasuna</translation>
+        <translation type="obsolete">Irakite-galdarara arteko eraginkortasuna</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -559,7 +559,7 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation type="unfinished">Aurreikusitako eraginkortasuna</translation>
+        <translation type="obsolete">Aurreikusitako eraginkortasuna</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -657,6 +657,18 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
         <source>Top-Up Water (Pre-Boil)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewLogWidget</name>
@@ -671,6 +683,10 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
     <message>
         <source>Higher than expected.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">E/G</translation>
     </message>
 </context>
 <context>
@@ -3927,7 +3943,7 @@ Balioa libera eta galoi bakoitzeko puntutan (PPG) baduzu, zatitu 1000z eta gehit
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation type="unfinished">Aldatu errezetaren eraginkortasuna</translation>
+        <translation type="obsolete">Aldatu errezetaren eraginkortasuna</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -4234,6 +4250,10 @@ Laguntza behar baduzu, ireki arazo-txosten bat hemen: %1</translation>
     </message>
     <message>
         <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7015,7 +7035,7 @@ Lehen hartzidurako azken bolumena %1 da.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eraginkortasuna</translation>
+        <translation type="obsolete">Eraginkortasuna</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -7354,6 +7374,14 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Ekoizpen-eraginkortasuna</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7697,7 +7725,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Eraginkortasuna</translation>
+        <translation type="vanished">Eraginkortasuna</translation>
     </message>
     <message>
         <source>OG</source>
@@ -7829,7 +7857,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation type="unfinished">Efiz. galdarara</translation>
+        <translation type="obsolete">Efiz. galdarara</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -7841,7 +7869,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation type="unfinished">Ekoizpen-efiz.</translation>
+        <translation type="obsolete">Ekoizpen-efiz.</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -8144,7 +8172,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation type="unfinished">Errezeta hautatutako ekipamenduaren sortaren tamainara eta eraginkortasunera eskalatuko da</translation>
+        <translation type="obsolete">Errezeta hautatutako ekipamenduaren sortaren tamainara eta eraginkortasunera eskalatuko da</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -8152,7 +8180,15 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation type="unfinished">Eraginkortasun berria (%)</translation>
+        <translation type="obsolete">Eraginkortasun berria (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8163,7 +8199,11 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation type="unfinished">Morroi honek errezeta bat beste tamaina edo eraginkortasun batera eskalatzen lagunduko dizu.  Hautatu sortaren tamaina eta/edo eraginkortasun berria duen beste ekipamendu bat, eta morroiak errezetaren osagaiak automatikoki eskalatuko ditu.</translation>
+        <translation type="obsolete">Morroi honek errezeta bat beste tamaina edo eraginkortasun batera eskalatzen lagunduko dizu.  Hautatu sortaren tamaina eta/edo eraginkortasun berria duen beste ekipamendu bat, eta morroiak errezetaren osagaiak automatikoki eskalatuko ditu.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8187,6 +8227,14 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation type="unfinished">Maserazioko ur-kantitateak ez dira aldatu; beraz, ziurrenik maserazio-editoreko Doikuntza automatikoa erabili beharko duzu berriak kalkulatzeko.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Eskalatu errezeta</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9991,11 +10039,11 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation type="unfinished">Irakite-galdarara arteko eraginkortasun-ehunekoa</translation>
+        <translation type="obsolete">Irakite-galdarara arteko eraginkortasun-ehunekoa</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation type="unfinished">Irakite-galdarara arteko eraginkortasuna</translation>
+        <translation type="obsolete">Irakite-galdarara arteko eraginkortasuna</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -11360,7 +11408,7 @@ fitxak</translation>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation type="unfinished">Espero duzun erauzketa-eraginkortasuna</translation>
+        <translation type="obsolete">Espero duzun erauzketa-eraginkortasuna</translation>
     </message>
     <message>
         <source>Style</source>
@@ -11808,7 +11856,7 @@ fitxak</translation>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation type="unfinished">Eraginkortas&amp;una</translation>
+        <translation type="obsolete">Eraginkortas&amp;una</translation>
     </message>
     <message>
         <source>Target</source>
@@ -11993,6 +12041,10 @@ fitxak</translation>
     </message>
     <message>
         <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -12795,11 +12847,11 @@ fitxak</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eraginkortasuna</translation>
+        <translation type="obsolete">Eraginkortasuna</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation type="unfinished">Errezeta berrietan ezarri beharreko eraginkortasun lehenetsia</translation>
+        <translation type="obsolete">Errezeta berrietan ezarri beharreko eraginkortasun lehenetsia</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -12881,6 +12933,14 @@ mIBU eta SMPH soilik ematen dituzte IBUak sua itzali ondoren gehitutako lupuluet
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Ekoizpen-eraginkortasuna</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

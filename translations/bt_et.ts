@@ -214,7 +214,7 @@ Paremklõps võimaldab valida ühikud.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Efektiivsus</translation>
+        <translation type="obsolete">Efektiivsus</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -333,7 +333,7 @@ Paremklõps võimaldab valida ühikud.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Efektiivsus</translation>
+        <translation type="vanished">Efektiivsus</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -515,7 +515,7 @@ Paremklõps võimaldab valida ühikud.</translation>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation type="unfinished">Efektiivsus keedupotti</translation>
+        <translation type="obsolete">Efektiivsus keedupotti</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -551,7 +551,7 @@ Paremklõps võimaldab valida ühikud.</translation>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation type="unfinished">Prognoositud efektiivsus</translation>
+        <translation type="obsolete">Prognoositud efektiivsus</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -649,6 +649,18 @@ Paremklõps võimaldab valida ühikud.</translation>
         <source>Top-Up Water (Pre-Boil)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewLogWidget</name>
@@ -663,6 +675,10 @@ Paremklõps võimaldab valida ühikud.</translation>
     <message>
         <source>Higher than expected.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">Puudub</translation>
     </message>
 </context>
 <context>
@@ -3926,7 +3942,7 @@ Kui teil on väärtus tihedusühikutes naela ja galloni kohta (PPG), jagage see 
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation type="unfinished">Muuda retsepti efektiivsust</translation>
+        <translation type="obsolete">Muuda retsepti efektiivsust</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -4233,6 +4249,10 @@ Kui vajate abi, looge palun teema aadressil %1</translation>
     </message>
     <message>
         <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6990,7 +7010,7 @@ Lõplik kogus esmases käärimisanumas on %1.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Efektiivsus</translation>
+        <translation type="obsolete">Efektiivsus</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -7331,6 +7351,14 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
         <source>Percentage reverse-osmosis water in top-up</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Pruulikoja efektiivsus</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RecipeAddition</name>
@@ -7664,7 +7692,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Efektiivsus</translation>
+        <translation type="vanished">Efektiivsus</translation>
     </message>
     <message>
         <source>OG</source>
@@ -7796,7 +7824,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation type="unfinished">Efekt. keedupotti</translation>
+        <translation type="obsolete">Efekt. keedupotti</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -7808,7 +7836,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation type="unfinished">Pruulikoja efekt.</translation>
+        <translation type="obsolete">Pruulikoja efekt.</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -8099,7 +8127,7 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation type="unfinished">Retsept skaleeritakse valitud varustuse partii suuruse ja efektiivsuse järgi</translation>
+        <translation type="obsolete">Retsept skaleeritakse valitud varustuse partii suuruse ja efektiivsuse järgi</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -8107,7 +8135,15 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation type="unfinished">Uus efektiivsus (%)</translation>
+        <translation type="obsolete">Uus efektiivsus (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8118,7 +8154,11 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation type="unfinished">See viisard aitab skaleerida retsepti teisele suurusele või efektiivsusele. Valige teine varustus, millel on uus partii suurus ja/või efektiivsus, ning viisard skaleerib retsepti koostisosad automaatselt.</translation>
+        <translation type="obsolete">See viisard aitab skaleerida retsepti teisele suurusele või efektiivsusele. Valige teine varustus, millel on uus partii suurus ja/või efektiivsus, ning viisard skaleerib retsepti koostisosad automaatselt.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8138,6 +8178,14 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation type="unfinished">Mäski veekoguseid ei muudetud, seega peate tõenäoliselt uute leidmiseks kasutama mäskiredaktoris automaatset korrigeerimist.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Skaleeri retsept</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9927,11 +9975,11 @@ Arvestage, et käärimisanuma ja villimise vahel läheb kaduma umbes %1 (see, mi
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation type="unfinished">Efektiivsuse protsent keedupotti</translation>
+        <translation type="obsolete">Efektiivsuse protsent keedupotti</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation type="unfinished">Efektiivsus keedupotti</translation>
+        <translation type="obsolete">Efektiivsus keedupotti</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -11248,7 +11296,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation type="unfinished">Eeldatav ekstraheerimise efektiivsus</translation>
+        <translation type="obsolete">Eeldatav ekstraheerimise efektiivsus</translation>
     </message>
     <message>
         <source>Style</source>
@@ -11688,7 +11736,7 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation type="unfinished">&amp;Efektiivsus</translation>
+        <translation type="obsolete">&amp;Efektiivsus</translation>
     </message>
     <message>
         <source>Target</source>
@@ -11869,6 +11917,10 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -12643,11 +12695,11 @@ vahekaardid</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Efektiivsus</translation>
+        <translation type="obsolete">Efektiivsus</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation type="unfinished">Uutele retseptidele määratav vaikimisi efektiivsus</translation>
+        <translation type="obsolete">Uutele retseptidele määratav vaikimisi efektiivsus</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -12729,6 +12781,14 @@ Ainult mIBU ja SMPH annavad IBU-sid pärast kuumutuse lõppu lisatud humalatele 
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Pruulikoja efektiivsus</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

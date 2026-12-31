@@ -232,7 +232,7 @@ Prema co botón dereito para escoller as unidades.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eficiencia</translation>
+        <translation type="obsolete">Eficiencia</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -355,7 +355,7 @@ Prema co botón dereito para escoller as unidades.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eficiencia</translation>
+        <translation type="obsolete">Eficiencia</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -577,7 +577,7 @@ Prema co botón dereito para escoller as unidades.</translation>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation type="unfinished">Eficiencia ata a caldeira</translation>
+        <translation type="obsolete">Eficiencia ata a caldeira</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -613,7 +613,7 @@ Prema co botón dereito para escoller as unidades.</translation>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation type="unfinished">Eficiencia prevista</translation>
+        <translation type="obsolete">Eficiencia prevista</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -711,6 +711,18 @@ Prema co botón dereito para escoller as unidades.</translation>
         <source>Top-Up Water (Pre-Boil)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewLogWidget</name>
@@ -725,6 +737,10 @@ Prema co botón dereito para escoller as unidades.</translation>
     <message>
         <source>Higher than expected.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">N/D</translation>
     </message>
 </context>
 <context>
@@ -4318,7 +4334,7 @@ Se ten un valor en puntos por libra por galón (PPG), divídao entre 1000 e súm
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation type="unfinished">Cambiar a eficiencia da receita</translation>
+        <translation type="obsolete">Cambiar a eficiencia da receita</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -4621,6 +4637,10 @@ Se precisa axuda, abra unha incidencia en %1</translation>
     </message>
     <message>
         <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7375,7 +7395,7 @@ O volume final no fermentador primario é %1.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eficiencia</translation>
+        <translation type="obsolete">Eficiencia</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -7714,6 +7734,14 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Eficiencia da sala de cocción</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8112,7 +8140,7 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eficiencia</translation>
+        <translation type="obsolete">Eficiencia</translation>
     </message>
     <message>
         <source>OG</source>
@@ -8244,7 +8272,7 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation type="unfinished">Efic. ata a caldeira</translation>
+        <translation type="obsolete">Efic. ata a caldeira</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -8256,7 +8284,7 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation type="unfinished">Efic. sala de cocción</translation>
+        <translation type="obsolete">Efic. sala de cocción</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -8611,7 +8639,7 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation type="unfinished">A receita escalarase para adaptala ao tamaño do lote e á eficiencia do equipo seleccionado</translation>
+        <translation type="obsolete">A receita escalarase para adaptala ao tamaño do lote e á eficiencia do equipo seleccionado</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -8619,7 +8647,15 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation type="unfinished">Nova eficiencia (%)</translation>
+        <translation type="obsolete">Nova eficiencia (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8630,7 +8666,11 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation type="unfinished">Este asistente axuda a escalar unha receita a outro tamaño ou eficiencia. Seleccione outro equipo co novo tamaño do lote e/ou a nova eficiencia e o asistente escalará automaticamente os ingredientes da receita.</translation>
+        <translation type="obsolete">Este asistente axuda a escalar unha receita a outro tamaño ou eficiencia. Seleccione outro equipo co novo tamaño do lote e/ou a nova eficiencia e o asistente escalará automaticamente os ingredientes da receita.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8650,6 +8690,14 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation type="unfinished">As cantidades de auga da maceración non se cambiaron, polo que probablemente teña que usar o axuste automático do editor de maceración para calcular outras novas.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Escalar a receita</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10633,11 +10681,11 @@ Teña en conta unha perda duns %1 entre o fermentador e o envasado (o que queda 
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation type="unfinished">Porcentaxe de eficiencia ata a caldeira</translation>
+        <translation type="obsolete">Porcentaxe de eficiencia ata a caldeira</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation type="unfinished">Eficiencia ata a caldeira</translation>
+        <translation type="obsolete">Eficiencia ata a caldeira</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -12076,7 +12124,7 @@ opcionais</translation>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation type="unfinished">A eficiencia de extracción que espera</translation>
+        <translation type="obsolete">A eficiencia de extracción que espera</translation>
     </message>
     <message>
         <source>Style</source>
@@ -12516,7 +12564,7 @@ opcionais</translation>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation type="unfinished">Efi&amp;ciencia</translation>
+        <translation type="obsolete">Efi&amp;ciencia</translation>
     </message>
     <message>
         <source>Target</source>
@@ -12697,6 +12745,10 @@ opcionais</translation>
     </message>
     <message>
         <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13517,11 +13569,11 @@ opcionais</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Eficiencia</translation>
+        <translation type="obsolete">Eficiencia</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation type="unfinished">Eficiencia predeterminada para as novas receitas</translation>
+        <translation type="obsolete">Eficiencia predeterminada para as novas receitas</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -13603,6 +13655,14 @@ Só mIBU e SMPH dan IBU para os lúpulos engadidos despois de apagar o lume (p. 
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Eficiencia da sala de cocción</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

@@ -237,7 +237,7 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Wydajność</translation>
+        <translation type="obsolete">Wydajność</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -356,7 +356,7 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Wydajność</translation>
+        <translation type="vanished">Wydajność</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -586,7 +586,7 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation type="unfinished">Wydajność do kotła</translation>
+        <translation type="obsolete">Wydajność do kotła</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -622,7 +622,7 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation type="unfinished">Przewidywana wydajność</translation>
+        <translation type="obsolete">Przewidywana wydajność</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -720,6 +720,18 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
         <source>Top-Up Water (Pre-Boil)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewLogWidget</name>
@@ -734,6 +746,10 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
     <message>
         <source>Higher than expected.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">N/A</translation>
     </message>
 </context>
 <context>
@@ -4973,7 +4989,7 @@ Jeśli znasz wartość w punktach na funt na galon (PPG), podziel ją przez 1000
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation type="unfinished">Zmień wydajność receptury</translation>
+        <translation type="obsolete">Zmień wydajność receptury</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -5281,6 +5297,10 @@ Jeśli potrzebujesz pomocy, zgłoś problem na %1</translation>
     </message>
     <message>
         <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8753,7 +8773,7 @@ Końcowa pojemność w fermentorze wyniesie %1.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Wydajność</translation>
+        <translation type="obsolete">Wydajność</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -9101,6 +9121,14 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Wydajność warzelni</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9591,7 +9619,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Wydajność</translation>
+        <translation type="vanished">Wydajność</translation>
     </message>
     <message>
         <source>OG</source>
@@ -9739,7 +9767,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation>Wydajność w kadzi</translation>
+        <translation type="vanished">Wydajność w kadzi</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -9759,7 +9787,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation>Wydajność browaru</translation>
+        <translation type="vanished">Wydajność browaru</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -10166,7 +10194,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation type="unfinished">Receptura zostanie przeskalowana do wielkości warki i wydajności wybranego sprzętu</translation>
+        <translation type="obsolete">Receptura zostanie przeskalowana do wielkości warki i wydajności wybranego sprzętu</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -10174,7 +10202,15 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation type="unfinished">Nowa wydajność (%)</translation>
+        <translation type="obsolete">Nowa wydajność (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10185,7 +10221,11 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation type="unfinished">Ten kreator pomoże przeskalować recepturę do innej wielkości lub wydajności.  Wybierz inny sprzęt z nową wielkością warki i/lub wydajnością, a kreator automatycznie przeskaluje składniki receptury.</translation>
+        <translation type="obsolete">Ten kreator pomoże przeskalować recepturę do innej wielkości lub wydajności.  Wybierz inny sprzęt z nową wielkością warki i/lub wydajnością, a kreator automatycznie przeskaluje składniki receptury.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10209,6 +10249,14 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation type="unfinished">Ilości wody do zacierania nie zostały zmienione, więc prawdopodobnie trzeba będzie użyć przycisku Dostosuj automatycznie w edytorze zacierania, aby wyliczyć nowe.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Skaluj recepturę</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12463,11 +12511,11 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation type="unfinished">Procentowa wydajność do kotła</translation>
+        <translation type="obsolete">Procentowa wydajność do kotła</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation type="unfinished">Wydajność do kotła</translation>
+        <translation type="obsolete">Wydajność do kotła</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -14516,7 +14564,7 @@ naczyń</translation>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation>Wydajność której oczekujesz</translation>
+        <translation type="vanished">Wydajność której oczekujesz</translation>
     </message>
     <message>
         <source>Style</source>
@@ -15132,7 +15180,7 @@ naczyń</translation>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation type="unfinished">Wy&amp;dajność</translation>
+        <translation type="obsolete">Wy&amp;dajność</translation>
     </message>
     <message>
         <source>Target</source>
@@ -15321,6 +15369,10 @@ naczyń</translation>
     </message>
     <message>
         <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16652,11 +16704,11 @@ naczyń</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Wydajność</translation>
+        <translation type="obsolete">Wydajność</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation type="unfinished">Domyślna wydajność dla nowych receptur</translation>
+        <translation type="obsolete">Domyślna wydajność dla nowych receptur</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -16738,6 +16790,14 @@ Tylko mIBU i SMPH dają IBU dla chmielu dodanego po wyłączeniu grzania (np. wh
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Wydajność warzelni</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
