@@ -704,6 +704,22 @@ Kliknij prawym przyciskiem, aby wybrać jednostki.</translation>
         <source>Planned ABV</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewNote</name>
@@ -4595,7 +4611,7 @@ Jeśli znasz wartość w punktach na funt na galon (PPG), podziel ją przez 1000
 <context>
     <name>IndicateAlwaysOnHand</name>
     <message>
-        <source>Assume always on hand: this ingredient is always treated as being in stock</source>
+        <source>Assumed always on-hand (ie ignore inventory)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5182,14 +5198,6 @@ Jeśli potrzebujesz pomocy, zgłoś problem na %1</translation>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Change Fermenter Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Change Kettle Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Calculated</source>
         <translation type="unfinished">Obliczone</translation>
     </message>
@@ -5239,6 +5247,14 @@ Jeśli potrzebujesz pomocy, zgłoś problem na %1</translation>
     </message>
     <message>
         <source>Total: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Fermentation Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Boil Top-Up</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9026,14 +9042,6 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
         <translation type="unfinished">Ostrzeżenie o zakresie IBU</translation>
     </message>
     <message>
-        <source>Fermenter Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Kettle Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Total Fermentables</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9051,6 +9059,14 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -12329,7 +12345,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Preboil gravity</source>
-        <translation type="unfinished">Gęstość przed gotowaniem</translation>
+        <translation type="obsolete">Gęstość przed gotowaniem</translation>
     </message>
     <message>
         <source>Volume</source>
@@ -12337,7 +12353,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Volume of wort collected</source>
-        <translation type="unfinished">Temperatura brzeczki</translation>
+        <translation type="obsolete">Temperatura brzeczki</translation>
     </message>
     <message>
         <source>Strike Temp</source>
@@ -12365,7 +12381,7 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Post boil gravity</source>
-        <translation type="unfinished">Gęstość po gotowaniu</translation>
+        <translation type="obsolete">Gęstość po gotowaniu</translation>
     </message>
     <message>
         <source>Postboil Volume</source>
@@ -12373,11 +12389,11 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Volume of wort in BK after boil</source>
-        <translation type="unfinished">Objętość brzeczki w kadzi</translation>
+        <translation type="obsolete">Objętość brzeczki w kadzi</translation>
     </message>
     <message>
         <source>Volume of wort transferred to fermenter</source>
-        <translation type="unfinished">Objętość brzeczki po przelaniu do fermentora</translation>
+        <translation type="obsolete">Objętość brzeczki po przelaniu do fermentora</translation>
     </message>
     <message>
         <source>Volume into fermenter</source>
@@ -12501,6 +12517,42 @@ Uwzględnij stratę około %1 między fermentorem a rozlewem (to, co zostanie w 
     </message>
     <message>
         <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle before the boil (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle before the boil (including any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the mash and before the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the fermenter (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle after the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the boil and before fermentation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the fermenter (including any top-up water)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15149,20 +15201,8 @@ naczyń</translation>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Fermenter top-up water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Kettle top-up water</source>
-        <translation type="unfinished">Początkowa ilość wody w kotle</translation>
-    </message>
-    <message>
-        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Początkowa ilość wody w kotle</translation>
     </message>
     <message>
         <source>Into fermenter:</source>
@@ -15223,6 +15263,22 @@ naczyń</translation>
     </message>
     <message>
         <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the boil and before fermentation, to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the mash (if any) and before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

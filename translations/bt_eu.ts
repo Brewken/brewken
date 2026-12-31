@@ -641,6 +641,22 @@ Egin klik eskuineko botoiarekin unitateak aukeratzeko.</translation>
         <source>Planned ABV</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>BrewReadyBeersTableModel</name>
@@ -3680,7 +3696,7 @@ Balioa libera eta galoi bakoitzeko puntutan (PPG) baduzu, zatitu 1000z eta gehit
 <context>
     <name>IndicateAlwaysOnHand</name>
     <message>
-        <source>Assume always on hand: this ingredient is always treated as being in stock</source>
+        <source>Assumed always on-hand (ie ignore inventory)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4135,14 +4151,6 @@ Laguntza behar baduzu, ireki arazo-txosten bat hemen: %1</translation>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Change Fermenter Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Change Kettle Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Calculated</source>
         <translation type="unfinished">Kalkulatua</translation>
     </message>
@@ -4192,6 +4200,14 @@ Laguntza behar baduzu, ireki arazo-txosten bat hemen: %1</translation>
     </message>
     <message>
         <source>Total: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Fermentation Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Boil Top-Up</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7279,14 +7295,6 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
         <translation type="unfinished">IBU tartearen abisua</translation>
     </message>
     <message>
-        <source>Fermenter Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Kettle Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Total Fermentables</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7304,6 +7312,14 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Boil Top-Up Water</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9857,7 +9873,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Preboil gravity</source>
-        <translation type="unfinished">Irakite aurreko dentsitatea</translation>
+        <translation type="obsolete">Irakite aurreko dentsitatea</translation>
     </message>
     <message>
         <source>Volume</source>
@@ -9865,7 +9881,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Volume of wort collected</source>
-        <translation type="unfinished">Bildutako mostoaren bolumena</translation>
+        <translation type="obsolete">Bildutako mostoaren bolumena</translation>
     </message>
     <message>
         <source>Strike Temp</source>
@@ -9893,7 +9909,7 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Post boil gravity</source>
-        <translation type="unfinished">Irakite osteko dentsitatea</translation>
+        <translation type="obsolete">Irakite osteko dentsitatea</translation>
     </message>
     <message>
         <source>Postboil Volume</source>
@@ -9901,11 +9917,11 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Volume of wort in BK after boil</source>
-        <translation type="unfinished">Galdarako mostoaren bolumena irakin ondoren</translation>
+        <translation type="obsolete">Galdarako mostoaren bolumena irakin ondoren</translation>
     </message>
     <message>
         <source>Volume of wort transferred to fermenter</source>
-        <translation type="unfinished">Hartzitzailera trasegatutako mostoaren bolumena</translation>
+        <translation type="obsolete">Hartzitzailera trasegatutako mostoaren bolumena</translation>
     </message>
     <message>
         <source>Volume into fermenter</source>
@@ -10029,6 +10045,42 @@ Kontuan hartu %1 inguru galduko direla hartzitzailetik ontziratzera bitartean (h
     </message>
     <message>
         <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle before the boil (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle before the boil (including any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the mash and before the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the fermenter (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle after the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the boil and before fermentation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the fermenter (including any top-up water)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -11825,22 +11877,6 @@ fitxak</translation>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Fermenter top-up water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Kettle top-up water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Into fermenter:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11899,6 +11935,22 @@ fitxak</translation>
     </message>
     <message>
         <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the boil and before fermentation, to make up the batch size.  Leave blank if there is none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the mash (if any) and before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
