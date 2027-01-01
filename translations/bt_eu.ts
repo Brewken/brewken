@@ -1135,17 +1135,17 @@ The following are locked:
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <source>The %n selected records are identical.  Do you want to merge them into one?  This cannot be undone.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
         <source>Used in %n recipe(s)</source>
         <translation type="unfinished">
             <numerusform>%n errezetatan erabilia</numerusform>
             <numerusform>%n errezetatan erabilia</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>The %n selected %1 records are identical.  Merge into one record?  NB: This cannot be undone, and will clear the undo history.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
         </translation>
     </message>
 </context>
@@ -4766,7 +4766,7 @@ Maserazio honen kopia bat egin nahi duzu errezeta horrentzat, beste ezeri eragin
     <name>MergeDialog</name>
     <message>
         <source>Result</source>
-        <translation type="unfinished">Emaitza</translation>
+        <translation type="obsolete">Emaitza</translation>
     </message>
     <message numerus="yes">
         <source>Will be used in %n recipe(s)</source>
@@ -4776,27 +4776,11 @@ Maserazio honen kopia bat egin nahi duzu errezeta horrentzat, beste ezeri eragin
         </translation>
     </message>
     <message>
-        <source>Combine</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>I am sure I want to do this</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>%1 of %2 fields differ.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>In each row, choose which value to use.  You can edit the result for text fields, such as notes, below the table.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>As the first record is locked, its values will be used.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>The records will be replaced by a single one, with the values in the Result column, and all recipes that use any of them will use that one instead.  &lt;b&gt;This cannot be undone&lt;/b&gt;, and nor can any changes you made before it.  Please make sure you have a backup of your database first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4812,11 +4796,36 @@ Maserazio honen kopia bat egin nahi duzu errezeta horrentzat, beste ezeri eragin
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>%1 – %2 (can be edited):</source>
+        <source>Merged</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>%1 – %2:</source>
+        <source>
+Double-click to edit text fields</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2 fields differ between the two %3 records below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2 fields differ between the %3 %4 records below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>In each row, choose which value to use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>NB: &lt;b&gt;Once done, this merge cannot be undone&lt;/b&gt;, and nor can any prior changes.  Please make sure you have a backup of your database first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use Both</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use All</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
