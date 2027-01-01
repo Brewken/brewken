@@ -1418,24 +1418,24 @@ Faites un clic droit pour choisir les unités.</translation>
     </message>
     <message>
         <source>%1 records differ</source>
-        <translation type="unfinished">Les enregistrements %1 diffèrent</translation>
+        <translation type="obsolete">Les enregistrements %1 diffèrent</translation>
     </message>
     <message numerus="yes">
         <source>WARNING: %1 records to be merged have %n difference(s).  Do you want to merge anyway?</source>
         <comment>0</comment>
-        <translation type="unfinished">
+        <translation type="obsolete">
             <numerusform>ATTENTION : les enregistrements %1 à fusionner présentent %n différence.  Voulez-vous quand même les fusionner ?</numerusform>
             <numerusform>ATTENTION : les enregistrements %1 à fusionner présentent %n différences.  Voulez-vous quand même les fusionner ?</numerusform>
         </translation>
     </message>
     <message>
         <source>Attempt to merge %1 %2 records? (NOTE: &lt;b&gt;This action cannot be undone!&lt;/b&gt;  It is intended for use where the records are identical or as near as makes no difference.  Use on non-identical records risks data loss.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Please make sure you have a backup of your database file before using this function!&lt;/b&gt;</source>
-        <translation type="unfinished">Tenter de fusionner %1 enregistrements %2 ? (REMARQUE : &lt;b&gt;cette action est irréversible !&lt;/b&gt;  Elle est destinée aux enregistrements identiques ou presque.  L&apos;utiliser sur des enregistrements non identiques risque d&apos;entraîner une perte de données.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Assurez-vous d&apos;avoir une sauvegarde de votre fichier de base de données avant d&apos;utiliser cette fonction !&lt;/b&gt;</translation>
+        <translation type="obsolete">Tenter de fusionner %1 enregistrements %2 ? (REMARQUE : &lt;b&gt;cette action est irréversible !&lt;/b&gt;  Elle est destinée aux enregistrements identiques ou presque.  L&apos;utiliser sur des enregistrements non identiques risque d&apos;entraîner une perte de données.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Assurez-vous d&apos;avoir une sauvegarde de votre fichier de base de données avant d&apos;utiliser cette fonction !&lt;/b&gt;</translation>
     </message>
     <message numerus="yes">
         <source>%n field(s) differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</source>
         <comment>0</comment>
-        <translation type="unfinished">
+        <translation type="obsolete">
             <numerusform>%n champ diffère entre %1 n° %2 et %1 n° %3.  Si vous continuez, %1 n° %3 sera supprimé et toutes ses utilisations seront remplacées par %1 n° %2.  Cette action est &lt;b&gt;irréversible&lt;/b&gt;.&lt;br&gt;&lt;br&gt;%4</numerusform>
             <numerusform>%n champs diffèrent entre %1 n° %2 et %1 n° %3.  Si vous continuez, %1 n° %3 sera supprimé et toutes ses utilisations seront remplacées par %1 n° %2.  Cette action est &lt;b&gt;irréversible&lt;/b&gt;.&lt;br&gt;&lt;br&gt;%4</numerusform>
         </translation>
@@ -1542,6 +1542,28 @@ Faites un clic droit pour choisir les unités.</translation>
 The following are locked:
 %1</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsaved changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You have unsaved changes to &quot;%1&quot; in another window.  Please save or cancel them before merging.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>The %n selected records are identical.  Do you want to merge them into one?  This cannot be undone.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform>Utilisé dans %n recette</numerusform>
+            <numerusform>Utilisé dans %n recettes</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -6174,6 +6196,64 @@ Voulez-vous faire une copie de cet empâtage pour cette recette, afin de pouvoir
     <message>
         <source>You have too much wort from the mash for your boil size. I suggest increasing the boil size by increasing the boil time, or reducing your mash thickness.</source>
         <translation type="vanished">Vous obtenez trop de moût lors de votre empâtage par rapport au volume d&apos;ébullition prévu. Vous pourriez augmenter le volume d&apos;ébullition en augmentant la durée, ou réduire la densité d&apos;empâtage.</translation>
+    </message>
+</context>
+<context>
+    <name>MergeDialog</name>
+    <message>
+        <source>Result</source>
+        <translation type="unfinished">Résultat</translation>
+    </message>
+    <message numerus="yes">
+        <source>Will be used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Combine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>I am sure I want to do this</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2 fields differ.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>In each row, choose which value to use.  You can edit the result for text fields, such as notes, below the table.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As the first record is locked, its values will be used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The records will be replaced by a single one, with the values in the Result column, and all recipes that use any of them will use that one instead.  &lt;b&gt;This cannot be undone&lt;/b&gt;, and nor can any changes you made before it.  Please make sure you have a backup of your database first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Join together the text from all the records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merge</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2 (can be edited):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2:</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
