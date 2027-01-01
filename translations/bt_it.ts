@@ -10080,7 +10080,7 @@ Considera una perdita di circa %1 tra il fermentatore e il confezionamento (ciò
     </message>
     <message>
         <source>Yes</source>
-        <translation>Si</translation>
+        <translation type="unfinished">Sì</translation>
     </message>
     <message>
         <source>No</source>
@@ -12972,7 +12972,7 @@ Considera una perdita di circa %1 tra il fermentatore e il confezionamento (ciò
     </message>
     <message>
         <source>Strike Temp</source>
-        <translation type="unfinished">Sospensione Temperatura</translation>
+        <translation type="unfinished">Temp. acqua d&apos;ammostamento</translation>
     </message>
     <message>
         <source>Temperature of strike water before dough in</source>
@@ -17329,7 +17329,7 @@ Solo mIBU e SMPH danno IBU per le aggiunte in whirlpool e hop stand, usando i pa
     <name>pitchDialog</name>
     <message>
         <source>Pitch Rate Calculator</source>
-        <translation>Passo tasso Calcolatrice</translation>
+        <translation type="unfinished">Calcolatore del tasso di inoculo</translation>
     </message>
     <message>
         <source>Input</source>
@@ -17349,7 +17349,7 @@ Solo mIBU e SMPH danno IBU per le aggiunte in whirlpool e hop stand, usando i pa
     </message>
     <message>
         <source>Pitch Rate (M cells)/(mL*P)</source>
-        <translation>Lievito tasso (M)/(mL*P)</translation>
+        <translation type="unfinished">Tasso di inoculo (M cellule)/(mL*P)</translation>
     </message>
     <message>
         <source>Aeration Method</source>
@@ -18495,7 +18495,7 @@ Solo mIBU e SMPH danno IBU per le aggiunte in whirlpool e hop stand, usando i pa
     </message>
     <message>
         <source>Strike Water Temperature</source>
-        <translation>Temperatura dell&apos;acqua preferita</translation>
+        <translation type="unfinished">Temperatura dell&apos;acqua d&apos;ammostamento</translation>
     </message>
     <message>
         <source>Volume to add</source>
