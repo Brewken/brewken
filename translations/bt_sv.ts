@@ -255,7 +255,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -378,7 +378,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -612,7 +612,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation>Utbyte till kokkärlet</translation>
+        <translation type="vanished">Utbyte till kokkärlet</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -652,7 +652,7 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation>Beräknat utbyte</translation>
+        <translation type="vanished">Beräknat utbyte</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -737,6 +737,53 @@ Högerklicka för att välja enhet.</translation>
     <message>
         <source>Planned ABV</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>BrewLogWidget</name>
+    <message>
+        <source>Lower than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Higher than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">Ej tillämpligt</translation>
     </message>
 </context>
 <context>
@@ -1403,24 +1450,24 @@ Högerklicka för att välja enhet.</translation>
     </message>
     <message>
         <source>%1 records differ</source>
-        <translation>Posterna av typen %1 skiljer sig åt</translation>
+        <translation type="vanished">Posterna av typen %1 skiljer sig åt</translation>
     </message>
     <message numerus="yes">
         <source>WARNING: %1 records to be merged have %n difference(s).  Do you want to merge anyway?</source>
         <comment>0</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>Varning! Det finns %n skillnad mellan de poster av typen %1 som ska slås samman. Vill du slå samman dem ändå?</numerusform>
             <numerusform>Varning! Det finns %n skillnader mellan de poster av typen %1 som ska slås samman. Vill du slå samman dem ändå?</numerusform>
         </translation>
     </message>
     <message>
         <source>Attempt to merge %1 %2 records? (NOTE: &lt;b&gt;This action cannot be undone!&lt;/b&gt;  It is intended for use where the records are identical or as near as makes no difference.  Use on non-identical records risks data loss.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Please make sure you have a backup of your database file before using this function!&lt;/b&gt;</source>
-        <translation>Vill du försöka slå samman %1 poster av typen %2? &lt;b&gt;Det går inte att ångra!&lt;/b&gt; Funktionen är avsedd för poster som är identiska eller nästan identiska. Om du slår samman poster som skiljer sig åt kan data gå förlorade.&lt;br&gt;&lt;br&gt;&lt;b&gt;Se till att du har en säkerhetskopia av databasfilen innan du använder funktionen!&lt;/b&gt;</translation>
+        <translation type="vanished">Vill du försöka slå samman %1 poster av typen %2? &lt;b&gt;Det går inte att ångra!&lt;/b&gt; Funktionen är avsedd för poster som är identiska eller nästan identiska. Om du slår samman poster som skiljer sig åt kan data gå förlorade.&lt;br&gt;&lt;br&gt;&lt;b&gt;Se till att du har en säkerhetskopia av databasfilen innan du använder funktionen!&lt;/b&gt;</translation>
     </message>
     <message numerus="yes">
         <source>%n field(s) differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</source>
         <comment>0</comment>
-        <translation>
+        <translation type="vanished">
             <numerusform>%n fält skiljer sig mellan %1 nr %2 och %1 nr %3. Om du fortsätter tas %1 nr %3 bort och ersätts av %1 nr %2 överallt där den används. Det går &lt;b&gt;inte&lt;/b&gt; att ångra.&lt;br&gt;&lt;br&gt;%4</numerusform>
             <numerusform>%n fält skiljer sig mellan %1 nr %2 och %1 nr %3. Om du fortsätter tas %1 nr %3 bort och ersätts av %1 nr %2 överallt där den används. Det går &lt;b&gt;inte&lt;/b&gt; att ångra.&lt;br&gt;&lt;br&gt;%4</numerusform>
         </translation>
@@ -1516,6 +1563,39 @@ Högerklicka för att välja enhet.</translation>
     <message>
         <source>Export (to dotBeer)</source>
         <translation>Exportera (till dotBeer)</translation>
+    </message>
+    <message>
+        <source>Cannot merge locked records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merging deletes all but one of the selected records, and locked records cannot be deleted.  So, no more than one of the records can be locked.
+
+The following are locked:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsaved changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You have unsaved changes to &quot;%1&quot; in another window.  Please save or cancel them before merging.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>The %n selected records are identical.  Do you want to merge them into one?  This cannot be undone.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform>Används i %n recept</numerusform>
+            <numerusform>Används i %n recept</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -4751,7 +4831,11 @@ Om du har ett värde i poäng per pound per gallon (PPG) delar du det med 1000 o
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">startdensitet</translation>
+        <translation type="obsolete">startdensitet</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4797,6 +4881,13 @@ Om du har ett värde i poäng per pound per gallon (PPG) delar du det med 1000 o
             <numerusform>och %n till (se loggfilen)</numerusform>
             <numerusform>och %n till (se loggfilen)</numerusform>
         </translation>
+    </message>
+</context>
+<context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assumed always on-hand (ie ignore inventory)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5149,7 +5240,7 @@ Om du har ett värde i poäng per pound per gallon (PPG) delar du det med 1000 o
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation>Ändra receptets utbyte</translation>
+        <translation type="vanished">Ändra receptets utbyte</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -5399,14 +5490,6 @@ Skapa ett ärende på %1 om du behöver hjälp.</translation>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Change Fermenter Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Change Kettle Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Calculated</source>
         <translation type="unfinished">Beräknat</translation>
     </message>
@@ -5456,6 +5539,18 @@ Skapa ett ärende på %1 om du behöver hjälp.</translation>
     </message>
     <message>
         <source>Total: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Fermentation Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -6119,6 +6214,64 @@ Vill du göra en kopia av mäskprofilen för det här receptet så att du kan ju
     </message>
 </context>
 <context>
+    <name>MergeDialog</name>
+    <message>
+        <source>Result</source>
+        <translation type="unfinished">Resultat</translation>
+    </message>
+    <message numerus="yes">
+        <source>Will be used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Combine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>I am sure I want to do this</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2 fields differ.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>In each row, choose which value to use.  You can edit the result for text fields, such as notes, below the table.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As the first record is locked, its values will be used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The records will be replaced by a single one, with the values in the Result column, and all recipes that use any of them will use that one instead.  &lt;b&gt;This cannot be undone&lt;/b&gt;, and nor can any changes you made before it.  Please make sure you have a backup of your database first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Join together the text from all the records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merge</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2 (can be edited):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Misc</name>
     <message>
         <source>Spice</source>
@@ -6607,6 +6760,10 @@ Vill du göra en kopia av mäskprofilen för det här receptet så att du kan ju
         <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
         <translation>Receptet ”%1” innehåller inga jäsbara råvaror. Därför finns det ingen startdensitet (OG) att korrigera till.</translation>
     </message>
+    <message>
+        <source>With this volume, there would not be any wort left to go into the fermenter after the boil.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -6987,6 +7144,13 @@ There may be more details in the log file, in %3</source>
         <translation>
             <numerusform>(Receptet har %n jästgiva. Beräkningen utgår från den första.)</numerusform>
             <numerusform>(Receptet har %n jästgivor. Beräkningen utgår från den första.)</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>With %1, that is %n packet(s).</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
         </translation>
     </message>
 </context>
@@ -8767,7 +8931,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation>Efter koket bör du ha %1 vört.</translation>
+        <translation type="vanished">Efter koket bör du ha %1 vört.</translation>
     </message>
     <message>
         <source>
@@ -9037,7 +9201,7 @@ Slutvolymen i kärlet för primärjäsning är %1.</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -9355,15 +9519,43 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
         <translation type="unfinished">Varning om IBU-intervall</translation>
     </message>
     <message>
-        <source>Fermenter Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Kettle Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Boil Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Brygghusutbyte</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9878,7 +10070,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>OG</source>
@@ -10026,7 +10218,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation>Utbyte till kokkärlet</translation>
+        <translation type="vanished">Utbyte till kokkärlet</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -10046,7 +10238,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation>Brygghusutbyte</translation>
+        <translation type="vanished">Brygghusutbyte</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -10484,7 +10676,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation>Receptet anpassas till den valda utrustningens satsstorlek och utbyte</translation>
+        <translation type="vanished">Receptet anpassas till den valda utrustningens satsstorlek och utbyte</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -10492,7 +10684,15 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation>Nytt utbyte (%)</translation>
+        <translation type="vanished">Nytt utbyte (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10507,7 +10707,11 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation>Guiden hjälper dig att anpassa receptet till en annan satsstorlek eller ett annat utbyte. Välj en utrustningsprofil med önskad satsstorlek och önskat utbyte så räknar guiden automatiskt om ingrediensmängderna.</translation>
+        <translation type="vanished">Guiden hjälper dig att anpassa receptet till en annan satsstorlek eller ett annat utbyte. Välj en utrustningsprofil med önskad satsstorlek och önskat utbyte så räknar guiden automatiskt om ingrediensmängderna.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10531,6 +10735,14 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation>Vattenmängderna i mäsken är oförändrade. Du behöver troligen använda Autojustera i mäskredigeraren för att räkna om dem.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Skala recept</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11828,7 +12040,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation>Mäsken i receptet saknar vatten att tillsätta salter i. Ställ först in mäsken, till exempel med Autojustera i mäskredigeraren.</translation>
+        <translation type="vanished">Mäsken i receptet saknar vatten att tillsätta salter i. Ställ först in mäsken, till exempel med Autojustera i mäskredigeraren.</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -11913,6 +12125,14 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     <message>
         <source>Add water agents</source>
         <translation>Lägg till vattenbehandlingsmedel</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12260,6 +12480,10 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     <message>
         <source>%1 (%2 = %3)</source>
         <translation>%1 (%2 = %3)</translation>
+    </message>
+    <message>
+        <source>Cells Per Packet (Billions)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12752,7 +12976,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Preboil gravity</source>
-        <translation>Densitet före kok</translation>
+        <translation type="vanished">Densitet före kok</translation>
     </message>
     <message>
         <source>Volume</source>
@@ -12760,7 +12984,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Volume of wort collected</source>
-        <translation>Volym uppsamlad vört</translation>
+        <translation type="vanished">Volym uppsamlad vört</translation>
     </message>
     <message>
         <source>Strike Temp</source>
@@ -12788,7 +13012,7 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Post boil gravity</source>
-        <translation>Densitet efter kok</translation>
+        <translation type="vanished">Densitet efter kok</translation>
     </message>
     <message>
         <source>Postboil Volume</source>
@@ -12796,11 +13020,11 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Volume of wort in BK after boil</source>
-        <translation>Vörtvolym i kokkärlet efter koket</translation>
+        <translation type="vanished">Vörtvolym i kokkärlet efter koket</translation>
     </message>
     <message>
         <source>Volume of wort transferred to fermenter</source>
-        <translation>Volym vört som överförts till jäskärlet</translation>
+        <translation type="vanished">Volym vört som överförts till jäskärlet</translation>
     </message>
     <message>
         <source>Volume into fermenter</source>
@@ -12832,11 +13056,11 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation>Utbyte till kokkärlet i procent</translation>
+        <translation type="vanished">Utbyte till kokkärlet i procent</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation>Utbyte till kokkärlet</translation>
+        <translation type="vanished">Utbyte till kokkärlet</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -12928,6 +13152,42 @@ Räkna med en förlust på cirka %1 från jäsning till tappning. Det är det so
     </message>
     <message>
         <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle before the boil (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle before the boil (including any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the mash and before the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the fermenter (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle after the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the boil and before fermentation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the fermenter (including any top-up water)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14881,7 +15141,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation>Det utbyte du räknar med</translation>
+        <translation type="vanished">Det utbyte du räknar med</translation>
     </message>
     <message>
         <source>Style</source>
@@ -14913,7 +15173,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation>SG vid kokstart</translation>
+        <translation type="vanished">SG vid kokstart</translation>
     </message>
     <message>
         <source>FG</source>
@@ -15505,7 +15765,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation>Utb&amp;yte</translation>
+        <translation type="vanished">Utb&amp;yte</translation>
     </message>
     <message>
         <source>Target</source>
@@ -15616,20 +15876,8 @@ valfria kärl</translation>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Fermenter top-up water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Kettle top-up water</source>
-        <translation type="unfinished">Kittel uppfyllning vatten</translation>
-    </message>
-    <message>
-        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">Kittel uppfyllning vatten</translation>
     </message>
     <message>
         <source>Into fermenter:</source>
@@ -15679,6 +15927,38 @@ valfria kärl</translation>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">J&amp;äsningsprofiler</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added between boil and fermentation to make up the batch size.  Blank means none.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16534,7 +16814,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Measured pre-boil volume</source>
-        <translation>Uppmätt volym före kok</translation>
+        <translation type="vanished">Uppmätt volym före kok</translation>
     </message>
     <message>
         <source>OG w/o Correction</source>
@@ -16558,7 +16838,7 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Estimated batch size after correction</source>
-        <translation>Uppskattad satsstorlek efter korrigering</translation>
+        <translation type="vanished">Uppskattad satsstorlek efter korrigering</translation>
     </message>
     <message>
         <source>Calculate</source>
@@ -16566,11 +16846,11 @@ valfria kärl</translation>
     </message>
     <message>
         <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG in the boil.</source>
-        <translation>Om utbytet blir högre eller lägre än väntat hjälper verktyget dig att korrigera startdensiteten (OG) under koket.</translation>
+        <translation type="vanished">Om utbytet blir högre eller lägre än väntat hjälper verktyget dig att korrigera startdensiteten (OG) under koket.</translation>
     </message>
     <message>
         <source>NB: this tool makes the assumption that you are not going to add any water post boil.</source>
-        <translation>Observera att verktyget förutsätter att du inte tillsätter vatten efter koket.</translation>
+        <translation type="vanished">Observera att verktyget förutsätter att du inte tillsätter vatten efter koket.</translation>
     </message>
     <message>
         <source>From current recipe</source>
@@ -16614,11 +16894,71 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Amount To Add</source>
-        <translation>Mängd att tillsätta</translation>
+        <translation type="vanished">Mängd att tillsätta</translation>
     </message>
     <message>
         <source>Amount of Sugar or DME to add to the boil</source>
-        <translation>Mängd socker eller torrt maltextrakt att tillsätta under koket</translation>
+        <translation type="vanished">Mängd socker eller torrt maltextrakt att tillsätta under koket</translation>
+    </message>
+    <message>
+        <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Take the gravity and volume after adding any pre-boil top-up water, and after stirring it in well.  The tool allows for what the boil evaporates, for wort left behind in the kettle, and for any extract or sugar in the recipe that you have not added yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Measured pre-boil volume (including any pre-boil top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water you are planning to add after the boil and before fermentation.  From current recipe, but you can change it here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>What the gravity in the kettle should be at the end of the boil, before adding the pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Estimated amount of wort in the fermenter after correction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remedy: Change Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total to Add</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of water to add before fermentation, instead of what you had planned</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of Sugar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of table sugar (sucrose) to add to the boil, if not using DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OR Amount of DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of dry malt extract to add to the boil, if not using sugar</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16889,11 +17229,11 @@ valfria kärl</translation>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Utbyte</translation>
+        <translation type="vanished">Utbyte</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation>Förvalt utbyte för nya recept</translation>
+        <translation type="vanished">Förvalt utbyte för nya recept</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -16975,6 +17315,14 @@ Endast mIBU och SMPH beräknar beska från humle som tillsätts efter koket (t.e
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Brygghusutbyte</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -17538,7 +17886,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation>Så här tillsätter du salter och syra i bryggvattnet. Om du behandlar allt vatten (mäskvatten och lakvatten) tillsammans vid bryggstart tillsätts varje medel i hela vattenmängden. Om du behandlar mäskvatten och lakvatten separat avgör inställningen för varje giva var medlet tillsätts. ”Mäskning” utan angivet steg eller med ett annat steg än ett laksteg avser mäskvattnet. ”Mäskning” med ett laksteg avser lakvattnet och ”Kok” avser kokkärlet. Vattnets slutprofil blir densamma i båda fallen, men bara det som tillsätts i mäskvattnet påverkar mäskens pH. Vid separat behandling fördelar Autojustera varje salt mellan mäskvattnet och lakvattnet i proportion till vattenmängderna.</translation>
+        <translation type="vanished">Så här tillsätter du salter och syra i bryggvattnet. Om du behandlar allt vatten (mäskvatten och lakvatten) tillsammans vid bryggstart tillsätts varje medel i hela vattenmängden. Om du behandlar mäskvatten och lakvatten separat avgör inställningen för varje giva var medlet tillsätts. ”Mäskning” utan angivet steg eller med ett annat steg än ett laksteg avser mäskvattnet. ”Mäskning” med ett laksteg avser lakvattnet och ”Kok” avser kokkärlet. Vattnets slutprofil blir densamma i båda fallen, men bara det som tillsätts i mäskvattnet påverkar mäskens pH. Vid separat behandling fördelar Autojustera varje salt mellan mäskvattnet och lakvattnet i proportion till vattenmängderna.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -17547,6 +17895,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation>Mäsk- och lakvatten separat</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -18883,6 +19243,14 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>Tick if you always have enough of this ingredient on hand, so there is no need to track stock of it (eg tap water salts you always have plenty of).  The Stock Check tab and the &quot;Brew-Ready Beers&quot; window will then never say you need to buy it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cells Per Packet (Billions)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How many billion viable cells the producer says are in one packet.  If they only say how many there are per gram or per milliliter, multiply that by the packet size.  The pitch rate calculator uses this to work out how many packets you need.  Leave blank if not known.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

@@ -225,7 +225,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">效率</translation>
+        <translation type="obsolete">效率</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -348,7 +348,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">效率</translation>
+        <translation type="obsolete">效率</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -578,7 +578,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation type="unfinished">进入煮沸锅的效率</translation>
+        <translation type="obsolete">进入煮沸锅的效率</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -618,7 +618,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation type="unfinished">预计效率</translation>
+        <translation type="obsolete">预计效率</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -702,6 +702,53 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Planned ABV</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>BrewLogWidget</name>
+    <message>
+        <source>Lower than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Higher than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -1217,23 +1264,23 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>%1 records differ</source>
-        <translation type="unfinished">%1 记录存在差异</translation>
+        <translation type="obsolete">%1 记录存在差异</translation>
     </message>
     <message numerus="yes">
         <source>WARNING: %1 records to be merged have %n difference(s).  Do you want to merge anyway?</source>
         <comment>0</comment>
-        <translation type="unfinished">
+        <translation type="obsolete">
             <numerusform>警告：要合并的 %1 记录存在 %n 处差异。是否仍要合并？</numerusform>
         </translation>
     </message>
     <message>
         <source>Attempt to merge %1 %2 records? (NOTE: &lt;b&gt;This action cannot be undone!&lt;/b&gt;  It is intended for use where the records are identical or as near as makes no difference.  Use on non-identical records risks data loss.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Please make sure you have a backup of your database file before using this function!&lt;/b&gt;</source>
-        <translation type="unfinished">尝试合并 %1 条 %2 记录？（注意：&lt;b&gt;此操作无法撤销！&lt;/b&gt;它适用于记录完全相同或几乎没有差别的情况。对不同的记录使用此功能可能会导致数据丢失。）&lt;br&gt;&lt;br&gt;&lt;b&gt;使用此功能前，请确保您已备份数据库文件！&lt;/b&gt;</translation>
+        <translation type="obsolete">尝试合并 %1 条 %2 记录？（注意：&lt;b&gt;此操作无法撤销！&lt;/b&gt;它适用于记录完全相同或几乎没有差别的情况。对不同的记录使用此功能可能会导致数据丢失。）&lt;br&gt;&lt;br&gt;&lt;b&gt;使用此功能前，请确保您已备份数据库文件！&lt;/b&gt;</translation>
     </message>
     <message numerus="yes">
         <source>%n field(s) differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</source>
         <comment>0</comment>
-        <translation type="unfinished">
+        <translation type="obsolete">
             <numerusform>%1 #%2 和 %1 #%3 之间有 %n 个字段不同。如果继续，%1 #%3 将被删除，所有对它的使用都将替换为 %1 #%2。此操作&lt;b&gt;无法&lt;/b&gt;撤销。&lt;br&gt;&lt;br&gt;%4</numerusform>
         </translation>
     </message>
@@ -1328,6 +1375,37 @@ Right-click to choose units.</source>
     <message>
         <source>Export (to dotBeer)</source>
         <translation type="unfinished">导出（为 dotBeer）</translation>
+    </message>
+    <message>
+        <source>Cannot merge locked records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merging deletes all but one of the selected records, and locked records cannot be deleted.  So, no more than one of the records can be locked.
+
+The following are locked:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsaved changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You have unsaved changes to &quot;%1&quot; in another window.  Please save or cancel them before merging.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>The %n selected records are identical.  Do you want to merge them into one?  This cannot be undone.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform>用于 %n 个配方</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -4415,7 +4493,11 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">原始比重</translation>
+        <translation type="obsolete">原始比重</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4460,6 +4542,13 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
         <translation type="unfinished">
             <numerusform>以及另外 %n 项（见日志文件）</numerusform>
         </translation>
+    </message>
+</context>
+<context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assumed always on-hand (ie ignore inventory)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4780,7 +4869,7 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation type="unfinished">更改配方效率</translation>
+        <translation type="obsolete">更改配方效率</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -5029,14 +5118,6 @@ If you need help, please open an issue at %1</source>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Change Fermenter Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Change Kettle Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Calculated</source>
         <translation type="unfinished">计算值</translation>
     </message>
@@ -5086,6 +5167,18 @@ If you need help, please open an issue at %1</source>
     </message>
     <message>
         <source>Total: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Fermentation Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5719,6 +5812,63 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     </message>
 </context>
 <context>
+    <name>MergeDialog</name>
+    <message>
+        <source>Result</source>
+        <translation type="unfinished">结果</translation>
+    </message>
+    <message numerus="yes">
+        <source>Will be used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Combine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>I am sure I want to do this</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2 fields differ.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>In each row, choose which value to use.  You can edit the result for text fields, such as notes, below the table.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As the first record is locked, its values will be used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The records will be replaced by a single one, with the values in the Result column, and all recipes that use any of them will use that one instead.  &lt;b&gt;This cannot be undone&lt;/b&gt;, and nor can any changes you made before it.  Please make sure you have a backup of your database first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Join together the text from all the records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merge</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2 (can be edited):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Misc</name>
     <message>
         <source>Spice</source>
@@ -6168,6 +6318,10 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
         <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
         <translation type="unfinished">配方“%1”没有可发酵原料，因此没有可供校正的目标 OG。</translation>
     </message>
+    <message>
+        <source>With this volume, there would not be any wort left to go into the fermenter after the boil.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -6421,6 +6575,12 @@ There may be more details in the log file, in %3</source>
         <source>(The recipe has %n yeast additions.  This uses the first one.)</source>
         <translation type="unfinished">
             <numerusform>（此配方有 %n 次酵母添加，此处使用第一次。）</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>With %1, that is %n packet(s).</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
         </translation>
     </message>
 </context>
@@ -8215,7 +8375,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation type="unfinished">煮沸后应有 %1 麦汁。</translation>
+        <translation type="obsolete">煮沸后应有 %1 麦汁。</translation>
     </message>
     <message>
         <source>
@@ -8481,7 +8641,7 @@ The final volume in the primary is %1.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">效率</translation>
+        <translation type="obsolete">效率</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -8798,15 +8958,43 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <translation type="unfinished">IBU 范围警告</translation>
     </message>
     <message>
-        <source>Fermenter Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Kettle Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Boil Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">酿造效率</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9265,7 +9453,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">效率</translation>
+        <translation type="obsolete">效率</translation>
     </message>
     <message>
         <source>OG</source>
@@ -9413,7 +9601,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation type="unfinished">入煮沸锅效率</translation>
+        <translation type="obsolete">入煮沸锅效率</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -9433,7 +9621,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation type="unfinished">糖化车间效率</translation>
+        <translation type="obsolete">糖化车间效率</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -9762,7 +9950,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation type="unfinished">配方将按所选设备的批次量和效率进行缩放</translation>
+        <translation type="obsolete">配方将按所选设备的批次量和效率进行缩放</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -9770,7 +9958,15 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation type="unfinished">新效率 (%)</translation>
+        <translation type="obsolete">新效率 (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9781,7 +9977,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation type="unfinished">此向导将帮助您将配方缩放到其他批次量或效率。选择具有新批次量和/或效率的另一套设备，向导将自动缩放配方原料。</translation>
+        <translation type="obsolete">此向导将帮助您将配方缩放到其他批次量或效率。选择具有新批次量和/或效率的另一套设备，向导将自动缩放配方原料。</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9805,6 +10005,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation type="unfinished">糖化的水量未更改，因此您可能需要使用糖化编辑器中的“自动调整”来重新计算水量。</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">缩放配方</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11009,7 +11217,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">配方的糖化中没有水，因此无处添加矿物盐。请先设置糖化（例如在糖化编辑器中使用“自动调整”）。</translation>
+        <translation type="obsolete">配方的糖化中没有水，因此无处添加矿物盐。请先设置糖化（例如在糖化编辑器中使用“自动调整”）。</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -11094,6 +11302,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">添加水处理剂</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11436,6 +11652,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>%1 (%2 = %3)</source>
         <translation type="unfinished">%1 (%2 = %3)</translation>
+    </message>
+    <message>
+        <source>Cells Per Packet (Billions)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11919,7 +12139,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Preboil gravity</source>
-        <translation type="unfinished">煮沸前比重</translation>
+        <translation type="obsolete">煮沸前比重</translation>
     </message>
     <message>
         <source>Volume</source>
@@ -11927,7 +12147,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Volume of wort collected</source>
-        <translation type="unfinished">收集的麦汁体积</translation>
+        <translation type="obsolete">收集的麦汁体积</translation>
     </message>
     <message>
         <source>Strike Temp</source>
@@ -11955,7 +12175,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Post boil gravity</source>
-        <translation type="unfinished">煮沸后比重</translation>
+        <translation type="obsolete">煮沸后比重</translation>
     </message>
     <message>
         <source>Postboil Volume</source>
@@ -11963,11 +12183,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Volume of wort in BK after boil</source>
-        <translation type="unfinished">煮沸后煮沸锅中的麦汁体积</translation>
+        <translation type="obsolete">煮沸后煮沸锅中的麦汁体积</translation>
     </message>
     <message>
         <source>Volume of wort transferred to fermenter</source>
-        <translation type="unfinished">转移到发酵罐的麦汁体积</translation>
+        <translation type="obsolete">转移到发酵罐的麦汁体积</translation>
     </message>
     <message>
         <source>Volume into fermenter</source>
@@ -11995,11 +12215,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation type="unfinished">进入煮沸锅的效率百分比</translation>
+        <translation type="obsolete">进入煮沸锅的效率百分比</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation type="unfinished">进入煮沸锅的效率</translation>
+        <translation type="obsolete">进入煮沸锅的效率</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -12091,6 +12311,42 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle before the boil (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle before the boil (including any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the mash and before the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the fermenter (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle after the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the boil and before fermentation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the fermenter (including any top-up water)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13964,7 +14220,7 @@ Tabs</source>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation type="unfinished">您预期的浸出效率</translation>
+        <translation type="obsolete">您预期的浸出效率</translation>
     </message>
     <message>
         <source>Style</source>
@@ -13996,7 +14252,7 @@ Tabs</source>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation type="unfinished">煮沸比重</translation>
+        <translation type="obsolete">煮沸比重</translation>
     </message>
     <message>
         <source>FG</source>
@@ -14576,7 +14832,7 @@ Tabs</source>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation type="unfinished">效率(&amp;Y)</translation>
+        <translation type="obsolete">效率(&amp;Y)</translation>
     </message>
     <message>
         <source>Target</source>
@@ -14687,20 +14943,8 @@ Tabs</source>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Fermenter top-up water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Kettle top-up water</source>
-        <translation type="unfinished">水壶补足水Kettle top-up water</translation>
-    </message>
-    <message>
-        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">水壶补足水Kettle top-up water</translation>
     </message>
     <message>
         <source>Into fermenter:</source>
@@ -14750,6 +14994,38 @@ Tabs</source>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">发酵方案(&amp;N)</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added between boil and fermentation to make up the batch size.  Blank means none.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15581,7 +15857,7 @@ Tabs</source>
     </message>
     <message>
         <source>Measured pre-boil volume</source>
-        <translation type="unfinished">测得的煮沸前体积</translation>
+        <translation type="obsolete">测得的煮沸前体积</translation>
     </message>
     <message>
         <source>Output</source>
@@ -15609,7 +15885,7 @@ Tabs</source>
     </message>
     <message>
         <source>Estimated batch size after correction</source>
-        <translation type="unfinished">校正后的预计批次量</translation>
+        <translation type="obsolete">校正后的预计批次量</translation>
     </message>
     <message>
         <source>Calculate</source>
@@ -15617,11 +15893,11 @@ Tabs</source>
     </message>
     <message>
         <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG in the boil.</source>
-        <translation type="unfinished">如果实际效率高于或低于预期，此工具可帮助你在煮沸中校正 OG。</translation>
+        <translation type="obsolete">如果实际效率高于或低于预期，此工具可帮助你在煮沸中校正 OG。</translation>
     </message>
     <message>
         <source>NB: this tool makes the assumption that you are not going to add any water post boil.</source>
-        <translation type="unfinished">注意：此工具假定煮沸后不再加水。</translation>
+        <translation type="obsolete">注意：此工具假定煮沸后不再加水。</translation>
     </message>
     <message>
         <source>From current recipe</source>
@@ -15665,11 +15941,71 @@ Tabs</source>
     </message>
     <message>
         <source>Amount To Add</source>
-        <translation type="unfinished">添加量</translation>
+        <translation type="obsolete">添加量</translation>
     </message>
     <message>
         <source>Amount of Sugar or DME to add to the boil</source>
-        <translation type="unfinished">需添加到煮沸中的糖或 DME 的量</translation>
+        <translation type="obsolete">需添加到煮沸中的糖或 DME 的量</translation>
+    </message>
+    <message>
+        <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Take the gravity and volume after adding any pre-boil top-up water, and after stirring it in well.  The tool allows for what the boil evaporates, for wort left behind in the kettle, and for any extract or sugar in the recipe that you have not added yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Measured pre-boil volume (including any pre-boil top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water you are planning to add after the boil and before fermentation.  From current recipe, but you can change it here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>What the gravity in the kettle should be at the end of the boil, before adding the pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Estimated amount of wort in the fermenter after correction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remedy: Change Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total to Add</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of water to add before fermentation, instead of what you had planned</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of Sugar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of table sugar (sucrose) to add to the boil, if not using DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OR Amount of DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of dry malt extract to add to the boil, if not using sugar</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16016,11 +16352,11 @@ Tabs</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">效率</translation>
+        <translation type="obsolete">效率</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation type="unfinished">新配方的默认效率</translation>
+        <translation type="obsolete">新配方的默认效率</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -16102,6 +16438,14 @@ Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">酿造效率</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16665,7 +17009,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">向酿造用水中添加盐和酸的方式。如果在酿造开始时将所有水（糖化和洗糟）一起处理，则每种水处理剂都会加入全部水中。如果分别处理糖化用水和洗糟水，则每种水处理剂按其添加设置加入：“糖化”且未指定步骤（或指定的不是洗糟步骤）表示糖化用水，“糖化”且指定洗糟步骤表示洗糟水，“煮沸”表示煮沸锅。两种方式的最终水质相同，但只有糖化用水中的成分会影响糖化 pH。分别处理时，“自动调整”会按糖化用水和洗糟水的水量比例分配每种盐。</translation>
+        <translation type="obsolete">向酿造用水中添加盐和酸的方式。如果在酿造开始时将所有水（糖化和洗糟）一起处理，则每种水处理剂都会加入全部水中。如果分别处理糖化用水和洗糟水，则每种水处理剂按其添加设置加入：“糖化”且未指定步骤（或指定的不是洗糟步骤）表示糖化用水，“糖化”且指定洗糟步骤表示洗糟水，“煮沸”表示煮沸锅。两种方式的最终水质相同，但只有糖化用水中的成分会影响糖化 pH。分别处理时，“自动调整”会按糖化用水和洗糟水的水量比例分配每种盐。</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -16674,6 +17018,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">分别处理糖化用水和洗糟水</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17962,6 +18318,14 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>Tick if you always have enough of this ingredient on hand, so there is no need to track stock of it (eg tap water salts you always have plenty of).  The Stock Check tab and the &quot;Brew-Ready Beers&quot; window will then never say you need to buy it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cells Per Packet (Billions)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How many billion viable cells the producer says are in one packet.  If they only say how many there are per gram or per milliliter, multiply that by the packet size.  The pitch rate calculator uses this to work out how many packets you need.  Leave blank if not known.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

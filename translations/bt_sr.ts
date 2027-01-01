@@ -251,7 +251,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Ефикасност</translation>
+        <translation type="obsolete">Ефикасност</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -374,7 +374,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Ефикасност</translation>
+        <translation type="vanished">Ефикасност</translation>
     </message>
     <message>
         <source>Boil Volume</source>
@@ -604,7 +604,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Efficiency Into Boil Kettle</source>
-        <translation type="unfinished">Ефикасност до котла за кључање</translation>
+        <translation type="obsolete">Ефикасност до котла за кључање</translation>
     </message>
     <message>
         <source>Ferment Date</source>
@@ -640,7 +640,7 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Projected Efficiency</source>
-        <translation type="unfinished">Предвиђена ефикасност</translation>
+        <translation type="obsolete">Предвиђена ефикасност</translation>
     </message>
     <message>
         <source>Projected Fermentation Points</source>
@@ -721,6 +721,53 @@ Right-click to choose units.</source>
     <message>
         <source>Planned ABV</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Fermentation)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top-Up Water (Pre-Boil)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain to Kettle Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projected Brewhouse Efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is an all-extract or predominantly-extract brew, so brewhouse efficiency isn&apos;t a meaningful measure.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>BrewLogWidget</name>
+    <message>
+        <source>Lower than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Higher than expected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished">Н/П</translation>
     </message>
 </context>
 <context>
@@ -1297,12 +1344,12 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>%1 records differ</source>
-        <translation type="unfinished">Записи %1 се разликују</translation>
+        <translation type="obsolete">Записи %1 се разликују</translation>
     </message>
     <message numerus="yes">
         <source>WARNING: %1 records to be merged have %n difference(s).  Do you want to merge anyway?</source>
         <comment>0</comment>
-        <translation type="unfinished">
+        <translation type="obsolete">
             <numerusform>УПОЗОРЕЊЕ: %1 записи које треба спојити имају %n разлику.  Да ли ипак желите да их спојите?</numerusform>
             <numerusform>УПОЗОРЕЊЕ: %1 записи које треба спојити имају %n разлике.  Да ли ипак желите да их спојите?</numerusform>
             <numerusform>УПОЗОРЕЊЕ: %1 записи које треба спојити имају %n разлика.  Да ли ипак желите да их спојите?</numerusform>
@@ -1310,12 +1357,12 @@ Right-click to choose units.</source>
     </message>
     <message>
         <source>Attempt to merge %1 %2 records? (NOTE: &lt;b&gt;This action cannot be undone!&lt;/b&gt;  It is intended for use where the records are identical or as near as makes no difference.  Use on non-identical records risks data loss.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Please make sure you have a backup of your database file before using this function!&lt;/b&gt;</source>
-        <translation type="unfinished">Покушати спајање %1 %2 записа? (НАПОМЕНА: &lt;b&gt;Ова радња се не може поништити!&lt;/b&gt;  Намењена је за случајеве када су записи идентични или практично исти.  Употреба на записима који нису идентични може довести до губитка података.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Пре употребе ове функције обавезно направите сигурносну копију датотеке базе података!&lt;/b&gt;</translation>
+        <translation type="obsolete">Покушати спајање %1 %2 записа? (НАПОМЕНА: &lt;b&gt;Ова радња се не може поништити!&lt;/b&gt;  Намењена је за случајеве када су записи идентични или практично исти.  Употреба на записима који нису идентични може довести до губитка података.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Пре употребе ове функције обавезно направите сигурносну копију датотеке базе података!&lt;/b&gt;</translation>
     </message>
     <message numerus="yes">
         <source>%n field(s) differ between %1 #%2 and %1 #%3.  If you continue, %1 #%3 will be deleted and all uses of it will be replaced by %1 #%2.  This &lt;b&gt;cannot&lt;/b&gt; be undone.&lt;br&gt;&lt;br&gt;%4</source>
         <comment>0</comment>
-        <translation type="unfinished">
+        <translation type="obsolete">
             <numerusform>%n поље се разликује између %1 бр. %2 и %1 бр. %3.  Ако наставите, %1 бр. %3 биће обрисан и сва његова употреба биће замењена са %1 бр. %2.  Ово се &lt;b&gt;не може&lt;/b&gt; поништити.&lt;br&gt;&lt;br&gt;%4</numerusform>
             <numerusform>%n поља се разликују између %1 бр. %2 и %1 бр. %3.  Ако наставите, %1 бр. %3 биће обрисан и сва његова употреба биће замењена са %1 бр. %2.  Ово се &lt;b&gt;не може&lt;/b&gt; поништити.&lt;br&gt;&lt;br&gt;%4</numerusform>
             <numerusform>%n поља се разликује између %1 бр. %2 и %1 бр. %3.  Ако наставите, %1 бр. %3 биће обрисан и сва његова употреба биће замењена са %1 бр. %2.  Ово се &lt;b&gt;не може&lt;/b&gt; поништити.&lt;br&gt;&lt;br&gt;%4</numerusform>
@@ -1412,6 +1459,41 @@ Right-click to choose units.</source>
     <message>
         <source>Export (to dotBeer)</source>
         <translation type="unfinished">Извези (у dotBeer)</translation>
+    </message>
+    <message>
+        <source>Cannot merge locked records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merging deletes all but one of the selected records, and locked records cannot be deleted.  So, no more than one of the records can be locked.
+
+The following are locked:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsaved changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You have unsaved changes to &quot;%1&quot; in another window.  Please save or cancel them before merging.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>The %n selected records are identical.  Do you want to merge them into one?  This cannot be undone.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform>Користи се у %n рецепту</numerusform>
+            <numerusform>Користи се у %n рецепта</numerusform>
+            <numerusform>Користи се у %n рецепата</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -4428,7 +4510,11 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
     </message>
     <message>
         <source>original gravity</source>
-        <translation type="unfinished">почетна специфична тежина</translation>
+        <translation type="obsolete">почетна специфична тежина</translation>
+    </message>
+    <message>
+        <source>original gravity (before any top-up water)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4475,6 +4561,13 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
             <numerusform>и још %n (видети датотеку дневника)</numerusform>
             <numerusform>и још %n (видети датотеку дневника)</numerusform>
         </translation>
+    </message>
+</context>
+<context>
+    <name>IndicateAlwaysOnHand</name>
+    <message>
+        <source>Assumed always on-hand (ie ignore inventory)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4827,7 +4920,7 @@ If you have a figure in points per pound per gallon (PPG), divide it by 1000 and
     </message>
     <message>
         <source>Change Recipe Efficiency</source>
-        <translation type="unfinished">Промени ефикасност рецепта</translation>
+        <translation type="obsolete">Промени ефикасност рецепта</translation>
     </message>
     <message>
         <source>Undo %1</source>
@@ -5078,14 +5171,6 @@ If you need help, please open an issue at %1</source>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Change Fermenter Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Change Kettle Top-Up</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Calculated</source>
         <translation type="unfinished">Израчунато</translation>
     </message>
@@ -5135,6 +5220,18 @@ If you need help, please open an issue at %1</source>
     </message>
     <message>
         <source>Total: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Fermentation Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Pre-Boil Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change Brewhouse Efficiency</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5775,6 +5872,65 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
     </message>
 </context>
 <context>
+    <name>MergeDialog</name>
+    <message>
+        <source>Result</source>
+        <translation type="unfinished">Резултат</translation>
+    </message>
+    <message numerus="yes">
+        <source>Will be used in %n recipe(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Combine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>I am sure I want to do this</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 of %2 fields differ.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>In each row, choose which value to use.  You can edit the result for text fields, such as notes, below the table.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>As the first record is locked, its values will be used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The records will be replaced by a single one, with the values in the Result column, and all recipes that use any of them will use that one instead.  &lt;b&gt;This cannot be undone&lt;/b&gt;, and nor can any changes you made before it.  Please make sure you have a backup of your database first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Join together the text from all the records</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merge</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2 (can be edited):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 – %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Misc</name>
     <message>
         <source>Spice</source>
@@ -6235,6 +6391,10 @@ Do you want to make a copy of this mash for that recipe, so that you can do this
         <source>Recipe &quot;%1&quot; has no fermentables, so there is no OG to correct to.</source>
         <translation type="unfinished">Рецепт „%1“ не садржи слад, па нема циљног OG за корекцију.</translation>
     </message>
+    <message>
+        <source>With this volume, there would not be any wort left to go into the fermenter after the boil.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>OldInventory</name>
@@ -6529,6 +6689,14 @@ There may be more details in the log file, in %3</source>
             <numerusform>(Рецепт има %n додатак квасца. Овде се користи први.)</numerusform>
             <numerusform>(Рецепт има %n додатка квасца. Овде се користи први.)</numerusform>
             <numerusform>(Рецепт има %n додатака квасца. Овде се користи први.)</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>With %1, that is %n packet(s).</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
         </translation>
     </message>
 </context>
@@ -8295,7 +8463,7 @@ If you want to use the data that is already there, try again and say No to trans
     </message>
     <message>
         <source>You should have %1 wort post-boil.</source>
-        <translation type="unfinished">После кључања би требало да имаш %1 сладовине.</translation>
+        <translation type="obsolete">После кључања би требало да имаш %1 сладовине.</translation>
     </message>
     <message>
         <source>
@@ -8553,7 +8721,7 @@ The final volume in the primary is %1.</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Ефикасност</translation>
+        <translation type="obsolete">Ефикасност</translation>
     </message>
     <message>
         <source>Equipment</source>
@@ -8872,15 +9040,43 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
         <translation type="unfinished">Упозорење о опсегу IBU</translation>
     </message>
     <message>
-        <source>Fermenter Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Kettle Top-Up Water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Total Fermentables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>At the end of the boil, you should have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You should now have %1 wort, with a gravity of %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (This will be %1 once extract and/or sugar is added.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-Boil Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Percentage reverse-osmosis water in top-up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Ефикасност пивнице</translation>
+    </message>
+    <message>
+        <source>The percentage of the grain&apos;s potential sugar that ends up in the fermenter.  This allows for everything lost on the way there (eg in the mash tun and the kettle).  Extract, sugar, honey, etc are not included.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9429,7 +9625,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Efficiency</source>
-        <translation>Ефикасност</translation>
+        <translation type="vanished">Ефикасност</translation>
     </message>
     <message>
         <source>OG</source>
@@ -9561,7 +9757,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Eff into BK</source>
-        <translation type="unfinished">Ефик. до котла</translation>
+        <translation type="obsolete">Ефик. до котла</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -9573,7 +9769,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Brewhouse Eff</source>
-        <translation type="unfinished">Ефик. пивнице</translation>
+        <translation type="obsolete">Ефик. пивнице</translation>
     </message>
     <message>
         <source>Projected ABV</source>
@@ -9990,7 +10186,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>The recipe will be scaled to match the batch size and efficiency of the selected equipment</source>
-        <translation type="unfinished">Рецепт ће бити скалиран према величини шарже и ефикасности изабране опреме</translation>
+        <translation type="obsolete">Рецепт ће бити скалиран према величини шарже и ефикасности изабране опреме</translation>
     </message>
     <message>
         <source>New Equipment</source>
@@ -9998,7 +10194,15 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>New Efficiency (%)</source>
-        <translation type="unfinished">Нова ефикасност (%)</translation>
+        <translation type="obsolete">Нова ефикасност (%)</translation>
+    </message>
+    <message>
+        <source>The recipe will be scaled to match the batch size of the selected equipment and the new brewhouse efficiency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Brewhouse Efficiency (%)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10009,7 +10213,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>This wizard will help you scale a recipe to another size or efficiency.  Select another equipment with the new batch size and/or efficiency and the wizard will scale the recipe ingredients automatically.</source>
-        <translation type="unfinished">Овај чаробњак ће вам помоћи да скалирате рецепт на другу величину или ефикасност.  Изаберите другу опрему са новом величином шарже и/или ефикасношћу и чаробњак ће аутоматски скалирати састојке рецепта.</translation>
+        <translation type="obsolete">Овај чаробњак ће вам помоћи да скалирате рецепт на другу величину или ефикасност.  Изаберите другу опрему са новом величином шарже и/или ефикасношћу и чаробњак ће аутоматски скалирати састојке рецепта.</translation>
+    </message>
+    <message>
+        <source>This wizard will help you scale a recipe to another batch size and/or brewhouse efficiency.  Select the equipment that has the new batch size, enter the new brewhouse efficiency, and the wizard will scale the recipe ingredients automatically.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10033,6 +10241,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>The amounts of water in the mash have not been changed, so you will probably need to use Auto-Adjust in the mash editor to work out new ones.</source>
         <translation type="unfinished">Количине воде за комљење нису промењене, па ћете вероватно морати да употребите Аутоматски прилагоди у уређивачу комљења да бисте израчунали нове.</translation>
+    </message>
+    <message>
+        <source>Scale Recipe</source>
+        <translation type="unfinished">Скалирај рецепт</translation>
+    </message>
+    <message>
+        <source>Brewhouse efficiency needs to be more than 0% and no more than 100%.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11306,7 +11522,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <name>WaterAutoAdjuster</name>
     <message>
         <source>The recipe&apos;s mash has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor).</source>
-        <translation type="unfinished">Комљење рецепта не садржи воду, па нема у шта да се додају соли.  Прво подесите комљење (нпр. помоћу аутоматског прилагођавања у уређивачу комљења).</translation>
+        <translation type="obsolete">Комљење рецепта не садржи воду, па нема у шта да се додају соли.  Прво подесите комљење (нпр. помоћу аутоматског прилагођавања у уређивачу комљења).</translation>
     </message>
     <message>
         <source>There is nothing to adjust: none of the water agents can be used to match the target profile (chalk and pickling lime are left alone), and no acid is being adjusted for mash pH.</source>
@@ -11391,6 +11607,14 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>Add water agents</source>
         <translation type="unfinished">Додај средства за воду</translation>
+    </message>
+    <message>
+        <source>The recipe has no water in it, so there is nothing to add salts to.  Set up the mash first (eg with Auto-Adjust in the mash editor) or, if there isn&apos;t one, set the pre-boil volume.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is no mash, so the salts go in the kettle.  Any minerals already in malt extract are not included, as manufacturers don&apos;t usually say what they are.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11715,6 +11939,10 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     <message>
         <source>%1 (%2 = %3)</source>
         <translation type="unfinished">%1 (%2 = %3)</translation>
+    </message>
+    <message>
+        <source>Cells Per Packet (Billions)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12080,7 +12308,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Preboil gravity</source>
-        <translation type="unfinished">Специфична тежина пре кључања</translation>
+        <translation type="obsolete">Специфична тежина пре кључања</translation>
     </message>
     <message>
         <source>Volume</source>
@@ -12088,7 +12316,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Volume of wort collected</source>
-        <translation type="unfinished">Запремина прикупљене сладовине</translation>
+        <translation type="obsolete">Запремина прикупљене сладовине</translation>
     </message>
     <message>
         <source>Strike Temp</source>
@@ -12116,7 +12344,7 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Post boil gravity</source>
-        <translation type="unfinished">Специфична тежина после кључања</translation>
+        <translation type="obsolete">Специфична тежина после кључања</translation>
     </message>
     <message>
         <source>Postboil Volume</source>
@@ -12124,11 +12352,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Volume of wort in BK after boil</source>
-        <translation type="unfinished">Запремина сладовине у котлу после кључања</translation>
+        <translation type="obsolete">Запремина сладовине у котлу после кључања</translation>
     </message>
     <message>
         <source>Volume of wort transferred to fermenter</source>
-        <translation type="unfinished">Запремина сладовине пребачене у ферментор</translation>
+        <translation type="obsolete">Запремина сладовине пребачене у ферментор</translation>
     </message>
     <message>
         <source>Volume into fermenter</source>
@@ -12156,11 +12384,11 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Percent efficiency into boil kettle</source>
-        <translation type="unfinished">Проценат ефикасности до котла за кључање</translation>
+        <translation type="obsolete">Проценат ефикасности до котла за кључање</translation>
     </message>
     <message>
         <source>Efficiency into boil kettle</source>
-        <translation type="unfinished">Ефикасност до котла за кључање</translation>
+        <translation type="obsolete">Ефикасност до котла за кључање</translation>
     </message>
     <message>
         <source>Projected OG</source>
@@ -12252,6 +12480,42 @@ Allow for losing about %1 between the fermenter and packaging (what is left in t
     </message>
     <message>
         <source>Projected ABV, based on measured OG and the attenuation expected from the recipe</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle before the boil (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle before the boil (including any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the mash and before the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the fermenter (after adding any top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the kettle after the boil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added after the boil and before fermentation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume of wort in the fermenter (including any top-up water)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13781,7 +14045,7 @@ Tabs</source>
     </message>
     <message>
         <source>The extraction efficiency you expect</source>
-        <translation type="unfinished">Очекивана ефикасност екстракције</translation>
+        <translation type="obsolete">Очекивана ефикасност екстракције</translation>
     </message>
     <message>
         <source>Style</source>
@@ -13805,7 +14069,7 @@ Tabs</source>
     </message>
     <message>
         <source>Boil SG</source>
-        <translation type="unfinished">SG при кључању</translation>
+        <translation type="obsolete">SG при кључању</translation>
     </message>
     <message>
         <source>FG</source>
@@ -14229,7 +14493,7 @@ Tabs</source>
     </message>
     <message>
         <source>Efficienc&amp;y</source>
-        <translation type="unfinished">&amp;Ефикасност</translation>
+        <translation type="obsolete">&amp;Ефикасност</translation>
     </message>
     <message>
         <source>Target</source>
@@ -14340,22 +14604,6 @@ Tabs</source>
         <translation type="unfinished">IBU</translation>
     </message>
     <message>
-        <source>Fermenter top-up water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Water added to the fermenter after the boil to make up the batch size.  Leave blank if there is none</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Kettle top-up water</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Water added to the kettle before the boil.  Leave blank if there is none (or, for a recipe without a mash, to add enough to give the pre-boil volume)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Into fermenter:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14403,6 +14651,38 @@ Tabs</source>
     <message>
         <source>Fermentatio&amp;n Profiles</source>
         <translation type="unfinished">Профили &amp;ферментације</translation>
+    </message>
+    <message>
+        <source>Pre-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil SG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gravity of the wort in the kettle at the end of the boil.  It is not the same as OG because of water and/or sugar added later</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-boil top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added between boil and fermentation to make up the batch size.  Blank means none.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water added between mash (if any) and boil.  Blank means none (or enough to give the pre-boil volume for a recipe without a mash).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficienc&amp;y</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14955,7 +15235,7 @@ Tabs</source>
     </message>
     <message>
         <source>Measured pre-boil volume</source>
-        <translation type="unfinished">Измерена запремина пре кључања</translation>
+        <translation type="obsolete">Измерена запремина пре кључања</translation>
     </message>
     <message>
         <source>Final Batch Size</source>
@@ -14963,7 +15243,7 @@ Tabs</source>
     </message>
     <message>
         <source>Estimated batch size after correction</source>
-        <translation type="unfinished">Процењена величина шарже после корекције</translation>
+        <translation type="obsolete">Процењена величина шарже после корекције</translation>
     </message>
     <message>
         <source>Calculate</source>
@@ -14971,11 +15251,11 @@ Tabs</source>
     </message>
     <message>
         <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG in the boil.</source>
-        <translation type="unfinished">Ако премашите или не достигнете очекивану ефикасност, овај алат вам помаже да коригујете OG током кључања.</translation>
+        <translation type="obsolete">Ако премашите или не достигнете очекивану ефикасност, овај алат вам помаже да коригујете OG током кључања.</translation>
     </message>
     <message>
         <source>NB: this tool makes the assumption that you are not going to add any water post boil.</source>
-        <translation type="unfinished">НАПОМЕНА: овај алат претпоставља да после кључања нећете додавати воду.</translation>
+        <translation type="obsolete">НАПОМЕНА: овај алат претпоставља да после кључања нећете додавати воду.</translation>
     </message>
     <message>
         <source>From current recipe</source>
@@ -15019,11 +15299,71 @@ Tabs</source>
     </message>
     <message>
         <source>Amount To Add</source>
-        <translation type="unfinished">Количина за додавање</translation>
+        <translation type="obsolete">Количина за додавање</translation>
     </message>
     <message>
         <source>Amount of Sugar or DME to add to the boil</source>
-        <translation type="unfinished">Количина шећера или DME коју треба додати у кључање</translation>
+        <translation type="obsolete">Количина шећера или DME коју треба додати у кључање</translation>
+    </message>
+    <message>
+        <source>If you overshoot or undershoot your anticipated efficiency, this tool helps you to correct the OG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Take the gravity and volume after adding any pre-boil top-up water, and after stirring it in well.  The tool allows for what the boil evaporates, for wort left behind in the kettle, and for any extract or sugar in the recipe that you have not added yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Measured pre-boil volume (including any pre-boil top-up water)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Water you are planning to add after the boil and before fermentation.  From current recipe, but you can change it here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End-of-Boil Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>What the gravity in the kettle should be at the end of the boil, before adding the pre-fermentation top-up water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Estimated amount of wort in the fermenter after correction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remedy: Change Pre-Fermentation Top-Up Water</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Total to Add</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of water to add before fermentation, instead of what you had planned</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of Sugar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of table sugar (sucrose) to add to the boil, if not using DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OR Amount of DME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount of dry malt extract to add to the boil, if not using sugar</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15282,11 +15622,11 @@ Tabs</source>
     </message>
     <message>
         <source>Efficiency</source>
-        <translation type="unfinished">Ефикасност</translation>
+        <translation type="obsolete">Ефикасност</translation>
     </message>
     <message>
         <source>Default efficiency to set on new recipes</source>
-        <translation type="unfinished">Подразумевана ефикасност за нове рецепте</translation>
+        <translation type="obsolete">Подразумевана ефикасност за нове рецепте</translation>
     </message>
     <message>
         <source>Boil Time</source>
@@ -15368,6 +15708,14 @@ Only mIBU and SMPH give IBUs for hops added after flameout (eg whirlpool), using
  • Mosher: separate utilization tables for whole hops and pellets, based on boil time and wort gravity.
  • Burch: 5% below 15 minutes, 10% from 15 to below 45 minutes, then a jump to 29% at 45 minutes; 5% for dry hops.
 Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the post-boil steps of the boil profile.  For formulas other than Garetz, Daniels, SMPH and Mosher, pellets are assumed to give 10% more IBUs than whole hops (plugs 2%).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Brewhouse Efficiency</source>
+        <translation type="unfinished">Ефикасност пивнице</translation>
+    </message>
+    <message>
+        <source>Default brewhouse efficiency to set on new recipes</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15887,7 +16235,7 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.</source>
-        <translation type="unfinished">Како додајете соли и киселину у воду за кување. Ако сву воду (за комљење и испирање) третирате заједно на почетку кувања, свако средство за воду иде у сву воду. Ако воду за комљење и испирање третирате одвојено, свако средство иде тамо где је наведено у додатку: Укомљавање без корака (или са кораком који није испирање) је вода за комљење, Укомљавање са кораком испирања је вода за испирање, а Кључање је котао. Коначни профил воде је исти у оба случаја, али на pH комине утиче само оно што је у води за комљење. Када се вода третира одвојено, Аутоматски прилагоди дели сваку со између воде за комљење и воде за испирање сразмерно њиховим количинама.</translation>
+        <translation type="obsolete">Како додајете соли и киселину у воду за кување. Ако сву воду (за комљење и испирање) третирате заједно на почетку кувања, свако средство за воду иде у сву воду. Ако воду за комљење и испирање третирате одвојено, свако средство иде тамо где је наведено у додатку: Укомљавање без корака (или са кораком који није испирање) је вода за комљење, Укомљавање са кораком испирања је вода за испирање, а Кључање је котао. Коначни профил воде је исти у оба случаја, али на pH комине утиче само оно што је у води за комљење. Када се вода третира одвојено, Аутоматски прилагоди дели сваку со између воде за комљење и воде за испирање сразмерно њиховим количинама.</translation>
     </message>
     <message>
         <source>Treat all water together at start of brew</source>
@@ -15896,6 +16244,18 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     <message>
         <source>Treat mash and sparge water separately</source>
         <translation type="unfinished">Третирај воду за комљење и испирање одвојено</translation>
+    </message>
+    <message>
+        <source>% RO in Top-Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How much of the top-up water (pre-boil and pre-fermentation) is reverse osmosis water.  The rest is the base profile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How you add salts and acid to your brewing water.  If you treat all the water (mash and sparge) together at the start of the brew, each water agent goes into all of it.  If you treat the mash and sparge water separately, each water agent goes where its addition says: Mash with no step (or a step that isn&apos;t a sparge step) is the mash water, Mash with a sparge step is the sparge water, and Boil is the kettle.  The final water profile is the same either way, but only what&apos;s in the mash water affects the mash pH.  When treating the water separately, Auto-Adjust splits each salt between the mash and sparge water according to how much of each there is.  Top-up water is assumed not to be treated before it is added.  In a recipe without a mash, water agents go in the kettle.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17048,6 +17408,14 @@ Only mIBU and SMPH give IBUs for whirlpool and hop-stand additions, using the po
     </message>
     <message>
         <source>Tick if you always have enough of this ingredient on hand, so there is no need to track stock of it (eg tap water salts you always have plenty of).  The Stock Check tab and the &quot;Brew-Ready Beers&quot; window will then never say you need to buy it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cells Per Packet (Billions)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How many billion viable cells the producer says are in one packet.  If they only say how many there are per gram or per milliliter, multiply that by the packet size.  The pitch rate calculator uses this to work out how many packets you need.  Leave blank if not known.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

@@ -1,5 +1,5 @@
 /*======================================================================================================================
- * utils/FuzzyCompare.h is part of Brewken, and is copyright the following authors 2024:
+ * utils/FuzzyCompare.h is part of Brewken, and is copyright the following authors 2024-2026:
  *   • Matt Young <mfsy@yahoo.com>
  *
  * Brewken is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License
@@ -25,6 +25,8 @@ namespace Utils {
     *
     *        We want to be careful about implicit argument conversion, so we'll use the same trick as in
     *        EditorBase::setEditItem
+    *
+    * \return \c true if supplied values are close enough in value to be considered equal
     */
    bool FuzzyCompare(double lhs, double rhs);
 
