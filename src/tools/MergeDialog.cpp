@@ -24,6 +24,7 @@
 #include <QDialogButtonBox>
 #include <QHBoxLayout>
 #include <QHeaderView>
+#include <QIcon>
 #include <QKeyEvent>
 #include <QPainter>
 #include <QPen>
@@ -45,8 +46,8 @@ namespace {
    /**
     * \brief Shows check boxes as radio buttons, as that's how they behave here, and makes the chosen cells green
     *
-    *        Qt has no built-in way to put a radio button in a table cell.  So, we get \c QStyle to tell us where the check
-    *        box and text would go, and then draw the cell ourselves.
+    *        Qt has no built-in way to put a radio button in a table cell.  So, we get \c QStyle to tell us where the
+    *        checkbox and text would go, and then draw the cell ourselves.
     *
     *        We show the current cell by drawing a frame around it.  If we did it in the usual way, by changing the
     *        background color, then the user wouldn't see a cell turn green when they click on it.
@@ -128,8 +129,8 @@ namespace {
    /**
     * \brief Horizontal header with a button under the text of some of the columns
     *
-    *        Qt doesn't directly support this.  So, we make the header taller, and then put ordinary buttons on top of it,
-    *        which we have to move whenever the columns do.
+    *        Qt doesn't directly support this.  So, we make the header taller, and then put ordinary buttons on top of
+    *        it, which we have to move whenever the columns do.
     */
    class HeaderWithButtons : public QHeaderView {
    public:
@@ -141,7 +142,7 @@ namespace {
        */
       HeaderWithButtons(int const numButtons,
                         QString const & buttonText,
-                        std::function<void(int)> const onClick,
+                        std::function<void(int)> const & onClick,
                         QWidget * parent) :
          QHeaderView{Qt::Horizontal, parent} {
          for (int column = 0; column < numButtons; ++column) {
@@ -197,7 +198,7 @@ namespace {
 MergeDialog::MergeDialog(Info const & info, QWidget * parent) :
    QDialog{parent},
    m_model               {new MergeTableModel{info.itemHeadings,
-                                              tr("Result") + "\n" +
+                                              tr("Merged") + "\n" +
                                               tr("Will be used in %n recipe(s)", "", static_cast<int>(info.numRecipes)),
                                               info.fields,
                                               info.canChoose,
@@ -210,7 +211,9 @@ MergeDialog::MergeDialog(Info const & info, QWidget * parent) :
 
    this->setWindowTitle(info.title);
 
-   QString const howManyDiffer = tr("%1 of %2 fields differ.").arg(info.fields.size()).arg(info.numFieldsCompared);
+   QString const howManyDiffer = tr(
+      "%1 of %2 fields differ between the two records below."
+   ).arg(info.fields.size()).arg(info.numFieldsCompared);
    QString const whatToDo =
       info.canChoose ?
          tr("In each row, choose which value to use.  You can edit the result for text fields, such as notes, below the "
@@ -220,8 +223,7 @@ MergeDialog::MergeDialog(Info const & info, QWidget * parent) :
    label_instructions->setWordWrap(true);
 
    auto * label_warning = new QLabel{
-      tr("The records will be replaced by a single one, with the values in the Result column, and all recipes that use "
-         "any of them will use that one instead.  <b>This cannot be undone</b>, and nor can any changes you made before it.  "
+      tr("NB: <b>Once done, this merge cannot be undone</b>, and nor can any prior changes.  "
          "Please make sure you have a backup of your database first."),
       this
    };
@@ -275,7 +277,18 @@ MergeDialog::MergeDialog(Info const & info, QWidget * parent) :
    bottomLayout->addWidget(buttonBox);
 
    auto * mainLayout = new QVBoxLayout{this};
-   mainLayout->addWidget(label_instructions);
+
+   // Same approach as in BrewReadyBeersWindow
+   QIcon const icon{QStringLiteral(":/images/iconMerge.svg")};
+   auto * label_icon = new QLabel{this};
+   label_icon->setPixmap(icon.pixmap(QSize{48, 48}, this->devicePixelRatioF()));
+   this->setWindowIcon(icon);
+
+   auto * topLayout = new QHBoxLayout{};
+   topLayout->addWidget(label_icon);
+   topLayout->addWidget(label_instructions, 1);
+   mainLayout->addLayout(topLayout);
+
    mainLayout->addWidget(this->m_tableView, 1);
    mainLayout->addLayout(currentCellLayout);
    mainLayout->addWidget(this->m_textEdit_currentCell);

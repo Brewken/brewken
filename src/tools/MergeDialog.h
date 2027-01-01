@@ -75,7 +75,7 @@ public:
 
    /**
     * \brief Show the dialog and return what the user chose (ie what to pass to \c NamedEntityMerge::merge), or
-    *        \c std::nullopt if they cancelled
+    *        \c std::nullopt if they cancelled.
     */
    static std::optional<QList<NamedEntityMerge::Choice>> ask(Info const & info, QWidget * parent);
 
