@@ -15605,7 +15605,7 @@ Tabs</source>
     </message>
     <message>
         <source>Brewhouse Efficienc&amp;y</source>
-        <translation type="unfinished">Α&amp;πόδοση εξοπλισμού</translation>
+        <translation type="unfinished">Από&amp;δοση εξοπλισμού</translation>
     </message>
 </context>
 <context>

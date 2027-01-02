@@ -15826,7 +15826,7 @@ Behälter</translation>
     </message>
     <message>
         <source>Brewhouse Efficienc&amp;y</source>
-        <translation type="unfinished">&amp;Sudhausausbeute</translation>
+        <translation type="unfinished">S&amp;udhausausbeute</translation>
     </message>
 </context>
 <context>

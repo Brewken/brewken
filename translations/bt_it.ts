@@ -15871,7 +15871,7 @@ facoltativi</translation>
     </message>
     <message>
         <source>Brewhouse Efficienc&amp;y</source>
-        <translation type="unfinished">E&amp;fficienza dell&apos;impianto</translation>
+        <translation type="unfinished">Effi&amp;cienza dell&apos;impianto</translation>
     </message>
 </context>
 <context>

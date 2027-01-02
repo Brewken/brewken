@@ -16044,7 +16044,7 @@ vaten</translation>
     </message>
     <message>
         <source>Brewhouse Efficienc&amp;y</source>
-        <translation type="unfinished">&amp;Brouwzaalrendement</translation>
+        <translation type="unfinished">Brouw&amp;zaalrendement</translation>
     </message>
 </context>
 <context>

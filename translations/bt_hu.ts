@@ -15648,7 +15648,7 @@ edények lapjai</translation>
     </message>
     <message>
         <source>Brewhouse Efficienc&amp;y</source>
-        <translation type="unfinished">&amp;Főzőházi kihozatal</translation>
+        <translation type="unfinished">Főzőházi &amp;kihozatal</translation>
     </message>
 </context>
 <context>
